@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-11-29",
-  "credits_used_today": 2,
-  "api_hits": 20,
+  "credits_used_today": 3,
+  "api_hits": 1,
   "api_limit": 100,
   "last_discovery_ts": "2026-11-29T00:00:29.958169+06:00",
   "morning_sync_done": false,
@@ -14,7 +14,7 @@
       "name": "Brisbane Heat Women vs Perth Scorchers Women, T20",
       "team_a": "Brisbane Heat Women",
       "team_b": "Perth Scorchers Women",
-      "venue": "Venue Pending",
+      "venue": "Karen Rolton Oval, Adelaide, South Australia",
       "series": "Womens Big Bash League 2026",
       "match_type": "T20",
       "is_womens": true,
@@ -23,15 +23,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-11-29T05:50:21.583380+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 152.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 11:30 AM (Day) | Rain 24% | Hum 53% | Dew 7.1°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-11-29",
       "start_bdt": "2026-11-29T07:00:00+06:00",
