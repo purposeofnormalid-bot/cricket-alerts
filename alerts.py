@@ -821,7 +821,7 @@ def extract_xi_text(live):
 
 
 # ==========================================
-# 7. GEMINI AI WITH LIVE GOOGLE SEARCH
+# 7. GEMINI AI WITH LIVE GOOGLE SEARCH (FIXED)
 # ==========================================
 def _extract_json(raw_txt):
     if not raw_txt:
@@ -842,6 +842,7 @@ def _extract_json(raw_txt):
 
 def ask_gemini_json(prompt_text, use_search=True):
     if not GEMINI_API_KEY:
+        print("Gemini Error: GEMINI_API_KEY missing")
         return {}, False, False
     models = []
     for m in (GEMINI_ENV_MODEL, "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"):
@@ -852,9 +853,12 @@ def ask_gemini_json(prompt_text, use_search=True):
     for model in models:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         for search_on in modes:
+            gen_cfg = {"temperature": 0.2, "maxOutputTokens": 2048}
+            if "2.5" in model:
+                gen_cfg["thinkingConfig"] = {"thinkingBudget": 0}
             payload = {
                 "contents": [{"parts": [{"text": prompt_text}]}],
-                "generationConfig": {"temperature": 0.2, "maxOutputTokens": 1200}
+                "generationConfig": gen_cfg
             }
             if search_on:
                 payload["tools"] = [{"google_search": {}}]
@@ -871,6 +875,8 @@ def ask_gemini_json(prompt_text, use_search=True):
                     parsed = _extract_json(raw)
                     if isinstance(parsed, dict) and parsed:
                         return parsed, True, search_on
+                else:
+                    print(f"Gemini ({model}, search={search_on}) HTTP {r.status_code}: {r.text[:200]}")
             except Exception as e:
                 print(f"Gemini ({model}, search={search_on}) Error: {e}")
     return {}, False, False
