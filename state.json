@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-11-29",
-  "credits_used_today": 4,
-  "api_hits": 2,
+  "credits_used_today": 5,
+  "api_hits": 3,
   "api_limit": 100,
   "last_discovery_ts": "2026-11-29T00:00:29.958169+06:00",
   "morning_sync_done": false,
@@ -22,15 +22,15 @@
       "time_priority": 1,
       "odds_sport_key": "",
       "delay_shift_min": 0,
-      "last_delay_sig": "",
+      "last_delay_sig": "match starts at nov 29, 01:00 gmt|0",
       "stage_polls": {
         "pre_toss": {
           "count": 1,
           "last": "2026-11-29T05:50:21.583380+06:00"
         },
         "toss": {
-          "count": 1,
-          "last": "2026-11-29T06:15:22.212895+06:00"
+          "count": 2,
+          "last": "2026-11-29T06:30:27.652132+06:00"
         }
       },
       "sent": {
