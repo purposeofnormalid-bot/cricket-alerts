@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-11-29",
-  "credits_used_today": 19,
-  "api_hits": 17,
+  "credits_used_today": 20,
+  "api_hits": 18,
   "api_limit": 100,
   "last_discovery_ts": "2026-11-29T00:00:29.958169+06:00",
   "morning_sync_done": false,
@@ -123,7 +123,7 @@
       "name": "Australia vs England, T20",
       "team_a": "Australia",
       "team_b": "England",
-      "venue": "Venue Pending",
+      "venue": "Sydney Cricket Ground, Sydney",
       "series": "England tour of Australia, 2026",
       "match_type": "T20",
       "is_womens": false,
@@ -132,15 +132,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-11-29T13:20:22.394293+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 166.0,
+        "par_std": 14.5,
+        "dew_high": true,
+        "wx_txt": "Local 07:15 PM (Night) | Rain 33% | Hum 86% | Dew 18.5°C (High)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-11-29",
       "start_bdt": "2026-11-29T14:15:00+06:00",
