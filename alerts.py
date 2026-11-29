@@ -8,7 +8,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 # ==========================================
-# 1. CONFIGURATION & API KEYS (v22)
+# 1. CONFIGURATION & API KEYS (v22 — Preserves Today's State)
 # ==========================================
 ENGINE_VERSION = "v22"
 BDT = timezone(timedelta(hours=6))
@@ -135,7 +135,7 @@ def mark_stage_poll(m, stage, now_bdt):
 
 
 # ==========================================
-# 3. TELEGRAM HTML SENDER
+# 3. CLEAN TELEGRAM HTML SENDER
 # ==========================================
 def esc(text):
     return html.escape(str(text)) if text is not None else ""
@@ -184,14 +184,14 @@ def health_badge(venue_ok=None, wx_ok=None, odds_ok=None, ai_ok=None, squad_ok=N
     if squad_ok is not None:
         parts.append(f"Squad {'✅' if squad_ok else '❌'}")
     if odds_ok is not None:
-        parts.append(f"Live Odds {'✅' if odds_ok else '❌'}")
+        parts.append(f"Odds {'✅' if odds_ok else '❌'}")
     if ai_ok is not None:
-        parts.append(f"AI Search {'✅' if ai_ok else '❌'}")
-    return f"🔎 <i>Data Health: {' | '.join(parts)}</i>"
+        parts.append(f"AI {'✅' if ai_ok else '❌'}")
+    return f"<i>Health: {' | '.join(parts)}</i>"
 
 
 # ==========================================
-# 4. MATH, TARGET-CAP & DLS ENGINE
+# 4. MATH, TARGET-CAP & REALISTIC SESSION ENGINE
 # ==========================================
 def ov_to_dec(o):
     try:
@@ -221,24 +221,31 @@ def normal_cdf(x, mean, std):
     return 0.5 * (1.0 + math.erf(z))
 
 
-def session_lean(proj, baseline_par, std, cap=None):
+def session_call(proj, baseline_par, std, cap=None):
+    """Realistic session call with max 78% cap (never 97-100%) and direct BET/SKIP."""
     if cap is not None:
         proj = min(proj, float(cap))
-    low = max(1, int(round(proj - std * 0.25)))
-    high = int(round(proj + std * 0.25))
+    eff_std = max(std * 1.45, 7.5)
+    low = max(1, int(round(proj - eff_std * 0.25)))
+    high = int(round(proj + eff_std * 0.25))
     if cap is not None:
         high = min(high, int(cap))
         low = min(low, high)
+
     diff = proj - baseline_par
-    under_p = normal_cdf(baseline_par, proj, std) * 100.0
-    over_p = 100.0 - under_p
-    if over_p >= 60.0 and diff >= 2.0:
-        lean = f"<b>OVER</b> ({int(round(over_p))}%)"
-    elif under_p >= 60.0 and diff <= -2.0:
-        lean = f"<b>UNDER</b> ({int(round(under_p))}%)"
+    raw_under = normal_cdf(baseline_par, proj, eff_std) * 100.0
+    raw_over = 100.0 - raw_under
+    over_p = min(raw_over, 78.0)
+    under_p = min(raw_under, 78.0)
+
+    if over_p >= 68.0 and diff >= 3.0:
+        call_txt = f"✅ <b>BET: OVER</b> ({int(round(over_p))}%)"
+        return low, high, call_txt, round(over_p, 1), "OVER"
+    elif under_p >= 68.0 and diff <= -3.0:
+        call_txt = f"✅ <b>BET: UNDER</b> ({int(round(under_p))}%)"
+        return low, high, call_txt, round(under_p, 1), "UNDER"
     else:
-        lean = "<b>SKIP</b> (Close)"
-    return low, high, lean
+        return low, high, "⛔ <b>SKIP</b> (Close)", round(max(over_p, under_p), 1), "SKIP"
 
 
 def build_direct_sessions(par_mean, par_std, eff_max_ov=20.0, is_odi=False, is_chasing=False, target=None, dew_high=False):
@@ -252,17 +259,17 @@ def build_direct_sessions(par_mean, par_std, eff_max_ov=20.0, is_odi=False, is_c
 
     if eff_max_ov <= 10.0:
         pp_ov = max(2, int(round(eff_max_ov * 0.30)))
-        milestones = [(pp_ov, f"{pp_ov}-Over PP", pp_ov / eff_max_ov, 0.42)]
+        milestones = [(pp_ov, f"{pp_ov}-Over PP", pp_ov / eff_max_ov, 0.45)]
     elif is_odi:
         milestones = [
-            (10, "10-Over PP", 0.205, 0.40),
-            (25, "25-Over", 0.485, 0.62),
+            (10, "10-Over PP", 0.205, 0.45),
+            (25, "25-Over", 0.485, 0.65),
             (int(eff_max_ov), f"{int(eff_max_ov)}-Over Total", 1.0, 1.0)
         ]
     else:
         milestones = [
-            (6, "6-Over PP", 0.292, 0.42),
-            (10, "10-Over", 0.478, 0.60),
+            (6, "6-Over PP", 0.292, 0.45),
+            (10, "10-Over", 0.478, 0.65),
             (int(eff_max_ov), f"{int(eff_max_ov)}-Over Total", 1.0, 1.0)
         ]
 
@@ -274,10 +281,13 @@ def build_direct_sessions(par_mean, par_std, eff_max_ov=20.0, is_odi=False, is_c
             continue
         proj = adj_total * frac
         base_line = scaled_par * frac
-        std = max(4.5, par_std * ratio * std_mul)
+        std = max(6.5, par_std * ratio * std_mul)
         cap = int(target) if (is_chasing and target is not None) else None
-        lo, hi, lean = session_lean(proj, base_line, std, cap=cap)
-        rows.append({"label": lbl, "lo": lo, "hi": hi, "lean": lean})
+        lo, hi, call_txt, prob, side = session_call(proj, base_line, std, cap=cap)
+        rows.append({
+            "label": lbl, "lo": lo, "hi": hi, "call": call_txt,
+            "prob": prob, "side": side, "base": int(round(base_line))
+        })
     return rows
 
 
@@ -436,10 +446,10 @@ def fetch_weather(venue, start_dt_bdt):
         high_dew = is_night and (rh >= 68 or dp >= 16.5)
         dew_tag = "High" if high_dew else ("Moderate" if (is_night and dp >= 14.0) else "Low")
         time_tag = "Night" if is_night else "Day"
-        txt = f"Local {local_start:%I:%M %p} ({time_tag}) | Rain {rain}% | Hum {rh}% | Dew {dp:.1f}°C ({dew_tag})"
+        txt = f"Local {local_start:%I:%M %p} ({time_tag}) • Rain {rain}% • Hum {rh}% • Dew {dp:.1f}°C ({dew_tag})"
         return {"ok": True, "txt": txt, "is_night": is_night, "high_dew": high_dew, "rain_prob": rain, "dew_tag": dew_tag}
     except Exception:
-        return {"ok": False, "txt": "Weather N/A (Open-Meteo unreachable)", "is_night": start_dt_bdt.hour >= 17, "high_dew": False, "rain_prob": 0, "dew_tag": "Unknown"}
+        return {"ok": False, "txt": "Weather N/A", "is_night": start_dt_bdt.hour >= 17, "high_dew": False, "rain_prob": 0, "dew_tag": "Unknown"}
 
 
 def cricapi_get(endpoint, state, **params):
@@ -487,6 +497,8 @@ def fetch_odds_events(state, force=False, sport_key=None):
                 for ev in fresh:
                     ev["_sport_key"] = sport_key
                 return fresh
+            else:
+                print(f"Odds API ({sport_key}) HTTP {r.status_code}: {r.text[:150]}")
         except Exception as e:
             print(f"Single-league Odds Refresh Error ({sport_key}): {e}")
         return state.get("odds_cache", [])
@@ -503,6 +515,7 @@ def fetch_odds_events(state, force=False, sport_key=None):
     try:
         sp_r = requests.get("https://api.the-odds-api.com/v4/sports/", params={"apiKey": ODDS_API_KEY}, timeout=15)
         if sp_r.status_code != 200:
+            print(f"Odds API Sports HTTP {sp_r.status_code}: {sp_r.text[:150]}")
             return state.get("odds_cache", [])
         keys = [
             s["key"] for s in sp_r.json()
@@ -650,21 +663,15 @@ def make_match_record(mid, name, team_a, team_b, venue, m_type, series, dt_bdt, 
 
 
 def is_match_expired(m, now_bdt):
-    """Auto-expires old matches (T20 > 4.5h, ODI > 8.5h past eff_start) so they never block newer matches."""
     eff_start = datetime.fromisoformat(m["start_bdt"]) + timedelta(minutes=int(m.get("delay_shift_min", 0)))
     max_life = timedelta(hours=8, minutes=30) if m.get("match_type") == "ODI" else timedelta(hours=4, minutes=30)
     return now_bdt > (eff_start + max_life)
 
 
 def fetch_daily_matches_bdt(today_str, state, odds_events):
-    """
-    STRICT TODAY-ONLY 3-Source Discovery (Zero previous-day carry-over!).
-    Automatically drops any match already expired (> 4.5h past start for T20).
-    """
     now_bdt = datetime.now(BDT)
     raw_candidates = []
 
-    # Source 1: cricScore (1 credit)
     cs_data = cricapi_get("cricScore", state).get("data") or []
     for x in cs_data:
         dt_bdt = parse_utc_to_bdt(x.get("dateTimeGMT"))
@@ -682,7 +689,6 @@ def fetch_daily_matches_bdt(today_str, state, odds_events):
             if not is_match_expired(rec, now_bdt):
                 raw_candidates.append(rec)
 
-    # Source 2: currentMatches (1 credit)
     cm_data = cricapi_get("currentMatches", state, offset=0).get("data") or []
     for m in cm_data:
         if m.get("matchEnded"):
@@ -703,7 +709,6 @@ def fetch_daily_matches_bdt(today_str, state, odds_events):
             if not is_match_expired(rec, now_bdt):
                 raw_candidates.append(rec)
 
-    # Source 3: Odds API UK+AU (0 CricAPI credits — highest clock priority)
     for ev in (odds_events or []):
         dt_bdt = parse_utc_to_bdt(ev.get("commence_time"))
         if not dt_bdt or dt_bdt.strftime("%Y-%m-%d") != today_str:
@@ -776,7 +781,6 @@ def merge_matches(existing, discovered):
 
 
 def fetch_single_match_live(m, state, rss_titles=None):
-    """Strictly date-locked live fetch (rejects any historical match from another date)."""
     match_data = {}
     mid = m["id"]
     m_date = m.get("match_date_bdt") or datetime.fromisoformat(m["start_bdt"]).strftime("%Y-%m-%d")
@@ -821,7 +825,7 @@ def extract_xi_text(live):
 
 
 # ==========================================
-# 7. GEMINI AI WITH LIVE GOOGLE SEARCH (FIXED)
+# 7. GEMINI 3.0 AI WITH LIVE GOOGLE SEARCH
 # ==========================================
 def _extract_json(raw_txt):
     if not raw_txt:
@@ -845,7 +849,7 @@ def ask_gemini_json(prompt_text, use_search=True):
         print("Gemini Error: GEMINI_API_KEY missing")
         return {}, False, False
     models = []
-    for m in (GEMINI_ENV_MODEL, "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"):
+    for m in (GEMINI_ENV_MODEL, "gemini-3.0-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"):
         if m and m not in models:
             models.append(m)
 
@@ -883,38 +887,35 @@ def ask_gemini_json(prompt_text, use_search=True):
 
 
 # ==========================================
-# 8. MESSAGE BUILDERS (PURE TOSS + DELAY + DIRECT CALLS)
+# 8. CLEAN MESSAGE BUILDERS + UPGRADED A+ SNIPER
 # ==========================================
 def send_session0_daily_schedule(today_str, matches, state):
     if not matches:
-        err_note = f"\n⚠️ <b>API Note:</b> <code>{esc(API_INFO['error'])}</code>" if API_INFO["error"] else ""
+        err_note = f"\n⚠️ <b>API Note:</b> {esc(API_INFO['error'])}" if API_INFO["error"] else ""
         msg = (
-            f"📅 <b>DAILY CRICKET RADAR ({ENGINE_VERSION}) • {esc(today_str)}</b>\n"
+            f"📅 <b>DAILY CRICKET RADAR • {esc(today_str)}</b>\n"
             f"<i>No active major T20/ODI matches remaining today.</i>{err_note}\n"
-            f"💳 CricAPI Hits: <code>{credit_label(state)}</code>\n"
-            f"💤 Zero-Credit Sleep Active until next scheduled check."
+            f"💳 CricAPI Hits: <code>{credit_label(state)}</code>"
         )
         send_telegram(msg)
         return
 
     lines = [
-        f"📅 <b>DAILY CRICKET SCHEDULE ({ENGINE_VERSION}) • {esc(today_str)}</b>",
-        f"🕒 Window: <code>12:00 AM – 11:59 PM BDT</code> | Active Matches: <code>{len(matches)}</code>",
-        f"💳 CricAPI Hits: <code>{credit_label(state)}</code>\n"
+        f"📅 <b>DAILY CRICKET SCHEDULE • {esc(today_str)}</b>",
+        f"Active Matches: <b>{len(matches)}</b> | CricAPI Hits: <code>{credit_label(state)}</code>\n"
     ]
     for idx, m in enumerate(matches, 1):
         st = datetime.fromisoformat(m["start_bdt"]).strftime("%I:%M %p")
         tt = datetime.fromisoformat(m["toss_bdt"]).strftime("%I:%M %p")
         pt = datetime.fromisoformat(m["pre_toss_bdt"]).strftime("%I:%M %p")
-        cat = "Women's (-45m Toss)" if m["is_womens"] else "Men's (-30m Toss)"
-        clk = "✓BookieClock" if m.get("time_priority", 1) == 3 else "CricAPI"
+        cat = "Women's" if m["is_womens"] else "Men's"
         lines.append(
-            f"<b>{idx}. {esc(m['team_a'])} vs {esc(m['team_b'])}</b> ({esc(m['match_type'])} • {clk})\n"
-            f"   🏟️ <i>{esc(m['venue'])}</i> • <code>{cat}</code>\n"
-            f"   ⏰ Pre-Toss: <code>{pt}</code> | Toss: <code>{tt}</code> | Match: <code>{st} BDT</code>"
+            f"<b>{idx}. {esc(m['team_a'])} vs {esc(m['team_b'])}</b> ({esc(m['match_type'])} • {cat})\n"
+            f"🏟️ <i>{esc(m['venue'])}</i>\n"
+            f"⏰ Pre-Toss: <code>{pt}</code> | Toss: <code>{tt}</code> | Match: <code>{st} BDT</code>"
         )
 
-    lines.append("\n<blockquote>🔒 <b>Hard Credit Cap Active:</b> Max 7–9 credits/match | 0 credits in off-hours | Old matches auto-expire.</blockquote>")
+    lines.append("\n<blockquote>🔒 <b>Hard Credit Cap Active:</b> Max 7–9 credits/match • 0 credits in off-hours.</blockquote>")
     send_telegram("\n".join(lines))
 
 
@@ -926,8 +927,6 @@ def run_session1_pre_toss(m, state, rss_titles=None):
     start_dt = datetime.fromisoformat(m["start_bdt"])
     st_str = start_dt.strftime("%I:%M %p")
     tt_str = datetime.fromisoformat(m["toss_bdt"]).strftime("%I:%M %p")
-    pt_str = datetime.fromisoformat(m["pre_toss_bdt"]).strftime("%I:%M %p")
-    offset_label = f"-{m['toss_offset_min']}m"
 
     wx = fetch_weather(venue, start_dt)
     venue_ok = venue not in ("", "Venue Pending", "Unknown Venue")
@@ -943,23 +942,19 @@ Output ONLY a single valid JSON object (no markdown) with these exact keys:
   "cap_a_last5": "e.g. 3/5",
   "cap_b_name": "Real captain name of {tb}",
   "cap_b_last5": "e.g. 2/5",
-  "streak_hint": "1 crisp line explaining which captain is on a hot/cold toss streak",
+  "streak_hint": "1 short line on captain toss streak",
   "h2h_toss_record": "e.g. {ta} 3 - 2 {tb} (Last 5)",
-  "h2h_hint": "1 crisp line explaining head-to-head toss trend",
-  "venue_coin_trend": "e.g. 1st-listed/Home team won 4 of last 6 tosses here",
-  "venue_trend_hint": "1 crisp line on series/venue toss trend",
+  "venue_coin_trend": "e.g. Chasing team won 4 of last 6 here",
   "toss_hints_lean": "{ta} or {tb}",
-  "signals_aligned": "e.g. 2/3 Signals",
+  "toss_hints_why": "1 clear sentence explaining why this team has the toss hint edge",
   "highest_toss_need": "{ta} or {tb}",
-  "toss_need_level": "High Need / Moderate Need",
-  "toss_need_reason": "1 crisp line explaining why pitch/dew/squad makes winning the toss critical for this team",
-  "if_a_wins_call": "Bowl First (70%) or Bat First (65%) + 6-word reason",
-  "if_b_wins_call": "Bowl First (75%) or Bat First (60%) + 6-word reason",
-  "likely_call": "Bowl First or Bat First",
+  "toss_need_why": "1 clear sentence explaining why pitch/dew/squad makes winning the toss critical for this team",
+  "if_a_wins_call": "Bowl First (70%) or Bat First (65%) — short reason",
+  "if_b_wins_call": "Bowl First (75%) or Bat First (60%) — short reason",
   "venue_par_mean": 164.0,
   "venue_par_std": 14.5
 }}
-Rules: NEVER guess fake stats; if exact last-5 toss record is unavailable via search, write "Unverified". Do NOT include match winner or session predictions."""
+Rules: NEVER guess fake stats; if exact last-5 toss record is unavailable via search, write "Unverified"."""
 
     ai, ai_ok, used_search = ask_gemini_json(prompt, use_search=True)
 
@@ -980,40 +975,31 @@ Rules: NEVER guess fake stats; if exact last-5 toss record is unavailable via se
         cap_a = f"{ai.get('cap_a_name', ta)} ({ai.get('cap_a_last5', 'N/A')})"
         cap_b = f"{ai.get('cap_b_name', tb)} ({ai.get('cap_b_last5', 'N/A')})"
         hints_block = (
-            f"<b>1. Captain's Last-5 Streak:</b> 🔵 <code>{esc(cap_a)}</code> vs 🟠 <code>{esc(cap_b)}</code>\n"
-            f"   <i>↳ {esc(ai.get('streak_hint', 'N/A'))}</i>\n"
-            f"<b>2. H2H Toss History:</b> <code>{esc(ai.get('h2h_toss_record', 'Unverified'))}</code>\n"
-            f"   <i>↳ {esc(ai.get('h2h_hint', 'N/A'))}</i>\n"
-            f"<b>3. Venue / Series Coin Trend:</b> <code>{esc(ai.get('venue_coin_trend', 'Unverified'))}</code>\n"
-            f"   <i>↳ {esc(ai.get('venue_trend_hint', 'N/A'))}</i>"
-        )
-        need_block = (
-            f"• <b>Highest Toss Need:</b> <b><code>{esc(ai.get('highest_toss_need', 'Balanced'))}</code></b> (<i>{esc(ai.get('toss_need_level', 'Moderate'))}</i>)\n"
-            f"  <i>↳ {esc(ai.get('toss_need_reason', 'N/A'))}</i>\n"
-            f"• <b>Expected Call (If Won):</b>\n"
-            f"  • <b>If 🔵 {esc(ta)} Wins:</b> <code>{esc(ai.get('if_a_wins_call', 'Bowl First'))}</code>\n"
-            f"  • <b>If 🟠 {esc(tb)} Wins:</b> <code>{esc(ai.get('if_b_wins_call', 'Bowl First'))}</code>"
+            f"<b>TOSS WIN HINTS</b>\n"
+            f"• <b>Captains:</b> {esc(cap_a)} vs {esc(cap_b)}\n"
+            f"• <b>H2H Toss:</b> {esc(ai.get('h2h_toss_record', 'Unverified'))}\n"
+            f"• <b>Venue Trend:</b> {esc(ai.get('venue_coin_trend', 'Unverified'))}\n\n"
+            f"<b>EXPECTED CALL</b>\n"
+            f"• <b>If {esc(ta)} wins:</b> {esc(ai.get('if_a_wins_call', 'Bowl First'))}\n"
+            f"• <b>If {esc(tb)} wins:</b> {esc(ai.get('if_b_wins_call', 'Bowl First'))}"
         )
         verdict = (
-            f"🪙 <b>Toss Hints Lean:</b> <b><code>{esc(ai.get('toss_hints_lean', '50/50'))}</code></b> (<i>{esc(ai.get('signals_aligned', 'N/A'))}</i>) | "
-            f"<b>Needs Toss More:</b> <b><code>{esc(ai.get('highest_toss_need', 'N/A'))}</code></b> | "
-            f"<b>Likely Call:</b> <code>{esc(ai.get('likely_call', 'Bowl First'))}</code>"
+            f"🪙 <b>Toss Edge: {esc(ai.get('toss_hints_lean', '50/50'))}</b>\n"
+            f"• <b>Why:</b> {esc(ai.get('toss_hints_why', ai.get('streak_hint', 'N/A')))}\n"
+            f"⚖️ <b>Needs Toss More: {esc(ai.get('highest_toss_need', 'Balanced'))}</b>\n"
+            f"• <b>Why:</b> {esc(ai.get('toss_need_why', 'N/A'))}"
         )
     else:
         hints_block = "⚠️ <i>AI Toss History Search unavailable right now — no fake hints generated.</i>"
-        need_block = f"• <b>Weather Factor:</b> <code>{'Night/Dew favors Bowl First' if wx['high_dew'] else 'Check pitch report at toss'}</code>"
-        verdict = "🪙 <b>Toss Hints:</b> <code>N/A (AI Search Failed)</code> — Wait for Confirmed Toss."
+        verdict = f"🪙 <b>Weather Factor:</b> {'Night/Dew favors Bowl First.' if wx['high_dew'] else 'Wait for Confirmed Toss & Pitch Report.'}"
 
     msg = (
-        f"🪙 <b>{esc(m['match_type'])} • PRE-TOSS HINTS &amp; NEED RADAR</b>\n"
-        f"🔵 <b>{esc(ta)}</b> vs 🟠 <b>{esc(tb)}</b>\n"
+        f"🪙 <b>PRE-TOSS RADAR • {esc(m['match_type'])}</b>\n"
+        f"<b>{esc(ta)} vs {esc(tb)}</b>\n"
         f"🏟️ <i>{esc(venue)}</i>\n"
-        f"🕒 Match: <code>{st_str}</code> | Toss (<code>{offset_label}</code>): <code>{tt_str}</code> | Alert: <code>{pt_str} BDT</code>\n"
-        f"💧 <b>Weather:</b> <code>{esc(wx['txt'])}</code>\n\n"
-        f"——— 🔍 <b>TOSS WIN HINTS (3 SIGNALS)</b> ———\n"
+        f"🕒 Toss: <code>{tt_str}</code> | Match: <code>{st_str} BDT</code>\n"
+        f"💧 {esc(wx['txt'])}\n\n"
         f"{hints_block}\n\n"
-        f"——— ⚖️ <b>TOSS NEED &amp; EXPECTED CALL</b> ———\n"
-        f"{need_block}\n\n"
         f"<blockquote>{verdict}</blockquote>\n"
         f"{health_badge(venue_ok=venue_ok, wx_ok=wx['ok'], ai_ok=(ai_ok and used_search))}"
     )
@@ -1023,12 +1009,17 @@ Rules: NEVER guess fake stats; if exact last-5 toss record is unavailable via se
 
 def check_and_send_delay_update(m, live, now_bdt):
     status = str(live.get("status") or "").strip()
+    st_low = status.lower()
+    # Prevent false delay alerts when CricAPI simply states scheduled start time
+    if "match starts at" in st_low or "starts at" in st_low:
+        return False
+
     espn_line = str(live.get("_espn_line") or "").strip()
     blob = f"{status} {espn_line}".lower()
 
     has_delay_kw = any(k in blob for k in DELAY_KEYWORDS)
     toss_dt = datetime.fromisoformat(m["toss_bdt"])
-    is_silent_delay = (now_bdt >= toss_dt + timedelta(minutes=12)) and not live.get("tossWinner") and not live.get("score") and not live.get("matchStarted")
+    is_silent_delay = (now_bdt >= toss_dt + timedelta(minutes=20)) and not live.get("tossWinner") and not live.get("score") and not live.get("matchStarted")
     if not has_delay_kw and not is_silent_delay:
         return False
 
@@ -1038,16 +1029,16 @@ def check_and_send_delay_update(m, live, now_bdt):
         needed_shift = int((now_bdt + timedelta(minutes=25) - start_dt).total_seconds() // 60)
         m["delay_shift_min"] = min(max(int(m.get("delay_shift_min", 0)), needed_shift), 180)
 
-    sig_key = f"{status.lower()[:50]}|{m['delay_shift_min'] // 30}"
+    sig_key = f"{st_low[:50]}|{m['delay_shift_min'] // 30}"
     if sig_key == m.get("last_delay_sig"):
         return True
 
     ai_delay, ai_ok, _ = ask_gemini_json(
         f"Check live cricket match delay update via Google Search for {m['team_a']} vs {m['team_b']} at {m['venue']} today. "
         f"Current API status: '{status or 'Toss Delayed'}'. "
-        f"Return ONLY JSON: {{\"reason\": \"Rain / Wet Outfield / Previous Match Overrun / Toss Delayed\", "
-        f"\"next_inspection\": \"Revised toss or inspection time in BDT (or Pending)\", "
-        f"\"dew_impact\": \"1 short line on how delay affects dew/toss decision\"}}",
+        f"Return ONLY JSON: {{\"reason\": \"Rain / Wet Outfield / Toss Delayed\", "
+        f"\"next_inspection\": \"Revised time in BDT (or Pending)\", "
+        f"\"dew_impact\": \"1 short line on delay impact\"}}",
         use_search=True
     )
 
@@ -1056,14 +1047,13 @@ def check_and_send_delay_update(m, live, now_bdt):
     dew_imp = ai_delay.get("dew_impact") if ai_ok else "Later start may increase evening dew / shorten overs."
 
     msg = (
-        f"⏳ <b>TOSS / MATCH DELAY UPDATE</b>\n"
-        f"🔵 <b>{esc(m['team_a'])}</b> vs 🟠 <b>{esc(m['team_b'])}</b>\n"
+        f"⏳ <b>MATCH DELAY UPDATE</b>\n"
+        f"<b>{esc(m['team_a'])} vs {esc(m['team_b'])}</b>\n"
         f"🏟️ <i>{esc(m['venue'])}</i>\n\n"
-        f"• <b>Original Toss:</b> <code>{toss_dt.strftime('%I:%M %p BDT')}</code> ➔ <b>Status:</b> <code>DELAYED</code>\n"
-        f"• <b>Reason:</b> <code>{esc(reason)}</code>\n"
-        f"• <b>Next Inspection / Update:</b> <code>{esc(next_insp)}</code>\n"
-        f"• <b>Delay Impact:</b> <i>{esc(dew_imp)}</i>\n\n"
-        f"<blockquote>🔄 <b>Auto-Shift Active (+{m['delay_shift_min']}m):</b> Windows shifted automatically. Checking every 15m (Credit-Capped).</blockquote>"
+        f"• <b>Reason:</b> {esc(reason)}\n"
+        f"• <b>Next Update:</b> {esc(next_insp)}\n"
+        f"• <b>Impact:</b> <i>{esc(dew_imp)}</i>\n\n"
+        f"<blockquote>🔄 Auto-Shift Active (+{m['delay_shift_min']}m). Checking every 15m.</blockquote>"
     )
     if send_telegram(msg):
         m["last_delay_sig"] = sig_key
@@ -1081,25 +1071,27 @@ Match Situation: {target_info or 'Pre-1st Innings'}
 
 Output ONLY valid JSON:
 {{
-  "squad_summary": "1 crisp sentence comparing confirmed Playing XI strengths, bowling/batting depth vs pitch",
-  "squad_veto_team": "None OR exact team name that has a major XI red flag (weak death bowling/missing stars)",
+  "squad_summary": "1 crisp sentence comparing confirmed Playing XI strengths vs pitch",
+  "squad_veto_team": "None OR exact team name with a major XI red flag",
   "veto_reason": "short reason if veto applies else None",
   "squad_edge_adj_a": 0.0,
-  "tactical_note": "1 crisp sentence on why favored team wins or why match is 50/50"
+  "tactical_note": "1 crisp sentence on why the favored team has the edge",
+  "risk_note": "1 short sentence on the main risk to watch out for"
 }}
 Rules: Keep squad_edge_adj_a strictly between -5.0 and +5.0 (positive favors {m['team_a']}, negative favors {m['team_b']})."""
 
     ai, ai_ok, _ = ask_gemini_json(prompt, use_search=True)
     if not ai_ok:
-        return base_prob_a, "Playing XI Search unavailable (math-only audit)", "None", "", False
+        return base_prob_a, "Playing XI Search unavailable (math-only audit)", "None", "", "Check lineups manually.", False
 
     adj = max(min(float(ai.get("squad_edge_adj_a") or 0.0), 5.0), -5.0)
-    adj_prob_a = round(min(max(base_prob_a + adj, 10.0), 90.0), 1)
+    adj_prob_a = round(min(max(base_prob_a + adj, 12.0), 88.0), 1)
     summary = str(ai.get("squad_summary") or "Full-strength XIs reported.")
     veto_team = str(ai.get("squad_veto_team") or "None")
     veto_reason = str(ai.get("veto_reason") or "")
     tactical = str(ai.get("tactical_note") or "")
-    return adj_prob_a, summary, veto_team, (veto_reason if veto_team.lower() != "none" else tactical), True
+    risk = str(ai.get("risk_note") or "Early powerplay wickets can flip momentum.")
+    return adj_prob_a, summary, veto_team, (veto_reason if veto_team.lower() != "none" else tactical), risk, True
 
 
 def run_session2_confirmed_toss(m, state, odds_events, now_bdt, rss_titles=None):
@@ -1113,7 +1105,7 @@ def run_session2_confirmed_toss(m, state, odds_events, now_bdt, rss_titles=None)
         check_and_send_delay_update(m, live, now_bdt)
         return
 
-    toss_str = f"{toss_winner} won toss & elected to {toss_choice.upper()}" if toss_winner else (status_txt or espn_line or "Match Live")
+    toss_str = f"{toss_winner} won toss & chose to {toss_choice.upper()}" if toss_winner else (status_txt or espn_line or "Match Live")
     ta, tb = m["team_a"], m["team_b"]
     is_odi = m["match_type"] == "ODI"
     start_dt = datetime.fromisoformat(m["start_bdt"])
@@ -1144,9 +1136,9 @@ def run_session2_confirmed_toss(m, state, odds_events, now_bdt, rss_titles=None)
     chasing_team = tb if bat_first == ta else ta
     dew_boost = 4.5 if wx["high_dew"] else 1.5
     base_a = true_a if odds_ok else 50.0
-    base_a = min(base_a + dew_boost, 88.0) if chasing_team == ta else max(base_a - dew_boost, 12.0)
+    base_a = min(base_a + dew_boost, 86.0) if chasing_team == ta else max(base_a - dew_boost, 14.0)
 
-    prob_a, squad_summary, veto_team, squad_note, ai_ok = run_squad_audit_and_fair_prob(
+    prob_a, squad_summary, veto_team, squad_note, risk_note, ai_ok = run_squad_audit_and_fair_prob(
         m, live, wx, "Confirmed Post-Toss & Playing XI", base_a
     )
     prob_b = round(100.0 - prob_a, 1)
@@ -1156,18 +1148,26 @@ def run_session2_confirmed_toss(m, state, odds_events, now_bdt, rss_titles=None)
     fav_odds = (odds_a if fav_team == ta else odds_b) if odds_ok else None
     fav_edge = round((prob_a - true_a) if fav_team == ta else (prob_b - true_b), 1) if odds_ok else 0.0
 
+    sessions = build_direct_sessions(par_mean, par_std, eff_max_ov=(50.0 if is_odi else 20.0), is_odi=is_odi, is_chasing=False, dew_high=wx["high_dew"])
+    sess_lines = "\n".join(f"• <b>{s['label']}:</b> Expected <code>{s['lo']}–{s['hi']}</code> ➔ {s['call']}" for s in sessions)
+
     squad_vetoed = (veto_team.lower() != "none") and team_match(fav_team, veto_team)
     is_dls = any(k in status_txt.lower() for k in ("dls", "d/l", "reduced", "rain"))
+    best_sess = next((s for s in sessions if s["side"] in ("OVER", "UNDER") and s["prob"] >= 70.0), None)
 
     if is_dls:
-        verdict = "⛔ <b>MATCH CALL: HARD SKIP (RAIN / DLS VARIANCE)</b>\n<i>↳ Rain-affected match — A+ Sniper locked off.</i>"
+        match_call_line = "⛔ <b>SKIP (Rain/DLS Variance)</b>"
+        verdict = "⛔ <b>NO A+ SNIPER:</b> Rain-affected match — high variance."
     elif squad_vetoed:
-        verdict = f"⛔ <b>MATCH CALL: SKIP (SQUAD RISK)</b>\n<i>↳ Squad Audit Veto on {esc(fav_team)}: {esc(squad_note)}</i>"
-    elif (odds_ok and fav_prob >= 72.0 and fav_edge >= 4.5) or (odds_ok and fav_prob >= 78.0 and fav_edge >= -1.0) or (not odds_ok and fav_prob >= 78.0 and ai_ok):
+        match_call_line = f"⛔ <b>SKIP (Squad Veto on {esc(fav_team)})</b>"
+        verdict = f"⛔ <b>NO A+ SNIPER:</b> Squad risk on {esc(fav_team)} ({esc(squad_note)})."
+    elif (odds_ok and fav_prob >= 68.0 and fav_edge >= 2.0) or (odds_ok and fav_prob >= 72.0 and fav_edge >= -1.5) or (not odds_ok and fav_prob >= 70.0 and ai_ok):
         odds_tag = f" @ <code>{fav_odds}</code>" if fav_odds else ""
+        match_call_line = f"✅ <b>BET: {esc(fav_team)} WIN</b>{odds_tag} ({fav_prob}%)"
         verdict = (
-            f"🎯 <b>A+ SNIPER PICK: <code>{esc(fav_team)} WIN</code>{odds_tag} ({fav_prob}%)</b>\n"
-            f"<i>↳ {esc(squad_note or 'Pitch, dew, market & Playing XI all aligned.')}</i>"
+            f"🎯 <b>A+ SNIPER PICK: {esc(fav_team).upper()} WIN{odds_tag} ({fav_prob}%)</b>\n"
+            f"• <b>Why:</b> {esc(squad_note or 'Pitch, dew & Playing XI all aligned.')}\n"
+            f"• <b>Risk:</b> {esc(risk_note)}"
         )
         m["sniper_picks"].append({
             "label": f"{fav_team} WIN" + (f" @ {fav_odds}" if fav_odds else ""),
@@ -1176,24 +1176,31 @@ def run_session2_confirmed_toss(m, state, odds_events, now_bdt, rss_titles=None)
             "team": fav_team,
             "odds": fav_odds
         })
+    elif best_sess:
+        match_call_line = f"⛔ <b>SKIP</b> ({esc(ta)} {prob_a}% vs {esc(tb)} {prob_b}%)"
+        verdict = (
+            f"🎯 <b>A+ SESSION SNIPER: {esc(best_sess['label']).upper()} {best_sess['side']} ({int(round(best_sess['prob']))}%)</b>\n"
+            f"• <b>Why:</b> Match winner is close, but pitch par projects <code>{best_sess['lo']}–{best_sess['hi']}</code>.\n"
+            f"• <b>Risk:</b> {esc(risk_note)}"
+        )
     else:
-        verdict = f"⛔ <b>MATCH CALL: SKIP (NO A+ SNIPER YET)</b>\n<i>↳ Close matchup ({esc(ta)} {prob_a}% vs {esc(tb)} {prob_b}%) — waiting for 1st Innings Break.</i>"
+        match_call_line = f"⛔ <b>SKIP</b> ({esc(ta)} {prob_a}% vs {esc(tb)} {prob_b}%)"
+        verdict = "⛔ <b>NO A+ SNIPER YET:</b> Close matchup — waiting for 1st Innings Break."
 
-    sessions = build_direct_sessions(par_mean, par_std, eff_max_ov=(50.0 if is_odi else 20.0), is_odi=is_odi, is_chasing=False, dew_high=wx["high_dew"])
-    sess_lines = "\n".join(f"• <b>{s['label']}:</b> Expected <code>{s['lo']}–{s['hi']}</code> ➔ Lean: {s['lean']}" for s in sessions)
     live_sc = ""
     if live.get("score"):
         sc0 = live["score"][0]
-        live_sc = f"\n🏏 <b>Live:</b> <code>{esc(sc0.get('inning',''))}: {sc0.get('r',0)}/{sc0.get('w',0)} ({sc0.get('o',0)} ov)</code>"
-    odds_txt = f"{esc(ta)} <code>{odds_a}</code> vs {esc(tb)} <code>{odds_b}</code>" if odds_ok else "<code>N/A (Market Unlisted/Suspended)</code>"
+        live_sc = f"\n🏏 <b>Live:</b> <code>{esc(sc0.get('inning',''))} {sc0.get('r',0)}/{sc0.get('w',0)} ({sc0.get('o',0)} ov)</code>"
+    odds_txt = f"{esc(ta)} <code>{odds_a}</code> vs {esc(tb)} <code>{odds_b}</code>" if odds_ok else "N/A"
 
     msg = (
-        f"🪙 <b>CONFIRMED TOSS &amp; 1ST INN DIRECT CALL</b>\n"
-        f"🔵 <b>{esc(ta)}</b> vs 🟠 <b>{esc(tb)}</b>\n"
-        f"📢 <b>Toss:</b> <code>{esc(toss_str)}</code>{live_sc}\n"
+        f"🪙 <b>CONFIRMED TOSS &amp; DIRECT CALL</b>\n"
+        f"<b>{esc(ta)} vs {esc(tb)}</b> ({esc(m['match_type'])})\n\n"
+        f"📢 <b>Toss:</b> {esc(toss_str)}{live_sc}\n"
         f"👥 <b>Squad Audit:</b> <i>{esc(squad_summary)}</i>\n"
-        f"📊 <b>Live Odds:</b> {odds_txt} | <b>Model:</b> 🔵 <code>{prob_a}%</code> vs 🟠 <code>{prob_b}%</code>\n\n"
-        f"🔢 <b>1ST INNINGS SESSIONS ({esc(bat_first)} Batting)</b>\n"
+        f"📊 <b>Odds:</b> {odds_txt} | <b>Model:</b> {esc(ta)} <code>{prob_a}%</code> vs {esc(tb)} <code>{prob_b}%</code>\n\n"
+        f"<b>DIRECT CALLS ({esc(bat_first)} Batting)</b>\n"
+        f"• <b>Match Winner:</b> {match_call_line}\n"
         f"{sess_lines}\n\n"
         f"<blockquote>{verdict}</blockquote>\n"
         f"{health_badge(venue_ok=m.get('venue') not in ('', 'Venue Pending'), wx_ok=wx['ok'], squad_ok=ai_ok, odds_ok=odds_ok)}"
@@ -1228,16 +1235,16 @@ def run_session3_pp_review(m, state, rss_titles=None):
     rem_ov = max(eff_max_ov - overs_dec, 0.0)
     w_fac = DLS_W[min(wkts, 10)]
     revised_full = runs + (rem_ov * max(crr * 0.94, 5.2 if is_odi else 6.2) * w_fac)
-    lo_f, hi_f, lean_f = session_lean(revised_full, scaled_par, max(6.0, par_std * 0.75))
+    lo_f, hi_f, call_f, _, _ = session_call(revised_full, scaled_par, max(10.0, par_std * 0.85))
 
     m.setdefault("cached_pre_toss", {})["actual_pp1_runs"] = runs
     dls_tag = " • 🌧️ SHORTENED" if is_dls else ""
     msg = (
-        f"⚡ <b>1ST INN POWERPLAY REVIEW ({overs_raw} OV{dls_tag})</b>\n"
-        f"🏏 <b>{esc(inn1.get('inning', m['team_a']))}:</b> <code>{runs}/{wkts}</code> • CRR: <code>{crr}</code>\n\n"
-        f"🔄 <b>REVISED 1ST INNINGS PROJECTION ({int(eff_max_ov)} OV)</b>\n"
-        f"• <b>Final 1st Inn Total:</b> Expected <code>{lo_f}–{hi_f}</code> ➔ Lean: {lean_f}\n\n"
-        f"<blockquote>📈 <b>Momentum:</b> At <code>{runs}/{wkts}</code> ({overs_raw} ov), projected par is <code>{int(round(revised_full))}</code> vs baseline <code>{int(round(scaled_par))}</code>.</blockquote>"
+        f"⚡ <b>POWERPLAY REVIEW ({overs_raw} OV{dls_tag})</b>\n"
+        f"🏏 <b>{esc(inn1.get('inning', m['team_a']))}:</b> <code>{runs}/{wkts}</code> (CRR <code>{crr}</code>)\n\n"
+        f"<b>REVISED 1ST INNINGS ({int(eff_max_ov)} OV)</b>\n"
+        f"• <b>Final Total:</b> Expected <code>{lo_f}–{hi_f}</code> ➔ {call_f}\n\n"
+        f"<blockquote>📈 At <code>{runs}/{wkts}</code> ({overs_raw} ov), revised par is <b>{int(round(revised_full))}</b> vs pre-match par <b>{int(round(scaled_par))}</b>.</blockquote>"
     )
     if send_telegram(msg):
         m["sent"]["pp_review"] = True
@@ -1279,7 +1286,7 @@ def run_session4_innings_break(m, state, odds_events, rss_titles=None):
     scale = max(8.0, (26.0 if is_odi else 18.0) * math.sqrt(ratio))
     dew_runs = (6.0 if wx["high_dew"] else 0.0) * ratio
     logit = ((eff_par + dew_runs - target) / scale) + (0.18 if wx["high_dew"] else 0.0)
-    raw_chase_p = round(min(max(100.0 / (1.0 + math.exp(-logit)), 12.0), 88.0), 1)
+    raw_chase_p = round(min(max(100.0 / (1.0 + math.exp(-logit)), 14.0), 86.0), 1)
     base_prob_a = raw_chase_p if chasing_team == m["team_a"] else round(100.0 - raw_chase_p, 1)
 
     fresh_events = fetch_odds_events(state, sport_key=m.get("odds_sport_key")) if m.get("odds_sport_key") else odds_events
@@ -1288,9 +1295,9 @@ def run_session4_innings_break(m, state, odds_events, rss_titles=None):
     odds_ok = bool(odds_a and odds_b and true_a is not None)
 
     if is_dls:
-        prob_a, squad_summary, veto_team, squad_note, ai_ok = base_prob_a, "Rain-shortened match — high variance.", "None", "", True
+        prob_a, squad_summary, veto_team, squad_note, risk_note, ai_ok = base_prob_a, "Rain-shortened match — high variance.", "None", "", "Shortened overs create lottery variance.", True
     else:
-        prob_a, squad_summary, veto_team, squad_note, ai_ok = run_squad_audit_and_fair_prob(
+        prob_a, squad_summary, veto_team, squad_note, risk_note, ai_ok = run_squad_audit_and_fair_prob(
             m, live, wx, "1st Innings Break", base_prob_a,
             target_info=f"{defending_team} scored {first_score}/{inn1_wkts} ({inn1.get('o',0)} ov); {chasing_team} needs {target} in {eff_max_ov:.0f} overs (RRR {req_rr})."
         )
@@ -1308,21 +1315,26 @@ def run_session4_innings_break(m, state, odds_events, rss_titles=None):
         par_mean, par_std, eff_max_ov=eff_max_ov, is_odi=is_odi,
         is_chasing=True, target=target, dew_high=wx["high_dew"]
     )
-    sess_lines = "\n".join(f"• <b>{s['label']}:</b> Expected <code>{s['lo']}–{s['hi']}</code> ➔ Lean: {s['lean']}" for s in sessions)
+    sess_lines = "\n".join(f"• <b>{s['label']}:</b> Expected <code>{s['lo']}–{s['hi']}</code> ➔ {s['call']}" for s in sessions)
     if not sess_lines:
-        sess_lines = f"• <b>Short Chase Cap:</b> All runs strictly capped at Target <code>{target}</code>."
+        sess_lines = f"• <b>Short Chase Cap:</b> Capped at Target <code>{target}</code>."
 
     squad_vetoed = (veto_team.lower() != "none") and team_match(fav_team, veto_team)
+    best_sess = next((s for s in sessions if s["side"] in ("OVER", "UNDER") and s["prob"] >= 70.0), None)
 
     if is_dls:
-        verdict = "⛔ <b>MATCH CALL: HARD SKIP (DLS / RAIN VARIANCE)</b>\n<i>↳ Rain-shortened overs create extreme lottery variance — A+ Sniper disabled.</i>"
+        match_call_line = "⛔ <b>SKIP (DLS Variance)</b>"
+        verdict = "⛔ <b>NO A+ SNIPER:</b> Rain-shortened overs — A+ Sniper disabled."
     elif squad_vetoed:
-        verdict = f"⛔ <b>MATCH CALL: SKIP (SQUAD RISK)</b>\n<i>↳ Squad Audit Veto on {esc(fav_team)}: {esc(squad_note)}</i>"
-    elif (odds_ok and fav_prob >= 72.0 and fav_edge >= 4.0) or (odds_ok and fav_prob >= 78.0 and fav_edge >= -2.0) or (not odds_ok and fav_prob >= 78.0 and ai_ok):
+        match_call_line = f"⛔ <b>SKIP (Squad Veto on {esc(fav_team)})</b>"
+        verdict = f"⛔ <b>NO A+ SNIPER:</b> Squad risk on {esc(fav_team)} ({esc(squad_note)})."
+    elif (odds_ok and fav_prob >= 68.0 and fav_edge >= 2.0) or (odds_ok and fav_prob >= 72.0 and fav_edge >= -2.0) or (not odds_ok and fav_prob >= 70.0 and ai_ok):
         odds_tag = f" @ <code>{fav_odds}</code>" if fav_odds else ""
+        match_call_line = f"✅ <b>BET: {esc(fav_team)} WIN</b>{odds_tag} ({fav_prob}%)"
         verdict = (
-            f"🎯 <b>A+ SNIPER PICK: <code>{esc(fav_team)} WIN</code>{odds_tag} ({fav_prob}%)</b>\n"
-            f"<i>↳ {esc(squad_note or 'Clear target-vs-par gap + Squad Audit passed.')}</i>"
+            f"🎯 <b>A+ SNIPER PICK: {esc(fav_team).upper()} WIN{odds_tag} ({fav_prob}%)</b>\n"
+            f"• <b>Why:</b> {esc(squad_note or f'Clear target ({target}) vs adaptive par ({int(round(eff_par))}) edge.')}\n"
+            f"• <b>Risk:</b> {esc(risk_note)}"
         )
         if not any(p.get("type") == "winner" and team_match(p.get("team", ""), fav_team) for p in m["sniper_picks"]):
             m["sniper_picks"].append({
@@ -1332,24 +1344,29 @@ def run_session4_innings_break(m, state, odds_events, rss_titles=None):
                 "team": fav_team,
                 "odds": fav_odds
             })
+    elif best_sess:
+        match_call_line = f"⛔ <b>SKIP</b> ({esc(chasing_team)} {chase_win_p}% vs {esc(defending_team)} {def_win_p}%)"
+        verdict = (
+            f"🎯 <b>A+ SESSION SNIPER: {esc(best_sess['label']).upper()} {best_sess['side']} ({int(round(best_sess['prob']))}%)</b>\n"
+            f"• <b>Why:</b> Target ({target}) forces clear pace — projects <code>{best_sess['lo']}–{best_sess['hi']}</code>.\n"
+            f"• <b>Risk:</b> {esc(risk_note)}"
+        )
     else:
-        verdict = f"⛔ <b>MATCH CALL: SKIP (NO A+ SNIPER EDGE)</b>\n<i>↳ Target ({target}) is too close to Adaptive Par ({int(round(eff_par))}) or lacks clear market edge.</i>"
+        match_call_line = f"⛔ <b>SKIP</b> ({esc(chasing_team)} {chase_win_p}% vs {esc(defending_team)} {def_win_p}%)"
+        verdict = f"⛔ <b>NO A+ SNIPER:</b> Target ({target}) is too close to Adaptive Par ({int(round(eff_par))})."
 
-    hdr = "🌗 <b>1ST INNINGS BREAK • 🌧️ RAIN-SHORTENED (DLS)</b>" if is_dls else "🌗 <b>1ST INNINGS BREAK • DIRECT CALL</b>"
-    odds_line = (
-        f"• <b>Live Break Odds:</b> {esc(m['team_a'])} <code>{odds_a}</code> vs {esc(m['team_b'])} <code>{odds_b}</code>"
-        if odds_ok else "• <b>Live Break Odds:</b> <code>Suspended / N/A</code> (No fake odds used)"
-    )
+    hdr = "🌗 <b>1ST INNINGS BREAK • 🌧️ DLS</b>" if is_dls else "🌗 <b>1ST INNINGS BREAK • DIRECT CALL</b>"
+    odds_txt = f"{esc(m['team_a'])} <code>{odds_a}</code> vs {esc(m['team_b'])} <code>{odds_b}</code>" if odds_ok else "Suspended / N/A"
 
     msg = (
         f"{hdr}\n"
-        f"🔵 <b>{esc(defending_team)}</b> <code>{first_score}/{inn1_wkts} ({inn1.get('o',0)} ov)</code> ➔ "
-        f"🟠 <b>{esc(chasing_team)}</b> needs <b><code>{target}</code></b> in <code>{eff_max_ov:.0f}</code> ov (<code>RRR {req_rr}</code>)\n"
-        f"🏟️ <b>Pitch &amp; Dew:</b> Adaptive Par <code>{int(round(eff_par))}</code> | {esc(wx['txt'])}\n"
+        f"<b>{esc(defending_team)}</b> <code>{first_score}/{inn1_wkts} ({inn1.get('o',0)} ov)</code>\n"
+        f"<b>Target:</b> {esc(chasing_team)} needs <b>{target}</b> in {eff_max_ov:.0f} ov (RRR <code>{req_rr}</code>)\n\n"
+        f"🏟️ <b>Pitch &amp; Dew:</b> Par <b>{int(round(eff_par))}</b> • {esc(wx['txt'])}\n"
         f"👥 <b>Squad Audit:</b> <i>{esc(squad_summary)}</i>\n"
-        f"{odds_line}\n"
-        f"📊 <b>Model Win Prob:</b> {esc(chasing_team)} <code>{chase_win_p}%</code> vs {esc(defending_team)} <code>{def_win_p}%</code>\n\n"
-        f"🔢 <b>2ND INNINGS SESSIONS (Capped at Target {target})</b>\n"
+        f"📊 <b>Odds:</b> {odds_txt}\n\n"
+        f"<b>DIRECT CALLS (2nd Innings)</b>\n"
+        f"• <b>Match Winner:</b> {match_call_line}\n"
         f"{sess_lines}\n\n"
         f"<blockquote>{verdict}</blockquote>\n"
         f"{health_badge(wx_ok=wx['ok'], squad_ok=ai_ok, odds_ok=odds_ok)}"
@@ -1390,31 +1407,31 @@ def run_session5_post_match_review(m, state, rss_titles=None):
                 if real_odds:
                     pnl = round(float(real_odds) - 1.0, 2)
                     record["net_units"] = round(record["net_units"] + pnl, 2)
-                    review_lines.append(f"{idx}. <b>{esc(p['label'])} ({p['conf']}%)</b> → ✅ <b>WON (+{pnl:.2f}u)</b>")
+                    review_lines.append(f"{idx}. <b>{esc(p['label'])} ({p['conf']}%)</b> ➔ ✅ <b>WON (+{pnl:.2f}u)</b>")
                 else:
-                    review_lines.append(f"{idx}. <b>{esc(p['label'])} ({p['conf']}%)</b> → ✅ <b>WON</b>")
+                    review_lines.append(f"{idx}. <b>{esc(p['label'])} ({p['conf']}%)</b> ➔ ✅ <b>WON</b>")
             elif won is False:
                 record["losses"] += 1
                 if real_odds:
                     record["net_units"] = round(record["net_units"] - 1.0, 2)
-                    review_lines.append(f"{idx}. <b>{esc(p['label'])} ({p['conf']}%)</b> → ❌ <b>LOST (-1.00u)</b>")
+                    review_lines.append(f"{idx}. <b>{esc(p['label'])} ({p['conf']}%)</b> ➔ ❌ <b>LOST (-1.00u)</b>")
                 else:
-                    review_lines.append(f"{idx}. <b>{esc(p['label'])} ({p['conf']}%)</b> → ❌ <b>LOST</b>")
+                    review_lines.append(f"{idx}. <b>{esc(p['label'])} ({p['conf']}%)</b> ➔ ❌ <b>LOST</b>")
             else:
-                review_lines.append(f"{idx}. <b>{esc(p['label'])} ({p['conf']}%)</b> → ⚪ <b>VOID / NO RESULT</b>")
+                review_lines.append(f"{idx}. <b>{esc(p['label'])} ({p['conf']}%)</b> ➔ ⚪ <b>VOID</b>")
 
     total = record["wins"] + record["losses"]
     acc = round((record["wins"] / total) * 100.0, 1) if total else 0.0
 
     msg = (
-        f"🏁 <b>MATCH ENDED &amp; A+ SNIPER REVIEW</b>\n"
-        f"🔵 <b>{esc(m['team_a'])}</b> vs 🟠 <b>{esc(m['team_b'])}</b>\n"
-        f"🏆 <b>Result:</b> <code>{esc(status or espn_line)}</code>\n"
-        f"📊 <b>Scorecard:</b> <i>{esc(score_summary or espn_line or 'Logged')}</i>\n\n"
-        f"📋 <b>THIS MATCH'S A+ SNIPER CALLS</b>\n"
+        f"🏁 <b>MATCH ENDED • A+ SNIPER REVIEW</b>\n"
+        f"<b>{esc(m['team_a'])} vs {esc(m['team_b'])}</b>\n"
+        f"🏆 <b>Result:</b> {esc(status or espn_line)}\n"
+        f"📊 <i>{esc(score_summary or espn_line or 'Logged')}</i>\n\n"
+        f"<b>SNIPER CALLS</b>\n"
         f"{chr(10).join(review_lines)}\n\n"
-        f"<blockquote>📈 <b>A+ SNIPER RECORD:</b> <code>{record['wins']}W - {record['losses']}L</code> | "
-        f"Success Rate: <b><code>{acc}%</code></b> | Verified Odds Net: <code>{record['net_units']:+.2f}u</code></blockquote>"
+        f"<blockquote>📈 <b>RECORD:</b> <code>{record['wins']}W - {record['losses']}L</code> | "
+        f"Accuracy: <b>{acc}%</b> | Net: <code>{record['net_units']:+.2f}u</code></blockquote>"
     )
     if send_telegram(msg):
         m["sent"]["post_match"] = True
@@ -1432,7 +1449,6 @@ def main():
     matches = state.get("matches", [])
     odds_events = []
 
-    # 1. Midnight Discovery (Runs ONCE per BDT day — 2 CricAPI credits)
     if is_new_day:
         print(f"🌙 New BDT Day ({today_str} • {ENGINE_VERSION}): Locking 24h schedule...")
         state["credits_used_today"] = 0
@@ -1446,7 +1462,6 @@ def main():
         send_session0_daily_schedule(today_str, discovered, state)
         matches = discovered
 
-    # 2. Single 9:00 AM Backup Sync ONLY if midnight returned 0 matches (or on manual run)
     elif IS_MANUAL_RUN or (not matches and now_bdt.hour >= 9 and not state.get("morning_sync_done")):
         odds_events = fetch_odds_events(state, force=IS_MANUAL_RUN)
         discovered = fetch_daily_matches_bdt(today_str, state, odds_events)
@@ -1464,7 +1479,6 @@ def main():
         print(f"💤 No active matches today ({now_bdt.strftime('%I:%M %p BDT')}). 0 credits used.")
         return
 
-    # Auto-expire old matches (> 4.5h past start for T20, > 8.5h for ODI)
     state_dirty = False
     for m in matches:
         sent = m.setdefault("sent", {})
@@ -1484,7 +1498,6 @@ def main():
     rss_titles = fetch_all_espn_rss()
     any_action = False
 
-    # 3. STRICT CHECKPOINT + MAX-ATTEMPTS GATEKEEPER (Max 7–9 credits per match!)
     for m in active_matches:
         sent = m["sent"]
         is_odi = m["match_type"] == "ODI"
@@ -1498,14 +1511,12 @@ def main():
         brk_s, brk_e = (195, 270) if is_odi else (85, 150)
         end_s, end_e = (360, 510) if is_odi else (185, 270)
 
-        # Stage 1: Pure Pre-Toss Hints (25m before toss until toss time — max 1 attempt)
         if not sent["pre_toss"] and (pre_toss_dt - timedelta(minutes=5) <= now_bdt <= toss_dt):
             if can_poll_stage(m, "pre_toss", max_attempts=1, gap_min=15, now_bdt=now_bdt):
                 mark_stage_poll(m, "pre_toss", now_bdt)
                 run_session1_pre_toss(m, state, rss_titles=rss_titles)
                 any_action = True
 
-        # Stage 2: Confirmed Toss / Delay Update (toss time to eff_start + 40m — max 3 attempts, 15m gap)
         elif not sent["toss_sessions"] and (toss_dt <= now_bdt <= eff_start + timedelta(minutes=40)):
             if can_poll_stage(m, "toss", max_attempts=3, gap_min=15, now_bdt=now_bdt):
                 mark_stage_poll(m, "toss", now_bdt)
@@ -1514,14 +1525,12 @@ def main():
                 run_session2_confirmed_toss(m, state, odds_events, now_bdt, rss_titles=rss_titles)
                 any_action = True
 
-        # Stage 3: 1st Inn Powerplay Review (eff_start + 30m to +65m — max 2 attempts, 15m gap)
         elif not sent["pp_review"] and (eff_start + timedelta(minutes=pp_s) <= now_bdt <= eff_start + timedelta(minutes=pp_e)):
             if can_poll_stage(m, "pp", max_attempts=2, gap_min=15, now_bdt=now_bdt):
                 mark_stage_poll(m, "pp", now_bdt)
                 run_session3_pp_review(m, state, rss_titles=rss_titles)
                 any_action = True
 
-        # Stage 4: 1st Innings Break & Direct Call (eff_start + 85m to +150m — max 2 attempts, 15m gap)
         elif not sent["innings_break"] and (eff_start + timedelta(minutes=brk_s) <= now_bdt <= eff_start + timedelta(minutes=brk_e)):
             if can_poll_stage(m, "break", max_attempts=2, gap_min=15, now_bdt=now_bdt):
                 mark_stage_poll(m, "break", now_bdt)
@@ -1530,7 +1539,6 @@ def main():
                 run_session4_innings_break(m, state, odds_events, rss_titles=rss_titles)
                 any_action = True
 
-        # Stage 5: Post-Match A+ Sniper Review (eff_start + 185m to +270m — max 2 attempts, 20m gap)
         elif not sent["post_match"] and (eff_start + timedelta(minutes=end_s) <= now_bdt <= eff_start + timedelta(minutes=end_e)):
             if can_poll_stage(m, "post", max_attempts=2, gap_min=20, now_bdt=now_bdt):
                 mark_stage_poll(m, "post", now_bdt)
@@ -1549,7 +1557,7 @@ def main():
             for x in active_matches
         ]
         send_telegram(
-            f"✅ <b>Manual Workflow Check ({ENGINE_VERSION} • {now_bdt.strftime('%I:%M %p BDT')})</b>\n"
+            f"✅ <b>Manual Workflow Check ({now_bdt.strftime('%I:%M %p BDT')})</b>\n"
             f"💳 CricAPI Hits: <code>{credit_label(state)}</code>\n\n"
             f"<b>Today's Active Radar ({len(upcoming)}):</b>\n" + "\n".join(upcoming)
         )
