@@ -1,190 +1,20 @@
 {
   "engine_version": "v22",
-  "schedule_date": "2026-11-29",
-  "credits_used_today": 46,
-  "api_hits": 44,
+  "schedule_date": "2026-11-30",
+  "credits_used_today": 2,
+  "api_hits": 46,
   "api_limit": 100,
-  "last_discovery_ts": "2026-11-29T00:00:29.958169+06:00",
+  "last_discovery_ts": "2026-11-30T00:00:29.715451+06:00",
   "morning_sync_done": false,
   "odds_cache": [],
   "odds_cache_ts": "",
   "matches": [
     {
-      "id": "4ae8ce2a-71cb-47ba-a045-e5a17d3f249b",
-      "name": "Brisbane Heat Women vs Perth Scorchers Women, T20",
-      "team_a": "Brisbane Heat Women",
-      "team_b": "Perth Scorchers Women",
-      "venue": "Karen Rolton Oval, Adelaide, South Australia",
-      "series": "Womens Big Bash League 2026",
-      "match_type": "T20",
-      "is_womens": true,
-      "toss_offset_min": 45,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "match starts at nov 29, 01:00 gmt|0",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-11-29T05:50:21.583380+06:00"
-        },
-        "toss": {
-          "count": 3,
-          "last": "2026-11-29T06:50:21.920595+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-11-29T07:50:24.253642+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-11-29T08:40:22.125216+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-11-29T10:25:28.956037+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": false,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 152.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 11:30 AM (Day) | Rain 24% | Hum 53% | Dew 7.1°C (Low)",
-        "wx_ok": true
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-11-29",
-      "start_bdt": "2026-11-29T07:00:00+06:00",
-      "toss_bdt": "2026-11-29T06:15:00+06:00",
-      "pre_toss_bdt": "2026-11-29T05:55:00+06:00"
-    },
-    {
-      "id": "7b23c327-5e07-441a-a2c8-eff30ce65071",
-      "name": "Adelaide Strikers Women vs Hobart Hurricanes Women, T20",
-      "team_a": "Adelaide Strikers Women",
-      "team_b": "Hobart Hurricanes Women",
-      "venue": "Karen Rolton Oval, Adelaide, South Australia",
-      "series": "Womens Big Bash League 2026",
-      "match_type": "T20",
-      "is_womens": true,
-      "toss_offset_min": 45,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 15,
-      "last_delay_sig": "match starts at nov 29, 04:30 gmt|0",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-11-29T09:20:21.497692+06:00"
-        },
-        "toss": {
-          "count": 3,
-          "last": "2026-11-29T10:20:22.530571+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-11-29T11:25:17.500135+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-11-29T12:25:24.287770+06:00"
-        },
-        "post": {
-          "count": 1,
-          "last": "2026-11-29T13:50:21.405170+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": false,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 152.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 03:00 PM (Day) | Rain 33% | Hum 53% | Dew 8.6°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 58
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-11-29",
-      "start_bdt": "2026-11-29T10:30:00+06:00",
-      "toss_bdt": "2026-11-29T09:45:00+06:00",
-      "pre_toss_bdt": "2026-11-29T09:25:00+06:00"
-    },
-    {
-      "id": "7c8aa4bc-2b41-4d9b-973a-c9eb42820e0c",
-      "name": "Australia vs England, T20",
-      "team_a": "Australia",
-      "team_b": "England",
-      "venue": "Sydney Cricket Ground, Sydney",
-      "series": "England tour of Australia, 2026",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-11-29T13:20:22.394293+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-11-29T14:00:31.880624+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-11-29T15:00:33.957395+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-11-29T16:00:32.776733+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-11-29T17:45:22.698220+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 166.0,
-        "par_std": 14.5,
-        "dew_high": true,
-        "wx_txt": "Local 07:15 PM (Night) | Rain 33% | Hum 86% | Dew 18.5°C (High)",
-        "wx_ok": true,
-        "actual_pp1_runs": 68
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-11-29",
-      "start_bdt": "2026-11-29T14:15:00+06:00",
-      "toss_bdt": "2026-11-29T13:45:00+06:00",
-      "pre_toss_bdt": "2026-11-29T13:25:00+06:00"
-    },
-    {
-      "id": "55420f33-33d4-47f7-a712-04b690203485",
-      "name": "Abu Dhabi Knight Riders vs Sharjah Warriorz, T20",
+      "id": "044db89c-4401-44ef-bfab-1b66d2129491",
+      "name": "Abu Dhabi Knight Riders vs MI Emirates, T20",
       "team_a": "Abu Dhabi Knight Riders",
-      "team_b": "Sharjah Warriorz",
-      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "team_b": "MI Emirates",
+      "venue": "Venue Pending",
       "series": "International League T20 2026",
       "match_type": "T20",
       "is_womens": false,
@@ -193,105 +23,20 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-11-29T15:05:21.048318+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-11-29T15:50:27.512821+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-11-29T16:50:21.454530+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-11-29T17:40:20.920779+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-11-29T19:30:27.138303+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": false,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 166.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 02:00 PM (Day) | Rain 0% | Hum 34% | Dew 11.9°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 84
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-11-29",
-      "start_bdt": "2026-11-29T16:00:00+06:00",
-      "toss_bdt": "2026-11-29T15:30:00+06:00",
-      "pre_toss_bdt": "2026-11-29T15:10:00+06:00"
-    },
-    {
-      "id": "5fb1a137-66fe-49dd-9fd3-a8eb38d45ec1",
-      "name": "Desert Vipers vs Gulf Giants, T20",
-      "team_a": "Desert Vipers",
-      "team_b": "Gulf Giants",
-      "venue": "Dubai International Cricket Stadium, Dubai",
-      "series": "International League T20 2026",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-11-29T19:35:17.629437+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-11-29T20:20:23.230340+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-11-29T21:00:32.744457+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-11-29T22:10:21.732337+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-11-29T23:55:21.464326+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": true,
-        "wx_txt": "Local 06:30 PM (Night) • Rain 0% • Hum 56% • Dew 16.9°C (High)",
-        "wx_ok": true,
-        "actual_pp1_runs": 30
-      },
+      "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2026-11-29",
-      "start_bdt": "2026-11-29T20:30:00+06:00",
-      "toss_bdt": "2026-11-29T20:00:00+06:00",
-      "pre_toss_bdt": "2026-11-29T19:40:00+06:00"
+      "match_date_bdt": "2026-11-30",
+      "start_bdt": "2026-11-30T20:30:00+06:00",
+      "toss_bdt": "2026-11-30T20:00:00+06:00",
+      "pre_toss_bdt": "2026-11-30T19:40:00+06:00"
     }
   ],
   "paper_record": {
