@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-01",
-  "credits_used_today": 2,
-  "api_hits": 10,
+  "credits_used_today": 3,
+  "api_hits": 1,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-01T00:00:31.905038+06:00",
   "morning_sync_done": false,
@@ -14,7 +14,7 @@
       "name": "Brisbane Heat Women vs Melbourne Renegades Women, T20",
       "team_a": "Brisbane Heat Women",
       "team_b": "Melbourne Renegades Women",
-      "venue": "Venue Pending",
+      "venue": "Junction Oval, Melbourne",
       "series": "Womens Big Bash League 2026",
       "match_type": "T20",
       "is_womens": true,
@@ -23,15 +23,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-01T04:50:23.191389+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 11:00 AM (Day) • Rain 0% • Hum 58% • Dew 8.3°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-01",
       "start_bdt": "2026-12-01T06:00:00+06:00",
