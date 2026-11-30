@@ -1,20 +1,78 @@
 {
   "engine_version": "v22",
-  "schedule_date": "2026-11-30",
-  "credits_used_today": 10,
-  "api_hits": 8,
+  "schedule_date": "2026-12-01",
+  "credits_used_today": 2,
+  "api_hits": 10,
   "api_limit": 100,
-  "last_discovery_ts": "2026-11-30T00:00:29.715451+06:00",
+  "last_discovery_ts": "2026-12-01T00:00:31.905038+06:00",
   "morning_sync_done": false,
   "odds_cache": [],
   "odds_cache_ts": "",
   "matches": [
     {
-      "id": "044db89c-4401-44ef-bfab-1b66d2129491",
-      "name": "Abu Dhabi Knight Riders vs MI Emirates, T20",
-      "team_a": "Abu Dhabi Knight Riders",
-      "team_b": "MI Emirates",
-      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "id": "087f0b61-a596-49d9-9b3d-0616b5e80fec",
+      "name": "Brisbane Heat Women vs Melbourne Renegades Women, T20",
+      "team_a": "Brisbane Heat Women",
+      "team_b": "Melbourne Renegades Women",
+      "venue": "Venue Pending",
+      "series": "Womens Big Bash League 2026",
+      "match_type": "T20",
+      "is_womens": true,
+      "toss_offset_min": 45,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-01",
+      "start_bdt": "2026-12-01T06:00:00+06:00",
+      "toss_bdt": "2026-12-01T05:15:00+06:00",
+      "pre_toss_bdt": "2026-12-01T04:55:00+06:00"
+    },
+    {
+      "id": "93251275-ecae-4913-82ba-da8ee745cf9b",
+      "name": "Bangladesh vs South Africa, T20",
+      "team_a": "Bangladesh",
+      "team_b": "South Africa",
+      "venue": "Venue Pending",
+      "series": "Bangladesh tour of South Africa, 2026",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-01",
+      "start_bdt": "2026-12-01T17:30:00+06:00",
+      "toss_bdt": "2026-12-01T17:00:00+06:00",
+      "pre_toss_bdt": "2026-12-01T16:40:00+06:00"
+    },
+    {
+      "id": "9176678a-f1c2-4d7f-b00c-dfc531016a52",
+      "name": "Gulf Giants vs Sharjah Warriorz, T20",
+      "team_a": "Gulf Giants",
+      "team_b": "Sharjah Warriorz",
+      "venue": "Venue Pending",
       "series": "International League T20 2026",
       "match_type": "T20",
       "is_womens": false,
@@ -23,48 +81,20 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-11-30T19:35:18.466302+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-11-30T20:20:21.677945+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-11-30T21:20:24.284156+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-11-30T22:10:24.438457+06:00"
-        },
-        "post": {
-          "count": 1,
-          "last": "2026-11-30T23:35:18.742128+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": true,
-        "wx_txt": "Local 06:30 PM (Night) • Rain 0% • Hum 54% • Dew 17.1°C (High)",
-        "wx_ok": true,
-        "actual_pp1_runs": 35
-      },
+      "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2026-11-30",
-      "start_bdt": "2026-11-30T20:30:00+06:00",
-      "toss_bdt": "2026-11-30T20:00:00+06:00",
-      "pre_toss_bdt": "2026-11-30T19:40:00+06:00"
+      "match_date_bdt": "2026-12-01",
+      "start_bdt": "2026-12-01T20:30:00+06:00",
+      "toss_bdt": "2026-12-01T20:00:00+06:00",
+      "pre_toss_bdt": "2026-12-01T19:40:00+06:00"
     }
   ],
   "paper_record": {
