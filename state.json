@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-03",
-  "credits_used_today": 2,
-  "api_hits": 26,
+  "credits_used_today": 3,
+  "api_hits": 1,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-03T00:16:11.456601+06:00",
   "morning_sync_done": false,
@@ -1389,7 +1389,7 @@
       "name": "Brisbane Heat Women vs Perth Scorchers Women, T20",
       "team_a": "Brisbane Heat Women",
       "team_b": "Perth Scorchers Women",
-      "venue": "Venue Pending",
+      "venue": "W.A.C.A. Ground, Perth",
       "series": "Womens Big Bash League 2026",
       "match_type": "T20",
       "is_womens": true,
@@ -1398,15 +1398,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-03T04:50:23.157772+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 152.0,
+        "par_std": 12.5,
+        "dew_high": false,
+        "wx_txt": "Local 08:00 AM (Day) • Rain 0% • Hum 42% • Dew 6.5°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-03",
       "start_bdt": "2026-12-03T06:00:00+06:00",
