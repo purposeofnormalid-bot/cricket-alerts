@@ -1,10 +1,10 @@
 {
   "engine_version": "v22",
-  "schedule_date": "2026-12-02",
-  "credits_used_today": 26,
-  "api_hits": 24,
+  "schedule_date": "2026-12-03",
+  "credits_used_today": 2,
+  "api_hits": 26,
   "api_limit": 100,
-  "last_discovery_ts": "2026-12-02T00:00:35.621032+06:00",
+  "last_discovery_ts": "2026-12-03T00:16:11.456601+06:00",
   "morning_sync_done": false,
   "odds_cache": [
     {
@@ -18,11 +18,11 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-02T15:55:19Z",
+          "last_update": "2026-12-02T18:15:30Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:19Z",
+              "last_update": "2026-12-02T18:15:30Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -39,11 +39,11 @@
         {
           "key": "tab",
           "title": "TAB",
-          "last_update": "2026-12-02T15:54:53Z",
+          "last_update": "2026-12-02T18:16:10Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:53Z",
+              "last_update": "2026-12-02T18:16:10Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -60,11 +60,11 @@
         {
           "key": "pointsbetau",
           "title": "PointsBet (AU)",
-          "last_update": "2026-12-02T15:55:22Z",
+          "last_update": "2026-12-02T18:15:55Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:22Z",
+              "last_update": "2026-12-02T18:15:55Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -81,11 +81,11 @@
         {
           "key": "smarkets",
           "title": "Smarkets",
-          "last_update": "2026-12-02T15:55:01Z",
+          "last_update": "2026-12-02T18:15:54Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:15:54Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -99,7 +99,7 @@
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:15:54Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -116,11 +116,11 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-02T15:55:01Z",
+          "last_update": "2026-12-02T18:15:29Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:15:29Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -137,11 +137,11 @@
         {
           "key": "neds",
           "title": "Neds",
-          "last_update": "2026-12-02T15:54:29Z",
+          "last_update": "2026-12-02T18:15:44Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:29Z",
+              "last_update": "2026-12-02T18:15:44Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -158,11 +158,11 @@
         {
           "key": "virginbet",
           "title": "Virgin Bet",
-          "last_update": "2026-12-02T15:54:41Z",
+          "last_update": "2026-12-02T18:15:23Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:41Z",
+              "last_update": "2026-12-02T18:15:23Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -179,11 +179,11 @@
         {
           "key": "livescorebet",
           "title": "LiveScore Bet",
-          "last_update": "2026-12-02T15:55:18Z",
+          "last_update": "2026-12-02T18:15:43Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:18Z",
+              "last_update": "2026-12-02T18:15:43Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -200,11 +200,11 @@
         {
           "key": "playup",
           "title": "PlayUp",
-          "last_update": "2026-12-02T15:55:12Z",
+          "last_update": "2026-12-02T18:15:44Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:12Z",
+              "last_update": "2026-12-02T18:15:44Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -221,11 +221,11 @@
         {
           "key": "betfair_ex_uk",
           "title": "Betfair",
-          "last_update": "2026-12-02T15:55:01Z",
+          "last_update": "2026-12-02T18:16:06Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:16:06Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -233,13 +233,13 @@
                 },
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.4
+                  "price": 1.41
                 }
               ]
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:16:06Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -256,11 +256,11 @@
         {
           "key": "betfair_ex_au",
           "title": "Betfair",
-          "last_update": "2026-12-02T15:55:02Z",
+          "last_update": "2026-12-02T18:15:55Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:02Z",
+              "last_update": "2026-12-02T18:15:55Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -268,13 +268,13 @@
                 },
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.4
+                  "price": 1.41
                 }
               ]
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-12-02T15:55:02Z",
+              "last_update": "2026-12-02T18:15:55Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -291,11 +291,11 @@
         {
           "key": "betr_au",
           "title": "Betr",
-          "last_update": "2026-12-02T15:55:19Z",
+          "last_update": "2026-12-02T18:15:54Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:19Z",
+              "last_update": "2026-12-02T18:15:54Z",
               "outcomes": [
                 {
                   "name": "Melbourne Renegades",
@@ -323,11 +323,11 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-02T15:55:19Z",
+          "last_update": "2026-12-02T18:15:30Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:19Z",
+              "last_update": "2026-12-02T18:15:30Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -344,11 +344,11 @@
         {
           "key": "tab",
           "title": "TAB",
-          "last_update": "2026-12-02T15:54:53Z",
+          "last_update": "2026-12-02T18:16:10Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:53Z",
+              "last_update": "2026-12-02T18:16:10Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -365,11 +365,11 @@
         {
           "key": "pointsbetau",
           "title": "PointsBet (AU)",
-          "last_update": "2026-12-02T15:55:22Z",
+          "last_update": "2026-12-02T18:15:55Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:22Z",
+              "last_update": "2026-12-02T18:15:55Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -386,11 +386,11 @@
         {
           "key": "smarkets",
           "title": "Smarkets",
-          "last_update": "2026-12-02T15:55:01Z",
+          "last_update": "2026-12-02T18:15:54Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:15:54Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -404,7 +404,7 @@
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:15:54Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -421,11 +421,11 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-02T15:55:01Z",
+          "last_update": "2026-12-02T18:15:29Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:15:29Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -442,11 +442,11 @@
         {
           "key": "neds",
           "title": "Neds",
-          "last_update": "2026-12-02T15:54:29Z",
+          "last_update": "2026-12-02T18:15:44Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:29Z",
+              "last_update": "2026-12-02T18:15:44Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -463,11 +463,11 @@
         {
           "key": "virginbet",
           "title": "Virgin Bet",
-          "last_update": "2026-12-02T15:54:41Z",
+          "last_update": "2026-12-02T18:15:23Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:41Z",
+              "last_update": "2026-12-02T18:15:23Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -484,11 +484,11 @@
         {
           "key": "livescorebet",
           "title": "LiveScore Bet",
-          "last_update": "2026-12-02T15:55:18Z",
+          "last_update": "2026-12-02T18:15:43Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:18Z",
+              "last_update": "2026-12-02T18:15:43Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -505,11 +505,11 @@
         {
           "key": "playup",
           "title": "PlayUp",
-          "last_update": "2026-12-02T15:55:12Z",
+          "last_update": "2026-12-02T18:15:44Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:12Z",
+              "last_update": "2026-12-02T18:15:44Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -526,11 +526,11 @@
         {
           "key": "betfair_ex_uk",
           "title": "Betfair",
-          "last_update": "2026-12-02T15:55:01Z",
+          "last_update": "2026-12-02T18:16:06Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:16:06Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -544,7 +544,7 @@
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:16:06Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -561,11 +561,11 @@
         {
           "key": "betfair_ex_au",
           "title": "Betfair",
-          "last_update": "2026-12-02T15:55:02Z",
+          "last_update": "2026-12-02T18:15:55Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:02Z",
+              "last_update": "2026-12-02T18:15:55Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -579,7 +579,7 @@
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-12-02T15:55:02Z",
+              "last_update": "2026-12-02T18:15:55Z",
               "outcomes": [
                 {
                   "name": "Brisbane Heat",
@@ -607,11 +607,11 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-02T15:55:19Z",
+          "last_update": "2026-12-02T18:15:30Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:19Z",
+              "last_update": "2026-12-02T18:15:30Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -628,11 +628,11 @@
         {
           "key": "tab",
           "title": "TAB",
-          "last_update": "2026-12-02T15:54:53Z",
+          "last_update": "2026-12-02T18:16:10Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:53Z",
+              "last_update": "2026-12-02T18:16:10Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -649,11 +649,11 @@
         {
           "key": "pointsbetau",
           "title": "PointsBet (AU)",
-          "last_update": "2026-12-02T15:55:22Z",
+          "last_update": "2026-12-02T18:15:55Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:22Z",
+              "last_update": "2026-12-02T18:15:55Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -670,11 +670,11 @@
         {
           "key": "smarkets",
           "title": "Smarkets",
-          "last_update": "2026-12-02T15:55:01Z",
+          "last_update": "2026-12-02T18:15:54Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:15:54Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -688,7 +688,7 @@
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:15:54Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -705,11 +705,11 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-02T15:55:01Z",
+          "last_update": "2026-12-02T18:15:29Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:15:29Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -726,11 +726,11 @@
         {
           "key": "neds",
           "title": "Neds",
-          "last_update": "2026-12-02T15:54:29Z",
+          "last_update": "2026-12-02T18:15:44Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:29Z",
+              "last_update": "2026-12-02T18:15:44Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -747,11 +747,11 @@
         {
           "key": "virginbet",
           "title": "Virgin Bet",
-          "last_update": "2026-12-02T15:54:41Z",
+          "last_update": "2026-12-02T18:15:23Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:41Z",
+              "last_update": "2026-12-02T18:15:23Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -768,11 +768,11 @@
         {
           "key": "livescorebet",
           "title": "LiveScore Bet",
-          "last_update": "2026-12-02T15:55:18Z",
+          "last_update": "2026-12-02T18:15:43Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:18Z",
+              "last_update": "2026-12-02T18:15:43Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -789,11 +789,11 @@
         {
           "key": "playup",
           "title": "PlayUp",
-          "last_update": "2026-12-02T15:55:12Z",
+          "last_update": "2026-12-02T18:15:44Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:12Z",
+              "last_update": "2026-12-02T18:15:44Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -810,11 +810,11 @@
         {
           "key": "betfair_ex_uk",
           "title": "Betfair",
-          "last_update": "2026-12-02T15:55:01Z",
+          "last_update": "2026-12-02T18:16:06Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:16:06Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -828,7 +828,7 @@
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-12-02T15:55:01Z",
+              "last_update": "2026-12-02T18:16:06Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -845,11 +845,11 @@
         {
           "key": "betfair_ex_au",
           "title": "Betfair",
-          "last_update": "2026-12-02T15:55:02Z",
+          "last_update": "2026-12-02T18:15:55Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:02Z",
+              "last_update": "2026-12-02T18:15:55Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -863,7 +863,7 @@
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-12-02T15:55:02Z",
+              "last_update": "2026-12-02T18:15:55Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -891,11 +891,11 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2026-12-02T15:54:21Z",
+          "last_update": "2026-12-02T18:15:35Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:21Z",
+              "last_update": "2026-12-02T18:15:35Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -912,11 +912,11 @@
         {
           "key": "grosvenor",
           "title": "Grosvenor",
-          "last_update": "2026-12-02T15:55:14Z",
+          "last_update": "2026-12-02T18:15:46Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:14Z",
+              "last_update": "2026-12-02T18:15:46Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -933,19 +933,19 @@
         {
           "key": "pointsbetau",
           "title": "PointsBet (AU)",
-          "last_update": "2026-12-02T15:54:21Z",
+          "last_update": "2026-12-02T18:15:56Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:21Z",
+              "last_update": "2026-12-02T18:15:56Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
-                  "price": 7.5
+                  "price": 6.5
                 },
                 {
                   "name": "South Africa",
-                  "price": 1.09
+                  "price": 1.11
                 }
               ]
             }
@@ -954,11 +954,11 @@
         {
           "key": "livescorebet",
           "title": "LiveScore Bet",
-          "last_update": "2026-12-02T15:54:20Z",
+          "last_update": "2026-12-02T18:15:32Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:20Z",
+              "last_update": "2026-12-02T18:15:32Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -975,11 +975,11 @@
         {
           "key": "virginbet",
           "title": "Virgin Bet",
-          "last_update": "2026-12-02T15:55:11Z",
+          "last_update": "2026-12-02T18:15:33Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:11Z",
+              "last_update": "2026-12-02T18:15:33Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -996,11 +996,11 @@
         {
           "key": "tabtouch",
           "title": "TABtouch",
-          "last_update": "2026-12-02T15:54:52Z",
+          "last_update": "2026-12-02T18:15:34Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:52Z",
+              "last_update": "2026-12-02T18:15:34Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1017,11 +1017,11 @@
         {
           "key": "betano_uk",
           "title": "Betano (UK)",
-          "last_update": "2026-12-02T15:54:20Z",
+          "last_update": "2026-12-02T18:15:08Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:20Z",
+              "last_update": "2026-12-02T18:15:08Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1038,11 +1038,11 @@
         {
           "key": "betvictor",
           "title": "Bet Victor",
-          "last_update": "2026-12-02T15:53:59Z",
+          "last_update": "2026-12-02T18:14:30Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:53:59Z",
+              "last_update": "2026-12-02T18:14:30Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1059,19 +1059,19 @@
         {
           "key": "betr_au",
           "title": "Betr",
-          "last_update": "2026-12-02T15:54:51Z",
+          "last_update": "2026-12-02T18:15:33Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:51Z",
+              "last_update": "2026-12-02T18:15:33Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
-                  "price": 7.0
+                  "price": 6.25
                 },
                 {
                   "name": "South Africa",
-                  "price": 1.09
+                  "price": 1.11
                 }
               ]
             }
@@ -1080,19 +1080,19 @@
         {
           "key": "playup",
           "title": "PlayUp",
-          "last_update": "2026-12-02T15:54:52Z",
+          "last_update": "2026-12-02T18:15:38Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:52Z",
+              "last_update": "2026-12-02T18:15:38Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
-                  "price": 7.5
+                  "price": 6.75
                 },
                 {
                   "name": "South Africa",
-                  "price": 1.09
+                  "price": 1.11
                 }
               ]
             }
@@ -1101,19 +1101,19 @@
         {
           "key": "betright",
           "title": "Bet Right",
-          "last_update": "2026-12-02T15:55:12Z",
+          "last_update": "2026-12-02T18:15:56Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:12Z",
+              "last_update": "2026-12-02T18:15:56Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
-                  "price": 6.25
+                  "price": 5.75
                 },
                 {
                   "name": "South Africa",
-                  "price": 1.12
+                  "price": 1.14
                 }
               ]
             }
@@ -1122,11 +1122,11 @@
         {
           "key": "betfair_ex_au",
           "title": "Betfair",
-          "last_update": "2026-12-02T15:55:22Z",
+          "last_update": "2026-12-02T18:15:57Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:22Z",
+              "last_update": "2026-12-02T18:15:57Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1140,7 +1140,7 @@
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-12-02T15:55:22Z",
+              "last_update": "2026-12-02T18:15:57Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1157,11 +1157,11 @@
         {
           "key": "betfair_ex_uk",
           "title": "Betfair",
-          "last_update": "2026-12-02T15:55:03Z",
+          "last_update": "2026-12-02T18:16:08Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:03Z",
+              "last_update": "2026-12-02T18:16:08Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1175,7 +1175,7 @@
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-12-02T15:55:03Z",
+              "last_update": "2026-12-02T18:16:08Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1192,11 +1192,11 @@
         {
           "key": "coral",
           "title": "Coral",
-          "last_update": "2026-12-02T15:54:53Z",
+          "last_update": "2026-12-02T18:15:26Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:53Z",
+              "last_update": "2026-12-02T18:15:26Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1213,11 +1213,11 @@
         {
           "key": "ladbrokes_uk",
           "title": "Ladbrokes",
-          "last_update": "2026-12-02T15:54:50Z",
+          "last_update": "2026-12-02T18:15:33Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:50Z",
+              "last_update": "2026-12-02T18:15:33Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1234,11 +1234,11 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2026-12-02T15:53:12Z",
+          "last_update": "2026-12-02T18:15:33Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:53:12Z",
+              "last_update": "2026-12-02T18:15:33Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1255,15 +1255,15 @@
         {
           "key": "skybet",
           "title": "Sky Bet",
-          "last_update": "2026-12-02T15:55:12Z",
+          "last_update": "2026-12-02T18:15:26Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:12Z",
+              "last_update": "2026-12-02T18:15:26Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
-                  "price": 5.0
+                  "price": 6.0
                 },
                 {
                   "name": "South Africa",
@@ -1276,11 +1276,11 @@
         {
           "key": "neds",
           "title": "Neds",
-          "last_update": "2026-12-02T15:54:33Z",
+          "last_update": "2026-12-02T18:15:37Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:33Z",
+              "last_update": "2026-12-02T18:15:37Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1297,11 +1297,11 @@
         {
           "key": "paddypower",
           "title": "Paddy Power",
-          "last_update": "2026-12-02T15:55:11Z",
+          "last_update": "2026-12-02T18:15:55Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:11Z",
+              "last_update": "2026-12-02T18:15:55Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1318,11 +1318,11 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2026-12-02T15:54:21Z",
+          "last_update": "2026-12-02T18:15:33Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:54:21Z",
+              "last_update": "2026-12-02T18:15:33Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1339,11 +1339,11 @@
         {
           "key": "boylesports",
           "title": "BoyleSports",
-          "last_update": "2026-12-02T15:55:12Z",
+          "last_update": "2026-12-02T18:15:33Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:12Z",
+              "last_update": "2026-12-02T18:15:33Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
@@ -1351,7 +1351,7 @@
                 },
                 {
                   "name": "South Africa",
-                  "price": 1.11
+                  "price": 1.12
                 }
               ]
             }
@@ -1360,19 +1360,19 @@
         {
           "key": "tab",
           "title": "TAB",
-          "last_update": "2026-12-02T15:55:06Z",
+          "last_update": "2026-12-02T18:16:11Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-02T15:55:06Z",
+              "last_update": "2026-12-02T18:16:11Z",
               "outcomes": [
                 {
                   "name": "Bangladesh",
-                  "price": 7.0
+                  "price": 6.5
                 },
                 {
                   "name": "South Africa",
-                  "price": 1.09
+                  "price": 1.1
                 }
               ]
             }
@@ -1382,177 +1382,65 @@
       "_sport_key": "cricket_odi"
     }
   ],
-  "odds_cache_ts": "2026-12-02T21:55:24.611123+06:00",
+  "odds_cache_ts": "2026-12-03T00:16:11.954462+06:00",
   "matches": [
     {
-      "id": "c2978f95-2e4d-4e65-ae7e-b644f53c57e5",
-      "name": "Australia vs England, T20",
-      "team_a": "Australia",
-      "team_b": "England",
-      "venue": "Manuka Oval, Canberra",
-      "series": "England tour of Australia, 2026",
+      "id": "60f36fb6-3b99-4f5a-83b0-2fb16269061b",
+      "name": "Brisbane Heat Women vs Perth Scorchers Women, T20",
+      "team_a": "Brisbane Heat Women",
+      "team_b": "Perth Scorchers Women",
+      "venue": "Venue Pending",
+      "series": "Womens Big Bash League 2026",
       "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 3,
-      "odds_sport_key": "cricket_international_t20",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-02T13:20:26.551805+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-12-02T14:00:32.308473+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-12-02T14:45:29.366435+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-02T16:00:33.889254+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-02T17:40:24.169671+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Weather N/A",
-        "wx_ok": false,
-        "actual_pp1_runs": 49
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-12-02",
-      "start_bdt": "2026-12-02T14:15:00+06:00",
-      "toss_bdt": "2026-12-02T13:45:00+06:00",
-      "pre_toss_bdt": "2026-12-02T13:25:00+06:00"
-    },
-    {
-      "id": "9d546d12-9d21-48ea-812d-116a14a9da03",
-      "name": "Abu Dhabi Knight Riders vs Desert Vipers, T20",
-      "team_a": "Abu Dhabi Knight Riders",
-      "team_b": "Desert Vipers",
-      "venue": "Zayed Cricket Stadium, Abu Dhabi",
-      "series": "International League T20 2026",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
+      "is_womens": true,
+      "toss_offset_min": 45,
       "time_priority": 1,
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-02T15:05:24.392161+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-12-02T15:50:35.108537+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-12-02T16:30:28.575705+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-02T17:40:24.169671+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-02T19:25:30.164426+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": false,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 02:00 PM (Day) • Rain 0% • Hum 37% • Dew 14.0°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 37
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-12-02",
-      "start_bdt": "2026-12-02T16:00:00+06:00",
-      "toss_bdt": "2026-12-02T15:30:00+06:00",
-      "pre_toss_bdt": "2026-12-02T15:10:00+06:00"
-    },
-    {
-      "id": "dd83a768-ebe7-436d-9d41-d162b9cb9589",
-      "name": "Dubai Capitals vs MI Emirates, T20",
-      "team_a": "Dubai Capitals",
-      "team_b": "MI Emirates",
-      "venue": "Dubai International Cricket Stadium, Dubai",
-      "series": "International League T20 2026",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-02T19:35:19.601301+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-12-02T20:20:23.625343+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-02T21:20:27.472664+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-02T22:13:43.209450+06:00"
-        },
-        "post": {
-          "count": 1,
-          "last": "2026-12-02T23:38:12.334158+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
+        "pre_toss": false,
+        "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 06:30 PM (Night) • Rain 0% • Hum 44% • Dew 14.8°C (Moderate)",
-        "wx_ok": true
-      },
+      "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2026-12-02",
-      "start_bdt": "2026-12-02T20:30:00+06:00",
-      "toss_bdt": "2026-12-02T20:00:00+06:00",
-      "pre_toss_bdt": "2026-12-02T19:40:00+06:00"
+      "match_date_bdt": "2026-12-03",
+      "start_bdt": "2026-12-03T06:00:00+06:00",
+      "toss_bdt": "2026-12-03T05:15:00+06:00",
+      "pre_toss_bdt": "2026-12-03T04:55:00+06:00"
+    },
+    {
+      "id": "c776f80c-7f68-42e7-90e7-b988a7563214",
+      "name": "Dubai Capitals vs Gulf Giants, T20",
+      "team_a": "Dubai Capitals",
+      "team_b": "Gulf Giants",
+      "venue": "Venue Pending",
+      "series": "International League T20 2026",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-03",
+      "start_bdt": "2026-12-03T20:30:00+06:00",
+      "toss_bdt": "2026-12-03T20:00:00+06:00",
+      "pre_toss_bdt": "2026-12-03T19:40:00+06:00"
     }
   ],
   "paper_record": {
