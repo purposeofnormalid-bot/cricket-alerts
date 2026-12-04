@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-04",
-  "credits_used_today": 10,
-  "api_hits": 8,
+  "credits_used_today": 12,
+  "api_hits": 10,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-04T00:00:37.260054+06:00",
   "morning_sync_done": false,
@@ -1427,6 +1427,10 @@
         "toss": {
           "count": 3,
           "last": "2026-12-04T10:20:25.215439+06:00"
+        },
+        "pp": {
+          "count": 1,
+          "last": "2026-12-04T10:45:23.166356+06:00"
         }
       },
       "sent": {
@@ -1471,6 +1475,10 @@
         "toss": {
           "count": 3,
           "last": "2026-12-04T10:20:25.215439+06:00"
+        },
+        "pp": {
+          "count": 1,
+          "last": "2026-12-04T10:45:23.166356+06:00"
         }
       },
       "sent": {
