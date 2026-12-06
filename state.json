@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-06",
-  "credits_used_today": 22,
-  "api_hits": 20,
+  "credits_used_today": 23,
+  "api_hits": 21,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-06T00:00:42.001407+06:00",
   "morning_sync_done": false,
@@ -1573,7 +1573,7 @@
       "name": "MI Emirates vs Sharjah Warriorz, T20",
       "team_a": "MI Emirates",
       "team_b": "Sharjah Warriorz",
-      "venue": "Venue Pending",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
       "series": "International League T20 2026",
       "match_type": "T20",
       "is_womens": false,
@@ -1582,15 +1582,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-06T15:05:17.667218+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 02:00 PM (Day) • Rain 0% • Hum 57% • Dew 17.6°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-06",
       "start_bdt": "2026-12-06T16:00:00+06:00",
