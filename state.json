@@ -1658,16 +1658,16 @@
       "toss_offset_min": 30,
       "time_priority": 1,
       "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
+      "delay_shift_min": 15,
+      "last_delay_sig": "|0",
       "stage_polls": {
         "pre_toss": {
           "count": 1,
           "last": "2026-12-06T19:35:16.352400+06:00"
         },
         "toss": {
-          "count": 1,
-          "last": "2026-12-06T20:00:39.976386+06:00"
+          "count": 2,
+          "last": "2026-12-06T20:20:23.153440+06:00"
         }
       },
       "sent": {
