@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-06",
-  "credits_used_today": 16,
-  "api_hits": 14,
+  "credits_used_today": 18,
+  "api_hits": 16,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-06T00:00:42.001407+06:00",
   "morning_sync_done": false,
@@ -1475,15 +1475,15 @@
           "last": "2026-12-06T10:00:29.658828+06:00"
         },
         "break": {
-          "count": 1,
-          "last": "2026-12-06T10:40:19.979639+06:00"
+          "count": 2,
+          "last": "2026-12-06T11:00:31.209381+06:00"
         }
       },
       "sent": {
         "pre_toss": true,
         "toss_sessions": true,
         "pp_review": true,
-        "innings_break": false,
+        "innings_break": true,
         "post_match": false
       },
       "cached_pre_toss": {
@@ -1494,7 +1494,15 @@
         "wx_ok": true,
         "actual_pp1_runs": 43
       },
-      "sniper_picks": [],
+      "sniper_picks": [
+        {
+          "label": "Uganda WIN",
+          "conf": 88,
+          "type": "winner",
+          "team": "Uganda",
+          "odds": null
+        }
+      ],
       "match_date_bdt": "2026-12-06",
       "start_bdt": "2026-12-06T09:15:00+06:00",
       "toss_bdt": "2026-12-06T08:45:00+06:00",
@@ -1528,8 +1536,8 @@
           "last": "2026-12-06T10:00:29.658828+06:00"
         },
         "break": {
-          "count": 1,
-          "last": "2026-12-06T10:40:19.979639+06:00"
+          "count": 2,
+          "last": "2026-12-06T11:00:31.209381+06:00"
         }
       },
       "sent": {
