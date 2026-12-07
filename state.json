@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-07",
-  "credits_used_today": 16,
-  "api_hits": 14,
+  "credits_used_today": 18,
+  "api_hits": 16,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-07T00:00:35.273828+06:00",
   "morning_sync_done": false,
@@ -1477,6 +1477,10 @@
         "break": {
           "count": 2,
           "last": "2026-12-07T11:00:28.303529+06:00"
+        },
+        "post": {
+          "count": 1,
+          "last": "2026-12-07T12:20:21.397920+06:00"
         }
       },
       "sent": {
@@ -1530,6 +1534,10 @@
         "break": {
           "count": 1,
           "last": "2026-12-07T10:40:20.813105+06:00"
+        },
+        "post": {
+          "count": 1,
+          "last": "2026-12-07T12:20:21.397920+06:00"
         }
       },
       "sent": {
