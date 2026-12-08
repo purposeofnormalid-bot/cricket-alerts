@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-08",
-  "credits_used_today": 4,
-  "api_hits": 2,
+  "credits_used_today": 5,
+  "api_hits": 3,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-08T00:00:31.416784+06:00",
   "morning_sync_done": false,
@@ -1884,13 +1884,13 @@
           "last": "2026-12-08T19:35:19.486826+06:00"
         },
         "toss": {
-          "count": 1,
-          "last": "2026-12-08T20:00:35.331782+06:00"
+          "count": 2,
+          "last": "2026-12-08T20:20:29.135371+06:00"
         }
       },
       "sent": {
         "pre_toss": true,
-        "toss_sessions": false,
+        "toss_sessions": true,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
