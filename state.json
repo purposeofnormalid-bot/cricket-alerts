@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-09",
-  "credits_used_today": 12,
-  "api_hits": 10,
+  "credits_used_today": 14,
+  "api_hits": 12,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-09T00:00:44.618908+06:00",
   "morning_sync_done": false,
@@ -2093,7 +2093,7 @@
       "name": "Jersey vs Uganda, T20",
       "team_a": "Jersey",
       "team_b": "Uganda",
-      "venue": "Venue Pending",
+      "venue": "Mulpani Cricket Ground, Kathmandu",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
       "match_type": "T20",
       "is_womens": false,
@@ -2102,15 +2102,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-09T08:20:21.865700+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 145.0,
+        "par_std": 12.0,
+        "dew_high": false,
+        "wx_txt": "Local 09:00 AM (Day) • Rain 0% • Hum 56% • Dew 5.9°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-09",
       "start_bdt": "2026-12-09T09:15:00+06:00",
@@ -2122,7 +2133,7 @@
       "name": "Canada vs Italy, T20",
       "team_a": "Canada",
       "team_b": "Italy",
-      "venue": "Venue Pending",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
       "match_type": "T20",
       "is_womens": false,
@@ -2131,15 +2142,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-09T08:20:21.865700+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 09:00 AM (Day) • Rain 0% • Hum 65% • Dew 7.5°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-09",
       "start_bdt": "2026-12-09T09:15:00+06:00",
