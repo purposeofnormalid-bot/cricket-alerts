@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-09",
-  "credits_used_today": 40,
-  "api_hits": 38,
+  "credits_used_today": 41,
+  "api_hits": 39,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-09T00:00:44.618908+06:00",
   "morning_sync_done": false,
@@ -2330,7 +2330,7 @@
       "name": "Abu Dhabi Knight Riders vs Sharjah Warriorz, T20",
       "team_a": "Abu Dhabi Knight Riders",
       "team_b": "Sharjah Warriorz",
-      "venue": "Venue Pending",
+      "venue": "Sharjah Cricket Stadium, Sharjah",
       "series": "International League T20 2026",
       "match_type": "T20",
       "is_womens": false,
@@ -2339,15 +2339,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-09T19:35:19.117887+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": true,
+        "wx_txt": "Local 06:30 PM (Night) • Rain 0% • Hum 75% • Dew 20.3°C (High)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-09",
       "start_bdt": "2026-12-09T20:30:00+06:00",
