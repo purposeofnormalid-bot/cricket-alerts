@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-10",
-  "credits_used_today": 31,
-  "api_hits": 29,
+  "credits_used_today": 32,
+  "api_hits": 30,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-10T00:00:43.134904+06:00",
   "morning_sync_done": false,
@@ -2409,6 +2409,10 @@
         "pre_toss": {
           "count": 1,
           "last": "2026-12-10T21:05:20.528424+06:00"
+        },
+        "toss": {
+          "count": 1,
+          "last": "2026-12-10T21:30:29.373748+06:00"
         }
       },
       "sent": {
