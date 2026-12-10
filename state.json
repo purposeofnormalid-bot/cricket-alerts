@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-10",
-  "credits_used_today": 16,
-  "api_hits": 14,
+  "credits_used_today": 17,
+  "api_hits": 15,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-10T00:00:43.134904+06:00",
   "morning_sync_done": false,
@@ -2283,7 +2283,7 @@
       "name": "Bangladesh Women vs New Zealand Women, T20",
       "team_a": "Bangladesh Women",
       "team_b": "New Zealand Women",
-      "venue": "Venue Pending",
+      "venue": "Saxton Oval, Nelson",
       "series": "Bangladesh Women tour of New Zealand 2026",
       "match_type": "T20",
       "is_womens": true,
@@ -2292,15 +2292,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-10T11:50:21.723333+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 145.0,
+        "par_std": 12.0,
+        "dew_high": true,
+        "wx_txt": "Local 08:00 PM (Night) • Rain 90% • Hum 82% • Dew 13.6°C (High)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-10",
       "start_bdt": "2026-12-10T13:00:00+06:00",
