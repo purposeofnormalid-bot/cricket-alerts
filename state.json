@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-10",
-  "credits_used_today": 30,
-  "api_hits": 28,
+  "credits_used_today": 31,
+  "api_hits": 29,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-10T00:00:43.134904+06:00",
   "morning_sync_done": false,
@@ -2396,7 +2396,7 @@
       "name": "Bangladesh vs South Africa, T20",
       "team_a": "Bangladesh",
       "team_b": "South Africa",
-      "venue": "Venue Pending",
+      "venue": "Diamond Oval, Kimberley",
       "series": "Bangladesh tour of South Africa, 2026",
       "match_type": "T20",
       "is_womens": false,
@@ -2405,15 +2405,26 @@
       "odds_sport_key": "cricket_international_t20",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-10T21:05:20.528424+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 166.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 06:00 PM (Night) • Rain 42% • Hum 55% • Dew 15.7°C (Moderate)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-10",
       "start_bdt": "2026-12-10T22:00:00+06:00",
