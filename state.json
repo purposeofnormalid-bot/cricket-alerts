@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-13",
-  "credits_used_today": 44,
-  "api_hits": 42,
+  "credits_used_today": 46,
+  "api_hits": 44,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-13T00:00:28.589126+06:00",
   "morning_sync_done": false,
@@ -1905,6 +1905,10 @@
         "break": {
           "count": 2,
           "last": "2026-12-13T16:10:21.718141+06:00"
+        },
+        "post": {
+          "count": 1,
+          "last": "2026-12-13T17:35:24.390931+06:00"
         }
       },
       "sent": {
@@ -1994,7 +1998,7 @@
       "name": "Bangladesh vs South Africa, T20",
       "team_a": "Bangladesh",
       "team_b": "South Africa",
-      "venue": "Venue Pending",
+      "venue": "SuperSport Park, Centurion",
       "series": "Bangladesh tour of South Africa, 2026",
       "match_type": "T20",
       "is_womens": false,
@@ -2003,15 +2007,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-13T17:35:24.390931+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 02:30 PM (Day) • Rain 37% • Hum 57% • Dew 14.4°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-13",
       "start_bdt": "2026-12-13T18:30:00+06:00",
