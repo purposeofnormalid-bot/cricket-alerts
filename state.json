@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-13",
-  "credits_used_today": 50,
-  "api_hits": 48,
+  "credits_used_today": 51,
+  "api_hits": 49,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-13T00:00:28.589126+06:00",
   "morning_sync_done": false,
@@ -2004,7 +2004,7 @@
       "is_womens": false,
       "toss_offset_min": 30,
       "time_priority": 1,
-      "odds_sport_key": "",
+      "odds_sport_key": "cricket_international_t20",
       "delay_shift_min": 0,
       "last_delay_sig": "",
       "stage_polls": {
@@ -2013,13 +2013,13 @@
           "last": "2026-12-13T17:35:24.390931+06:00"
         },
         "toss": {
-          "count": 2,
-          "last": "2026-12-13T18:20:19.297665+06:00"
+          "count": 3,
+          "last": "2026-12-13T18:35:23.852362+06:00"
         }
       },
       "sent": {
         "pre_toss": true,
-        "toss_sessions": false,
+        "toss_sessions": true,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
@@ -2031,7 +2031,15 @@
         "wx_txt": "Local 02:30 PM (Day) • Rain 37% • Hum 57% • Dew 14.4°C (Low)",
         "wx_ok": true
       },
-      "sniper_picks": [],
+      "sniper_picks": [
+        {
+          "label": "South Africa WIN @ 1.25",
+          "conf": 81,
+          "type": "winner",
+          "team": "South Africa",
+          "odds": 1.25
+        }
+      ],
       "match_date_bdt": "2026-12-13",
       "start_bdt": "2026-12-13T18:30:00+06:00",
       "toss_bdt": "2026-12-13T18:00:00+06:00",
