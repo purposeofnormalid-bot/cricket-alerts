@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-13",
-  "credits_used_today": 33,
-  "api_hits": 31,
+  "credits_used_today": 34,
+  "api_hits": 32,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-13T00:00:28.589126+06:00",
   "morning_sync_done": false,
@@ -2000,13 +2000,13 @@
           "last": "2026-12-13T13:35:26.035534+06:00"
         },
         "toss": {
-          "count": 1,
-          "last": "2026-12-13T14:00:37.777177+06:00"
+          "count": 2,
+          "last": "2026-12-13T14:20:20.950797+06:00"
         }
       },
       "sent": {
         "pre_toss": true,
-        "toss_sessions": false,
+        "toss_sessions": true,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
@@ -2018,7 +2018,15 @@
         "wx_txt": "Local 02:00 PM (Day) • Rain 0% • Hum 62% • Dew 20.0°C (Low)",
         "wx_ok": true
       },
-      "sniper_picks": [],
+      "sniper_picks": [
+        {
+          "label": "India WIN @ 1.24",
+          "conf": 78,
+          "type": "winner",
+          "team": "India",
+          "odds": 1.24
+        }
+      ],
       "match_date_bdt": "2026-12-13",
       "start_bdt": "2026-12-13T14:30:00+06:00",
       "toss_bdt": "2026-12-13T14:00:00+06:00",
