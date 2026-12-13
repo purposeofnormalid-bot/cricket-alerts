@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-13",
-  "credits_used_today": 35,
-  "api_hits": 33,
+  "credits_used_today": 36,
+  "api_hits": 34,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-13T00:00:28.589126+06:00",
   "morning_sync_done": false,
@@ -2041,7 +2041,7 @@
       "name": "Dubai Capitals vs MI Emirates, T20",
       "team_a": "Dubai Capitals",
       "team_b": "MI Emirates",
-      "venue": "Venue Pending",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
       "series": "International League T20 2026",
       "match_type": "T20",
       "is_womens": false,
@@ -2050,15 +2050,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-13T15:05:21.699721+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 166.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 02:00 PM (Day) • Rain 0% • Hum 47% • Dew 12.4°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-13",
       "start_bdt": "2026-12-13T16:00:00+06:00",
