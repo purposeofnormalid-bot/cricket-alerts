@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-13",
-  "credits_used_today": 26,
-  "api_hits": 24,
+  "credits_used_today": 27,
+  "api_hits": 25,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-13T00:00:28.589126+06:00",
   "morning_sync_done": false,
@@ -1846,15 +1846,15 @@
           "last": "2026-12-13T10:10:27.579874+06:00"
         },
         "break": {
-          "count": 1,
-          "last": "2026-12-13T10:50:19.007853+06:00"
+          "count": 2,
+          "last": "2026-12-13T11:10:19.035351+06:00"
         }
       },
       "sent": {
         "pre_toss": true,
         "toss_sessions": true,
         "pp_review": false,
-        "innings_break": false,
+        "innings_break": true,
         "post_match": false
       },
       "cached_pre_toss": {
@@ -1864,7 +1864,15 @@
         "wx_txt": "Local 09:00 AM (Day) • Rain 61% • Hum 79% • Dew 9.4°C (Low)",
         "wx_ok": true
       },
-      "sniper_picks": [],
+      "sniper_picks": [
+        {
+          "label": "Kuwait WIN",
+          "conf": 88,
+          "type": "winner",
+          "team": "Kuwait",
+          "odds": null
+        }
+      ],
       "match_date_bdt": "2026-12-13",
       "start_bdt": "2026-12-13T09:15:00+06:00",
       "toss_bdt": "2026-12-13T08:45:00+06:00",
