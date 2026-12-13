@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-13",
-  "credits_used_today": 16,
-  "api_hits": 14,
+  "credits_used_today": 18,
+  "api_hits": 16,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-13T00:00:28.589126+06:00",
   "morning_sync_done": false,
@@ -1782,7 +1782,7 @@
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
-        "post_match": false
+        "post_match": true
       },
       "cached_pre_toss": {
         "par_mean": 142.0,
@@ -1809,16 +1809,16 @@
       "toss_offset_min": 30,
       "time_priority": 1,
       "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
+      "delay_shift_min": 10,
+      "last_delay_sig": "toss delayed due to rain|0",
       "stage_polls": {
         "pre_toss": {
           "count": 1,
           "last": "2026-12-13T08:20:21.083853+06:00"
         },
         "toss": {
-          "count": 1,
-          "last": "2026-12-13T08:45:18.963720+06:00"
+          "count": 2,
+          "last": "2026-12-13T09:00:31.738315+06:00"
         }
       },
       "sent": {
@@ -1861,13 +1861,13 @@
           "last": "2026-12-13T08:20:21.083853+06:00"
         },
         "toss": {
-          "count": 1,
-          "last": "2026-12-13T08:45:18.963720+06:00"
+          "count": 2,
+          "last": "2026-12-13T09:00:31.738315+06:00"
         }
       },
       "sent": {
         "pre_toss": true,
-        "toss_sessions": false,
+        "toss_sessions": true,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
