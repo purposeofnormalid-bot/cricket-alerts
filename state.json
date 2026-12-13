@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-13",
-  "credits_used_today": 31,
-  "api_hits": 29,
+  "credits_used_today": 32,
+  "api_hits": 30,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-13T00:00:28.589126+06:00",
   "morning_sync_done": false,
@@ -1943,7 +1943,7 @@
       "name": "India vs Sri Lanka, T20",
       "team_a": "India",
       "team_b": "Sri Lanka",
-      "venue": "Venue Pending",
+      "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
       "series": "Sri Lanka tour of India, 2026",
       "match_type": "T20",
       "is_womens": false,
@@ -1952,15 +1952,26 @@
       "odds_sport_key": "cricket_odi",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-13T13:35:26.035534+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 02:00 PM (Day) • Rain 0% • Hum 62% • Dew 20.0°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-13",
       "start_bdt": "2026-12-13T14:30:00+06:00",
