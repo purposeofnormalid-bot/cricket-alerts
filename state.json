@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-15",
-  "credits_used_today": 23,
-  "api_hits": 21,
+  "credits_used_today": 24,
+  "api_hits": 22,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-15T00:00:30.740124+06:00",
   "morning_sync_done": false,
@@ -1808,7 +1808,7 @@
       "name": "Brisbane Heat vs Sydney Sixers, T20",
       "team_a": "Brisbane Heat",
       "team_b": "Sydney Sixers",
-      "venue": "Venue Pending",
+      "venue": "The Gabba, Brisbane",
       "series": "Big Bash League 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1817,15 +1817,26 @@
       "odds_sport_key": "cricket_big_bash",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-15T13:20:19.561863+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": true,
+        "wx_txt": "Local 06:15 PM (Night) • Rain 0% • Hum 68% • Dew 20.4°C (High)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-15",
       "start_bdt": "2026-12-15T14:15:00+06:00",
