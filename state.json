@@ -1,10 +1,10 @@
 {
   "engine_version": "v22",
-  "schedule_date": "2026-12-15",
-  "credits_used_today": 35,
-  "api_hits": 33,
+  "schedule_date": "2026-12-16",
+  "credits_used_today": 3,
+  "api_hits": 36,
   "api_limit": 100,
-  "last_discovery_ts": "2026-12-15T00:00:30.740124+06:00",
+  "last_discovery_ts": "2026-12-16T00:00:29.511967+06:00",
   "morning_sync_done": false,
   "odds_cache": [
     {
@@ -1630,142 +1630,12 @@
   "odds_cache_ts": "2026-12-15T00:00:31.286541+06:00",
   "matches": [
     {
-      "id": "d057aaa7-2e05-46ab-b4a1-e937f654c179",
-      "name": "Italy vs Uganda, T20",
-      "team_a": "Italy",
-      "team_b": "Uganda",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-15T08:20:19.029394+06:00"
-        },
-        "toss": {
-          "count": 3,
-          "last": "2026-12-15T09:20:20.256920+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-15T10:00:31.038667+06:00"
-        },
-        "break": {
-          "count": 1,
-          "last": "2026-12-15T10:40:21.388923+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-15T12:45:21.581023+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 09:00 AM (Day) • Rain 0% • Hum 37% • Dew -2.7°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 40
-      },
-      "sniper_picks": [
-        {
-          "label": "Italy WIN",
-          "conf": 88,
-          "type": "winner",
-          "team": "Italy",
-          "odds": null
-        }
-      ],
-      "match_date_bdt": "2026-12-15",
-      "start_bdt": "2026-12-15T09:15:00+06:00",
-      "toss_bdt": "2026-12-15T08:45:00+06:00",
-      "pre_toss_bdt": "2026-12-15T08:25:00+06:00"
-    },
-    {
-      "id": "aa37893f-64a5-4be0-ae61-a4d05e055e5d",
-      "name": "Kuwait vs United Arab Emirates, T20",
-      "team_a": "Kuwait",
-      "team_b": "United Arab Emirates",
-      "venue": "Mulpani Cricket Ground, Kathmandu",
-      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-15T08:20:19.029394+06:00"
-        },
-        "toss": {
-          "count": 3,
-          "last": "2026-12-15T09:20:20.256920+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-15T10:00:31.038667+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-15T11:00:36.260493+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-15T12:45:21.581023+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 09:00 AM (Day) • Rain 0% • Hum 31% • Dew -4.2°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 30
-      },
-      "sniper_picks": [
-        {
-          "label": "Kuwait WIN",
-          "conf": 88,
-          "type": "winner",
-          "team": "Kuwait",
-          "odds": null
-        }
-      ],
-      "match_date_bdt": "2026-12-15",
-      "start_bdt": "2026-12-15T09:15:00+06:00",
-      "toss_bdt": "2026-12-15T08:45:00+06:00",
-      "pre_toss_bdt": "2026-12-15T08:25:00+06:00"
-    },
-    {
-      "id": "2bb0af35-6f0e-42c2-a751-e538966cae46",
-      "name": "Bangladesh Women vs New Zealand Women, T20",
-      "team_a": "Bangladesh Women",
-      "team_b": "New Zealand Women",
-      "venue": "Basin Reserve, Wellington",
-      "series": "Bangladesh Women tour of New Zealand 2026",
+      "id": "8a9c0cc1-27b6-4fec-97ba-aa7f9439546e",
+      "name": "Pakistan Women vs West Indies Women, T20",
+      "team_a": "Pakistan Women",
+      "team_b": "West Indies Women",
+      "venue": "Windsor Park, Roseau, Dominica",
+      "series": "Pakistan Women tour of West Indies, 2026",
       "match_type": "T20",
       "is_womens": true,
       "toss_offset_min": 45,
@@ -1774,53 +1644,60 @@
       "delay_shift_min": 0,
       "last_delay_sig": "",
       "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-15T11:50:20.827270+06:00"
-        },
         "toss": {
           "count": 1,
-          "last": "2026-12-15T12:15:29.415156+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-15T13:50:22.091759+06:00"
-        },
-        "break": {
-          "count": 1,
-          "last": "2026-12-15T14:25:29.353513+06:00"
-        },
-        "post": {
-          "count": 1,
-          "last": "2026-12-15T16:05:16.621644+06:00"
+          "last": "2026-12-16T00:00:29.511967+06:00"
         }
       },
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
+        "pre_toss": false,
+        "toss_sessions": false,
         "pp_review": false,
-        "innings_break": true,
-        "post_match": true
+        "innings_break": false,
+        "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 145.0,
-        "par_std": 12.0,
-        "dew_high": true,
-        "wx_txt": "Local 08:00 PM (Night) • Rain 0% • Hum 87% • Dew 15.7°C (High)",
-        "wx_ok": true
-      },
+      "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2026-12-15",
-      "start_bdt": "2026-12-15T13:00:00+06:00",
-      "toss_bdt": "2026-12-15T12:15:00+06:00",
-      "pre_toss_bdt": "2026-12-15T11:55:00+06:00"
+      "match_date_bdt": "2026-12-16",
+      "start_bdt": "2026-12-16T00:00:00+06:00",
+      "toss_bdt": "2026-12-15T23:15:00+06:00",
+      "pre_toss_bdt": "2026-12-15T22:55:00+06:00"
     },
     {
-      "id": "e01f767b-f3d2-4b49-94f8-68e5eb2124e1",
-      "name": "Brisbane Heat vs Sydney Sixers, T20",
-      "team_a": "Brisbane Heat",
-      "team_b": "Sydney Sixers",
-      "venue": "The Gabba, Brisbane",
+      "id": "2a855e06-1797-4c04-a14b-547b29b7f96d",
+      "name": "India Women vs South Africa Women, T20",
+      "team_a": "India Women",
+      "team_b": "South Africa Women",
+      "venue": "Venue Pending",
+      "series": "India Women tour of South Africa, 2026",
+      "match_type": "T20",
+      "is_womens": true,
+      "toss_offset_min": 45,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-16",
+      "start_bdt": "2026-12-16T14:00:00+06:00",
+      "toss_bdt": "2026-12-16T13:15:00+06:00",
+      "pre_toss_bdt": "2026-12-16T12:55:00+06:00"
+    },
+    {
+      "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515",
+      "name": "Adelaide Strikers vs Sydney Thunder, T20",
+      "team_a": "Adelaide Strikers",
+      "team_b": "Sydney Thunder",
+      "venue": "Venue Pending",
       "series": "Big Bash League 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1829,56 +1706,49 @@
       "odds_sport_key": "cricket_big_bash",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-15T13:20:19.561863+06:00"
-        },
-        "toss": {
-          "count": 1,
-          "last": "2026-12-15T13:45:23.031071+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-15T15:00:31.303313+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-15T16:00:34.159798+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-15T17:40:22.219028+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": true,
-        "wx_txt": "Local 06:15 PM (Night) • Rain 0% • Hum 68% • Dew 20.4°C (High)",
-        "wx_ok": true,
-        "actual_pp1_runs": 43
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-16",
+      "start_bdt": "2026-12-16T14:15:00+06:00",
+      "toss_bdt": "2026-12-16T13:45:00+06:00",
+      "pre_toss_bdt": "2026-12-16T13:25:00+06:00"
+    },
+    {
+      "id": "09dba477-11e4-436f-888a-f50d835de2be",
+      "name": "India vs Sri Lanka, T20",
+      "team_a": "India",
+      "team_b": "Sri Lanka",
+      "venue": "Venue Pending",
+      "series": "Sri Lanka tour of India, 2026",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 3,
+      "odds_sport_key": "cricket_odi",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
       },
-      "sniper_picks": [
-        {
-          "label": "Sydney Sixers WIN @ 1.68",
-          "conf": 80,
-          "type": "winner",
-          "team": "Sydney Sixers",
-          "odds": 1.68
-        }
-      ],
-      "match_date_bdt": "2026-12-15",
-      "start_bdt": "2026-12-15T14:15:00+06:00",
-      "toss_bdt": "2026-12-15T13:45:00+06:00",
-      "pre_toss_bdt": "2026-12-15T13:25:00+06:00"
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-16",
+      "start_bdt": "2026-12-16T14:30:00+06:00",
+      "toss_bdt": "2026-12-16T14:00:00+06:00",
+      "pre_toss_bdt": "2026-12-16T13:40:00+06:00"
     }
   ],
   "paper_record": {
