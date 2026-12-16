@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-16",
-  "credits_used_today": 12,
-  "api_hits": 7,
+  "credits_used_today": 13,
+  "api_hits": 8,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-16T00:00:29.511967+06:00",
   "morning_sync_done": false,
@@ -1724,7 +1724,7 @@
       "name": "Adelaide Strikers vs Sydney Thunder, T20",
       "team_a": "Adelaide Strikers",
       "team_b": "Sydney Thunder",
-      "venue": "Venue Pending",
+      "venue": "Manuka Oval, Canberra",
       "series": "Big Bash League 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1733,15 +1733,26 @@
       "odds_sport_key": "cricket_big_bash",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-16T13:20:20.359099+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 07:15 PM (Night) • Rain 0% • Hum 66% • Dew 14.4°C (Moderate)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-16",
       "start_bdt": "2026-12-16T14:15:00+06:00",
