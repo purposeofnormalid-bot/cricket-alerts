@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-16",
-  "credits_used_today": 10,
-  "api_hits": 5,
+  "credits_used_today": 11,
+  "api_hits": 6,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-16T00:00:29.511967+06:00",
   "morning_sync_done": false,
@@ -1680,7 +1680,7 @@
       "name": "India Women vs South Africa Women, T20",
       "team_a": "India Women",
       "team_b": "South Africa Women",
-      "venue": "Venue Pending",
+      "venue": "Boland Park, Paarl",
       "series": "India Women tour of South Africa, 2026",
       "match_type": "T20",
       "is_womens": true,
@@ -1689,15 +1689,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-16T12:50:22.139775+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 145.0,
+        "par_std": 12.0,
+        "dew_high": false,
+        "wx_txt": "Local 10:00 AM (Day) • Rain 0% • Hum 32% • Dew 9.7°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-16",
       "start_bdt": "2026-12-16T14:00:00+06:00",
