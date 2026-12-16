@@ -1,10 +1,10 @@
 {
   "engine_version": "v22",
-  "schedule_date": "2026-12-16",
-  "credits_used_today": 34,
-  "api_hits": 29,
+  "schedule_date": "2026-12-17",
+  "credits_used_today": 2,
+  "api_hits": 31,
   "api_limit": 100,
-  "last_discovery_ts": "2026-12-16T00:00:29.511967+06:00",
+  "last_discovery_ts": "2026-12-17T00:00:32.688877+06:00",
   "morning_sync_done": false,
   "odds_cache": [
     {
@@ -1630,237 +1630,120 @@
   "odds_cache_ts": "2026-12-15T00:00:31.286541+06:00",
   "matches": [
     {
-      "id": "8a9c0cc1-27b6-4fec-97ba-aa7f9439546e",
-      "name": "Pakistan Women vs West Indies Women, T20",
-      "team_a": "Pakistan Women",
-      "team_b": "West Indies Women",
-      "venue": "Windsor Park, Roseau, Dominica",
-      "series": "Pakistan Women tour of West Indies, 2026",
+      "id": "e56f8d7e-6c8f-4e6b-9b8f-833e840aa750",
+      "name": "Italy vs Kuwait, T20",
+      "team_a": "Italy",
+      "team_b": "Kuwait",
+      "venue": "Venue Pending",
+      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
       "match_type": "T20",
-      "is_womens": true,
-      "toss_offset_min": 45,
+      "is_womens": false,
+      "toss_offset_min": 30,
       "time_priority": 1,
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "toss": {
-          "count": 2,
-          "last": "2026-12-16T00:20:21.129509+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-16T00:50:20.635893+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-16T01:40:22.811966+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-16T03:30:26.127312+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
         "pre_toss": false,
-        "toss_sessions": true,
+        "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
-        "post_match": true
+        "post_match": false
       },
       "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2026-12-16",
-      "start_bdt": "2026-12-16T00:00:00+06:00",
-      "toss_bdt": "2026-12-15T23:15:00+06:00",
-      "pre_toss_bdt": "2026-12-15T22:55:00+06:00"
+      "match_date_bdt": "2026-12-17",
+      "start_bdt": "2026-12-17T09:15:00+06:00",
+      "toss_bdt": "2026-12-17T08:45:00+06:00",
+      "pre_toss_bdt": "2026-12-17T08:25:00+06:00"
     },
     {
-      "id": "2a855e06-1797-4c04-a14b-547b29b7f96d",
-      "name": "India Women vs South Africa Women, T20",
-      "team_a": "India Women",
-      "team_b": "South Africa Women",
-      "venue": "Boland Park, Paarl",
-      "series": "India Women tour of South Africa, 2026",
+      "id": "7dc3948c-6806-4b8b-b371-244122da4e35",
+      "name": "Canada vs Jersey, T20",
+      "team_a": "Canada",
+      "team_b": "Jersey",
+      "venue": "Venue Pending",
+      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
       "match_type": "T20",
-      "is_womens": true,
-      "toss_offset_min": 45,
+      "is_womens": false,
+      "toss_offset_min": 30,
       "time_priority": 1,
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-16T12:50:22.139775+06:00"
-        },
-        "toss": {
-          "count": 3,
-          "last": "2026-12-16T13:50:20.268367+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-12-16T14:30:26.494790+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-16T15:40:23.246762+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-16T17:30:28.093942+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
         "innings_break": false,
-        "post_match": true
+        "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 145.0,
-        "par_std": 12.0,
-        "dew_high": false,
-        "wx_txt": "Local 10:00 AM (Day) • Rain 0% • Hum 32% • Dew 9.7°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 22
-      },
+      "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2026-12-16",
-      "start_bdt": "2026-12-16T14:00:00+06:00",
-      "toss_bdt": "2026-12-16T13:15:00+06:00",
-      "pre_toss_bdt": "2026-12-16T12:55:00+06:00"
+      "match_date_bdt": "2026-12-17",
+      "start_bdt": "2026-12-17T09:15:00+06:00",
+      "toss_bdt": "2026-12-17T08:45:00+06:00",
+      "pre_toss_bdt": "2026-12-17T08:25:00+06:00"
     },
     {
-      "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515",
-      "name": "Adelaide Strikers vs Sydney Thunder, T20",
-      "team_a": "Adelaide Strikers",
-      "team_b": "Sydney Thunder",
-      "venue": "Manuka Oval, Canberra",
+      "id": "331337d2-5c24-4478-ad50-298525724c95",
+      "name": "England vs South Africa, T20",
+      "team_a": "England",
+      "team_b": "South Africa",
+      "venue": "Venue Pending",
+      "series": "England tour of South Africa, 2026-27",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-17",
+      "start_bdt": "2026-12-17T14:00:00+06:00",
+      "toss_bdt": "2026-12-17T13:30:00+06:00",
+      "pre_toss_bdt": "2026-12-17T13:10:00+06:00"
+    },
+    {
+      "id": "e98dc474-0a03-42c3-b3ad-98d4130a545c",
+      "name": "Brisbane Heat vs Hobart Hurricanes, T20",
+      "team_a": "Brisbane Heat",
+      "team_b": "Hobart Hurricanes",
+      "venue": "Venue Pending",
       "series": "Big Bash League 2026-27",
       "match_type": "T20",
       "is_womens": false,
       "toss_offset_min": 30,
-      "time_priority": 3,
-      "odds_sport_key": "cricket_big_bash",
+      "time_priority": 1,
+      "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-16T13:20:20.359099+06:00"
-        },
-        "toss": {
-          "count": 1,
-          "last": "2026-12-16T13:45:20.939740+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-12-16T14:45:20.846132+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-16T16:00:31.871186+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-16T17:45:23.781864+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 07:15 PM (Night) • Rain 0% • Hum 66% • Dew 14.4°C (Moderate)",
-        "wx_ok": true,
-        "actual_pp1_runs": 66
-      },
-      "sniper_picks": [
-        {
-          "label": "Adelaide Strikers WIN @ 1.78",
-          "conf": 88,
-          "type": "winner",
-          "team": "Adelaide Strikers",
-          "odds": 1.78
-        }
-      ],
-      "match_date_bdt": "2026-12-16",
-      "start_bdt": "2026-12-16T14:15:00+06:00",
-      "toss_bdt": "2026-12-16T13:45:00+06:00",
-      "pre_toss_bdt": "2026-12-16T13:25:00+06:00"
-    },
-    {
-      "id": "09dba477-11e4-436f-888a-f50d835de2be",
-      "name": "India vs Sri Lanka, T20",
-      "team_a": "India",
-      "team_b": "Sri Lanka",
-      "venue": "M. Chinnaswamy Stadium, Bengaluru",
-      "series": "Sri Lanka tour of India, 2026",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 3,
-      "odds_sport_key": "cricket_odi",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-16T13:35:18.938334+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-12-16T14:20:20.175112+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-12-16T15:00:28.338110+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-16T16:10:21.182834+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-16T18:00:43.826081+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 02:00 PM (Day) • Rain 0% • Hum 30% • Dew 9.7°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 32
-      },
-      "sniper_picks": [
-        {
-          "label": "India WIN @ 1.3",
-          "conf": 75,
-          "type": "winner",
-          "team": "India",
-          "odds": 1.3
-        }
-      ],
-      "match_date_bdt": "2026-12-16",
-      "start_bdt": "2026-12-16T14:30:00+06:00",
-      "toss_bdt": "2026-12-16T14:00:00+06:00",
-      "pre_toss_bdt": "2026-12-16T13:40:00+06:00"
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-17",
+      "start_bdt": "2026-12-17T14:15:00+06:00",
+      "toss_bdt": "2026-12-17T13:45:00+06:00",
+      "pre_toss_bdt": "2026-12-17T13:25:00+06:00"
     }
   ],
   "paper_record": {
