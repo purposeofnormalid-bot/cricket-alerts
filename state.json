@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-17",
-  "credits_used_today": 25,
-  "api_hits": 23,
+  "credits_used_today": 26,
+  "api_hits": 24,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-17T00:00:32.688877+06:00",
   "morning_sync_done": false,
@@ -1670,7 +1670,7 @@
         "toss_sessions": true,
         "pp_review": false,
         "innings_break": false,
-        "post_match": false
+        "post_match": true
       },
       "cached_pre_toss": {
         "par_mean": 164.0,
@@ -1726,7 +1726,7 @@
         "toss_sessions": true,
         "pp_review": false,
         "innings_break": false,
-        "post_match": false
+        "post_match": true
       },
       "cached_pre_toss": {
         "par_mean": 164.0,
@@ -1803,11 +1803,15 @@
         "pre_toss": {
           "count": 1,
           "last": "2026-12-17T13:20:25.926722+06:00"
+        },
+        "toss": {
+          "count": 1,
+          "last": "2026-12-17T13:45:25.701310+06:00"
         }
       },
       "sent": {
         "pre_toss": true,
-        "toss_sessions": false,
+        "toss_sessions": true,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
