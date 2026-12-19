@@ -1,10 +1,10 @@
 {
   "engine_version": "v22",
-  "schedule_date": "2026-12-19",
-  "credits_used_today": 25,
-  "api_hits": 23,
+  "schedule_date": "2026-12-20",
+  "credits_used_today": 2,
+  "api_hits": 25,
   "api_limit": 100,
-  "last_discovery_ts": "2026-12-19T00:00:34.795628+06:00",
+  "last_discovery_ts": "2026-12-20T00:00:35.234608+06:00",
   "morning_sync_done": false,
   "odds_cache": [
     {
@@ -1630,11 +1630,69 @@
   "odds_cache_ts": "2026-12-15T00:00:31.286541+06:00",
   "matches": [
     {
-      "id": "e6d01541-d989-4774-8bcd-7fd46eded483",
-      "name": "Sydney Sixers vs Sydney Thunder, T20",
-      "team_a": "Sydney Sixers",
-      "team_b": "Sydney Thunder",
-      "venue": "Sydney Showground Stadium, Sydney",
+      "id": "07772d08-ed7d-45ee-bda8-ec0653d46e43",
+      "name": "Italy vs Jersey, T20",
+      "team_a": "Italy",
+      "team_b": "Jersey",
+      "venue": "Venue Pending",
+      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-20",
+      "start_bdt": "2026-12-20T09:15:00+06:00",
+      "toss_bdt": "2026-12-20T08:45:00+06:00",
+      "pre_toss_bdt": "2026-12-20T08:25:00+06:00"
+    },
+    {
+      "id": "af4c830e-fe09-4841-8ba6-025f022a23c7",
+      "name": "Namibia vs United Arab Emirates, T20",
+      "team_a": "Namibia",
+      "team_b": "United Arab Emirates",
+      "venue": "Venue Pending",
+      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-20",
+      "start_bdt": "2026-12-20T09:15:00+06:00",
+      "toss_bdt": "2026-12-20T08:45:00+06:00",
+      "pre_toss_bdt": "2026-12-20T08:25:00+06:00"
+    },
+    {
+      "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f",
+      "name": "Hobart Hurricanes vs Perth Scorchers, T20",
+      "team_a": "Hobart Hurricanes",
+      "team_b": "Perth Scorchers",
+      "venue": "Venue Pending",
       "series": "Big Bash League 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1643,170 +1701,20 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-19T13:20:35.624066+06:00"
-        },
-        "toss": {
-          "count": 1,
-          "last": "2026-12-19T13:45:22.548727+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-12-19T14:45:23.186839+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-19T15:55:21.895691+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-19T17:40:22.531906+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
         "innings_break": false,
-        "post_match": true
+        "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": true,
-        "wx_txt": "Local 07:15 PM (Night) • Rain 3% • Hum 75% • Dew 15.5°C (High)",
-        "wx_ok": true,
-        "actual_pp1_runs": 54
-      },
+      "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2026-12-19",
-      "start_bdt": "2026-12-19T14:15:00+06:00",
-      "toss_bdt": "2026-12-19T13:45:00+06:00",
-      "pre_toss_bdt": "2026-12-19T13:25:00+06:00"
-    },
-    {
-      "id": "03a16c03-ea25-4b69-9a95-e99c91961310",
-      "name": "India vs Sri Lanka, T20",
-      "team_a": "India",
-      "team_b": "Sri Lanka",
-      "venue": "Narendra Modi Stadium, Ahmedabad",
-      "series": "Sri Lanka tour of India, 2026",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-19T13:35:18.762329+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-12-19T14:20:37.755829+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-12-19T15:00:52.914456+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-19T16:10:24.768719+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-19T17:57:01.403562+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 166.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 02:00 PM (Day) • Rain 0% • Hum 21% • Dew 4.4°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 37
-      },
-      "sniper_picks": [
-        {
-          "label": "India WIN",
-          "conf": 88,
-          "type": "winner",
-          "team": "India",
-          "odds": null
-        }
-      ],
-      "match_date_bdt": "2026-12-19",
-      "start_bdt": "2026-12-19T14:30:00+06:00",
-      "toss_bdt": "2026-12-19T14:00:00+06:00",
-      "pre_toss_bdt": "2026-12-19T13:40:00+06:00"
-    },
-    {
-      "id": "15a53401-1c1c-4688-a0bd-55965d69a7b5",
-      "name": "India Women vs South Africa Women, T20",
-      "team_a": "India Women",
-      "team_b": "South Africa Women",
-      "venue": "Newlands, Cape Town",
-      "series": "India Women tour of South Africa, 2026",
-      "match_type": "T20",
-      "is_womens": true,
-      "toss_offset_min": 45,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-19T16:50:22.903261+06:00"
-        },
-        "toss": {
-          "count": 3,
-          "last": "2026-12-19T17:50:24.877530+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-12-19T18:30:28.368667+06:00"
-        },
-        "break": {
-          "count": 1,
-          "last": "2026-12-19T19:25:41.515039+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-19T21:25:36.540316+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 145.0,
-        "par_std": 12.0,
-        "dew_high": false,
-        "wx_txt": "Local 02:00 PM (Day) • Rain 0% • Hum 33% • Dew 10.4°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 30
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-12-19",
-      "start_bdt": "2026-12-19T18:00:00+06:00",
-      "toss_bdt": "2026-12-19T17:15:00+06:00",
-      "pre_toss_bdt": "2026-12-19T16:55:00+06:00"
+      "match_date_bdt": "2026-12-20",
+      "start_bdt": "2026-12-20T14:15:00+06:00",
+      "toss_bdt": "2026-12-20T13:45:00+06:00",
+      "pre_toss_bdt": "2026-12-20T13:25:00+06:00"
     }
   ],
   "paper_record": {
