@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-20",
-  "credits_used_today": 10,
-  "api_hits": 8,
+  "credits_used_today": 12,
+  "api_hits": 10,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-20T00:00:35.234608+06:00",
   "morning_sync_done": false,
@@ -1651,6 +1651,10 @@
         "toss": {
           "count": 3,
           "last": "2026-12-20T09:15:45.589836+06:00"
+        },
+        "pp": {
+          "count": 1,
+          "last": "2026-12-20T09:55:21.049092+06:00"
         }
       },
       "sent": {
@@ -1695,12 +1699,16 @@
         "toss": {
           "count": 3,
           "last": "2026-12-20T09:15:45.589836+06:00"
+        },
+        "pp": {
+          "count": 1,
+          "last": "2026-12-20T09:55:21.049092+06:00"
         }
       },
       "sent": {
         "pre_toss": true,
         "toss_sessions": false,
-        "pp_review": false,
+        "pp_review": true,
         "innings_break": false,
         "post_match": false
       },
@@ -1709,7 +1717,8 @@
         "par_std": 14.5,
         "dew_high": false,
         "wx_txt": "Local 09:00 AM (Day) • Rain 0% • Hum 54% • Dew 3.8°C (Low)",
-        "wx_ok": true
+        "wx_ok": true,
+        "actual_pp1_runs": 15
       },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-20",
