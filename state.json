@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-20",
-  "credits_used_today": 15,
-  "api_hits": 13,
+  "credits_used_today": 17,
+  "api_hits": 15,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-20T00:00:35.234608+06:00",
   "morning_sync_done": false,
@@ -1657,8 +1657,8 @@
           "last": "2026-12-20T10:10:22.239338+06:00"
         },
         "break": {
-          "count": 1,
-          "last": "2026-12-20T10:40:25.502825+06:00"
+          "count": 2,
+          "last": "2026-12-20T10:57:42.959573+06:00"
         }
       },
       "sent": {
@@ -1710,15 +1710,15 @@
           "last": "2026-12-20T09:55:21.049092+06:00"
         },
         "break": {
-          "count": 1,
-          "last": "2026-12-20T10:40:25.502825+06:00"
+          "count": 2,
+          "last": "2026-12-20T10:57:42.959573+06:00"
         }
       },
       "sent": {
         "pre_toss": true,
         "toss_sessions": false,
         "pp_review": true,
-        "innings_break": false,
+        "innings_break": true,
         "post_match": false
       },
       "cached_pre_toss": {
@@ -1729,7 +1729,15 @@
         "wx_ok": true,
         "actual_pp1_runs": 15
       },
-      "sniper_picks": [],
+      "sniper_picks": [
+        {
+          "label": "Namibia WIN",
+          "conf": 88,
+          "type": "winner",
+          "team": "Namibia",
+          "odds": null
+        }
+      ],
       "match_date_bdt": "2026-12-20",
       "start_bdt": "2026-12-20T09:15:00+06:00",
       "toss_bdt": "2026-12-20T08:45:00+06:00",
