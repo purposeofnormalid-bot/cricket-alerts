@@ -1,10 +1,10 @@
 {
   "engine_version": "v22",
-  "schedule_date": "2026-12-20",
-  "credits_used_today": 29,
-  "api_hits": 28,
+  "schedule_date": "2026-12-21",
+  "credits_used_today": 3,
+  "api_hits": 31,
   "api_limit": 100,
-  "last_discovery_ts": "2026-12-20T00:00:35.234608+06:00",
+  "last_discovery_ts": "2026-12-21T00:00:28.798321+06:00",
   "morning_sync_done": false,
   "odds_cache": [
     {
@@ -1630,68 +1630,74 @@
   "odds_cache_ts": "2026-12-15T00:00:31.286541+06:00",
   "matches": [
     {
-      "id": "07772d08-ed7d-45ee-bda8-ec0653d46e43",
-      "name": "Italy vs Jersey, T20",
-      "team_a": "Italy",
-      "team_b": "Jersey",
-      "venue": "Mulpani Cricket Ground, Kathmandu",
-      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "id": "e7871499-496e-456d-95ed-9b9a049563dd",
+      "name": "Pakistan Women vs West Indies Women, T20",
+      "team_a": "Pakistan Women",
+      "team_b": "West Indies Women",
+      "venue": "Windsor Park, Roseau, Dominica",
+      "series": "Pakistan Women tour of West Indies, 2026",
       "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
+      "is_womens": true,
+      "toss_offset_min": 45,
       "time_priority": 1,
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
       "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-20T08:20:21.791673+06:00"
-        },
         "toss": {
-          "count": 3,
-          "last": "2026-12-20T09:15:45.589836+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-20T10:10:22.239338+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-20T10:57:42.959573+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-20T12:45:24.585369+06:00"
+          "count": 1,
+          "last": "2026-12-21T00:00:28.798321+06:00"
         }
       },
       "sent": {
-        "pre_toss": true,
+        "pre_toss": false,
         "toss_sessions": false,
-        "pp_review": true,
+        "pp_review": false,
         "innings_break": false,
-        "post_match": true
+        "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 09:00 AM (Day) • Rain 0% • Hum 56% • Dew 4.8°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 78
-      },
+      "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2026-12-20",
-      "start_bdt": "2026-12-20T09:15:00+06:00",
-      "toss_bdt": "2026-12-20T08:45:00+06:00",
-      "pre_toss_bdt": "2026-12-20T08:25:00+06:00"
+      "match_date_bdt": "2026-12-21",
+      "start_bdt": "2026-12-21T00:00:00+06:00",
+      "toss_bdt": "2026-12-20T23:15:00+06:00",
+      "pre_toss_bdt": "2026-12-20T22:55:00+06:00"
     },
     {
-      "id": "af4c830e-fe09-4841-8ba6-025f022a23c7",
-      "name": "Namibia vs United Arab Emirates, T20",
-      "team_a": "Namibia",
-      "team_b": "United Arab Emirates",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "id": "a0d32a1f-5395-475f-b45f-0ef9d5ae84d6",
+      "name": "Bangladesh Women vs New Zealand Women, T20",
+      "team_a": "Bangladesh Women",
+      "team_b": "New Zealand Women",
+      "venue": "Venue Pending",
+      "series": "Bangladesh Women tour of New Zealand 2026",
+      "match_type": "T20",
+      "is_womens": true,
+      "toss_offset_min": 45,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-21",
+      "start_bdt": "2026-12-21T08:00:00+06:00",
+      "toss_bdt": "2026-12-21T07:15:00+06:00",
+      "pre_toss_bdt": "2026-12-21T06:55:00+06:00"
+    },
+    {
+      "id": "1a672b20-c2b7-420d-bc4f-197b92e33144",
+      "name": "Kuwait vs Nepal, T20",
+      "team_a": "Kuwait",
+      "team_b": "Nepal",
+      "venue": "Venue Pending",
       "series": "ICC Cricket World Cup Qualifier Play-off 2026",
       "match_type": "T20",
       "is_womens": false,
@@ -1700,63 +1706,56 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-20T08:20:21.791673+06:00"
-        },
-        "toss": {
-          "count": 3,
-          "last": "2026-12-20T09:15:45.589836+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-12-20T09:55:21.049092+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-20T10:57:42.959573+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-20T12:45:24.585369+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
+        "pre_toss": false,
         "toss_sessions": false,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 09:00 AM (Day) • Rain 0% • Hum 54% • Dew 3.8°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 15
-      },
-      "sniper_picks": [
-        {
-          "label": "Namibia WIN",
-          "conf": 88,
-          "type": "winner",
-          "team": "Namibia",
-          "odds": null
-        }
-      ],
-      "match_date_bdt": "2026-12-20",
-      "start_bdt": "2026-12-20T09:15:00+06:00",
-      "toss_bdt": "2026-12-20T08:45:00+06:00",
-      "pre_toss_bdt": "2026-12-20T08:25:00+06:00"
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-21",
+      "start_bdt": "2026-12-21T09:15:00+06:00",
+      "toss_bdt": "2026-12-21T08:45:00+06:00",
+      "pre_toss_bdt": "2026-12-21T08:25:00+06:00"
     },
     {
-      "id": "39fcf707-244f-42dd-a8eb-a8bfd9131e4f",
-      "name": "Hobart Hurricanes vs Perth Scorchers, T20",
-      "team_a": "Hobart Hurricanes",
-      "team_b": "Perth Scorchers",
-      "venue": "Perth Stadium, Perth",
+      "id": "364dca97-9ef1-4c65-98bc-0a0d09681e75",
+      "name": "Canada vs Uganda, T20",
+      "team_a": "Canada",
+      "team_b": "Uganda",
+      "venue": "Venue Pending",
+      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-21",
+      "start_bdt": "2026-12-21T09:15:00+06:00",
+      "toss_bdt": "2026-12-21T08:45:00+06:00",
+      "pre_toss_bdt": "2026-12-21T08:25:00+06:00"
+    },
+    {
+      "id": "900e2e65-ac60-4d50-bbbb-719af33f1e9b",
+      "name": "Brisbane Heat vs Melbourne Stars, T20",
+      "team_a": "Brisbane Heat",
+      "team_b": "Melbourne Stars",
+      "venue": "Venue Pending",
       "series": "Big Bash League 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1765,56 +1764,20 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-20T13:20:34.037995+06:00"
-        },
-        "toss": {
-          "count": 1,
-          "last": "2026-12-20T13:45:23.777176+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-20T15:00:45.735662+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-20T16:00:47.547067+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-20T17:45:25.181803+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 04:15 PM (Day) • Rain 0% • Hum 69% • Dew 20.4°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 69
-      },
-      "sniper_picks": [
-        {
-          "label": "Perth Scorchers WIN",
-          "conf": 77,
-          "type": "winner",
-          "team": "Perth Scorchers",
-          "odds": null
-        }
-      ],
-      "match_date_bdt": "2026-12-20",
-      "start_bdt": "2026-12-20T14:15:00+06:00",
-      "toss_bdt": "2026-12-20T13:45:00+06:00",
-      "pre_toss_bdt": "2026-12-20T13:25:00+06:00"
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-21",
+      "start_bdt": "2026-12-21T14:15:00+06:00",
+      "toss_bdt": "2026-12-21T13:45:00+06:00",
+      "pre_toss_bdt": "2026-12-21T13:25:00+06:00"
     }
   ],
   "paper_record": {
