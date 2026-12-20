@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-20",
-  "credits_used_today": 21,
-  "api_hits": 19,
+  "credits_used_today": 22,
+  "api_hits": 20,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-20T00:00:35.234608+06:00",
   "morning_sync_done": false,
@@ -1756,7 +1756,7 @@
       "name": "Hobart Hurricanes vs Perth Scorchers, T20",
       "team_a": "Hobart Hurricanes",
       "team_b": "Perth Scorchers",
-      "venue": "Venue Pending",
+      "venue": "Perth Stadium, Perth",
       "series": "Big Bash League 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1765,15 +1765,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-20T13:20:34.037995+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 04:15 PM (Day) • Rain 0% • Hum 69% • Dew 20.4°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-20",
       "start_bdt": "2026-12-20T14:15:00+06:00",
