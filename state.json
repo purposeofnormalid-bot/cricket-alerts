@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-21",
-  "credits_used_today": 37,
-  "api_hits": 32,
+  "credits_used_today": 38,
+  "api_hits": 33,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-21T00:00:28.798321+06:00",
   "morning_sync_done": false,
@@ -1848,7 +1848,7 @@
       "name": "Brisbane Heat vs Melbourne Stars, T20",
       "team_a": "Brisbane Heat",
       "team_b": "Melbourne Stars",
-      "venue": "Venue Pending",
+      "venue": "Junction Oval, Melbourne",
       "series": "Big Bash League 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1857,15 +1857,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-21T13:20:34.964312+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 166.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 07:15 PM (Night) • Rain 0% • Hum 22% • Dew 11.0°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-21",
       "start_bdt": "2026-12-21T14:15:00+06:00",
