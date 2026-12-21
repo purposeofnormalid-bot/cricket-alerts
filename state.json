@@ -1,10 +1,10 @@
 {
   "engine_version": "v22",
-  "schedule_date": "2026-12-21",
-  "credits_used_today": 44,
-  "api_hits": 39,
+  "schedule_date": "2026-12-22",
+  "credits_used_today": 2,
+  "api_hits": 41,
   "api_limit": 100,
-  "last_discovery_ts": "2026-12-21T00:00:28.798321+06:00",
+  "last_discovery_ts": "2026-12-22T00:00:32.255109+06:00",
   "morning_sync_done": false,
   "odds_cache": [
     {
@@ -1630,225 +1630,11 @@
   "odds_cache_ts": "2026-12-15T00:00:31.286541+06:00",
   "matches": [
     {
-      "id": "e7871499-496e-456d-95ed-9b9a049563dd",
-      "name": "Pakistan Women vs West Indies Women, T20",
-      "team_a": "Pakistan Women",
-      "team_b": "West Indies Women",
-      "venue": "Windsor Park, Roseau, Dominica",
-      "series": "Pakistan Women tour of West Indies, 2026",
-      "match_type": "T20",
-      "is_womens": true,
-      "toss_offset_min": 45,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "toss": {
-          "count": 2,
-          "last": "2026-12-21T00:20:23.877133+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-21T00:50:25.533127+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-21T01:40:25.093188+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-21T03:30:28.578691+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": false,
-        "toss_sessions": true,
-        "pp_review": false,
-        "innings_break": false,
-        "post_match": true
-      },
-      "cached_pre_toss": {},
-      "sniper_picks": [],
-      "match_date_bdt": "2026-12-21",
-      "start_bdt": "2026-12-21T00:00:00+06:00",
-      "toss_bdt": "2026-12-20T23:15:00+06:00",
-      "pre_toss_bdt": "2026-12-20T22:55:00+06:00"
-    },
-    {
-      "id": "a0d32a1f-5395-475f-b45f-0ef9d5ae84d6",
-      "name": "Bangladesh Women vs New Zealand Women, T20",
-      "team_a": "Bangladesh Women",
-      "team_b": "New Zealand Women",
-      "venue": "Bay Oval, Mount Maunganui",
-      "series": "Bangladesh Women tour of New Zealand 2026",
-      "match_type": "T20",
-      "is_womens": true,
-      "toss_offset_min": 45,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-21T06:50:22.739666+06:00"
-        },
-        "toss": {
-          "count": 1,
-          "last": "2026-12-21T07:15:25.817396+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-21T08:50:23.929968+06:00"
-        },
-        "break": {
-          "count": 1,
-          "last": "2026-12-21T09:25:23.435630+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-21T11:30:28.806753+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": false,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 142.0,
-        "par_std": 12.0,
-        "dew_high": false,
-        "wx_txt": "Local 03:00 PM (Day) • Rain 78% • Hum 55% • Dew 12.2°C (Low)",
-        "wx_ok": true
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-12-21",
-      "start_bdt": "2026-12-21T08:00:00+06:00",
-      "toss_bdt": "2026-12-21T07:15:00+06:00",
-      "pre_toss_bdt": "2026-12-21T06:55:00+06:00"
-    },
-    {
-      "id": "1a672b20-c2b7-420d-bc4f-197b92e33144",
-      "name": "Kuwait vs Nepal, T20",
-      "team_a": "Kuwait",
-      "team_b": "Nepal",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-21T08:20:23.875597+06:00"
-        },
-        "toss": {
-          "count": 3,
-          "last": "2026-12-21T09:20:24.938470+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-21T10:00:43.191618+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-21T10:57:49.011671+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-21T12:45:23.786423+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": false,
-        "innings_break": false,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 09:00 AM (Day) • Rain 0% • Hum 43% • Dew 2.9°C (Low)",
-        "wx_ok": true
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-12-21",
-      "start_bdt": "2026-12-21T09:15:00+06:00",
-      "toss_bdt": "2026-12-21T08:45:00+06:00",
-      "pre_toss_bdt": "2026-12-21T08:25:00+06:00"
-    },
-    {
-      "id": "364dca97-9ef1-4c65-98bc-0a0d09681e75",
-      "name": "Canada vs Uganda, T20",
-      "team_a": "Canada",
-      "team_b": "Uganda",
-      "venue": "Mulpani Cricket Ground, Kathmandu",
-      "series": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-21T08:20:23.875597+06:00"
-        },
-        "toss": {
-          "count": 3,
-          "last": "2026-12-21T09:20:24.938470+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-21T10:00:43.191618+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-21T10:57:49.011671+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-21T12:45:23.786423+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": false,
-        "innings_break": false,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 09:00 AM (Day) • Rain 0% • Hum 45% • Dew 3.9°C (Low)",
-        "wx_ok": true
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-12-21",
-      "start_bdt": "2026-12-21T09:15:00+06:00",
-      "toss_bdt": "2026-12-21T08:45:00+06:00",
-      "pre_toss_bdt": "2026-12-21T08:25:00+06:00"
-    },
-    {
-      "id": "900e2e65-ac60-4d50-bbbb-719af33f1e9b",
-      "name": "Brisbane Heat vs Melbourne Stars, T20",
-      "team_a": "Brisbane Heat",
-      "team_b": "Melbourne Stars",
-      "venue": "Junction Oval, Melbourne",
+      "id": "66ef04ef-3de0-45ac-b952-ea3adf2a1296",
+      "name": "Melbourne Renegades vs Sydney Sixers, T20",
+      "team_a": "Melbourne Renegades",
+      "team_b": "Sydney Sixers",
+      "venue": "Venue Pending",
       "series": "Big Bash League 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1857,48 +1643,78 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-21T13:20:34.964312+06:00"
-        },
-        "toss": {
-          "count": 1,
-          "last": "2026-12-21T13:45:26.302997+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-12-21T14:45:24.471123+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-21T16:00:32.245727+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-21T17:45:22.870605+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 166.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 07:15 PM (Night) • Rain 0% • Hum 22% • Dew 11.0°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 53
-      },
+      "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2026-12-21",
-      "start_bdt": "2026-12-21T14:15:00+06:00",
-      "toss_bdt": "2026-12-21T13:45:00+06:00",
-      "pre_toss_bdt": "2026-12-21T13:25:00+06:00"
+      "match_date_bdt": "2026-12-22",
+      "start_bdt": "2026-12-22T14:15:00+06:00",
+      "toss_bdt": "2026-12-22T13:45:00+06:00",
+      "pre_toss_bdt": "2026-12-22T13:25:00+06:00"
+    },
+    {
+      "id": "5fc6291a-72fd-4022-84cc-7e2c9410cc34",
+      "name": "India Women vs South Africa Women, T20",
+      "team_a": "India Women",
+      "team_b": "South Africa Women",
+      "venue": "Venue Pending",
+      "series": "India Women tour of South Africa, 2026",
+      "match_type": "T20",
+      "is_womens": true,
+      "toss_offset_min": 45,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-22",
+      "start_bdt": "2026-12-22T18:00:00+06:00",
+      "toss_bdt": "2026-12-22T17:15:00+06:00",
+      "pre_toss_bdt": "2026-12-22T16:55:00+06:00"
+    },
+    {
+      "id": "5c4e90b8-1b4a-40b4-bf1d-6e524b5cd3bc",
+      "name": "India vs Sri Lanka, T20",
+      "team_a": "India",
+      "team_b": "Sri Lanka",
+      "venue": "Venue Pending",
+      "series": "Sri Lanka tour of India, 2026",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-22",
+      "start_bdt": "2026-12-22T19:30:00+06:00",
+      "toss_bdt": "2026-12-22T19:00:00+06:00",
+      "pre_toss_bdt": "2026-12-22T18:40:00+06:00"
     }
   ],
   "paper_record": {
