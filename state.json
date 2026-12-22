@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-22",
-  "credits_used_today": 10,
-  "api_hits": 8,
+  "credits_used_today": 11,
+  "api_hits": 9,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-22T00:00:32.255109+06:00",
   "morning_sync_done": false,
@@ -1659,6 +1659,10 @@
         "break": {
           "count": 2,
           "last": "2026-12-22T16:00:34.812306+06:00"
+        },
+        "post": {
+          "count": 1,
+          "last": "2026-12-22T17:20:44.286623+06:00"
         }
       },
       "sent": {
