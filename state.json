@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-22",
-  "credits_used_today": 14,
-  "api_hits": 12,
+  "credits_used_today": 15,
+  "api_hits": 13,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-22T00:00:32.255109+06:00",
   "morning_sync_done": false,
@@ -1716,6 +1716,10 @@
         "toss": {
           "count": 3,
           "last": "2026-12-22T17:50:29.380104+06:00"
+        },
+        "pp": {
+          "count": 1,
+          "last": "2026-12-22T18:30:31.536888+06:00"
         }
       },
       "sent": {
@@ -1730,7 +1734,8 @@
         "par_std": 14.5,
         "dew_high": false,
         "wx_txt": "Local 02:00 PM (Day) • Rain 0% • Hum 13% • Dew 1.5°C (Low)",
-        "wx_ok": true
+        "wx_ok": true,
+        "actual_pp1_runs": 26
       },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-22",
