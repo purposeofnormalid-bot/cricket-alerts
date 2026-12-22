@@ -1,10 +1,10 @@
 {
   "engine_version": "v22",
-  "schedule_date": "2026-12-22",
-  "credits_used_today": 28,
-  "api_hits": 26,
+  "schedule_date": "2026-12-23",
+  "credits_used_today": 2,
+  "api_hits": 28,
   "api_limit": 100,
-  "last_discovery_ts": "2026-12-22T00:00:32.255109+06:00",
+  "last_discovery_ts": "2026-12-23T00:00:36.022845+06:00",
   "morning_sync_done": false,
   "odds_cache": [
     {
@@ -1630,11 +1630,40 @@
   "odds_cache_ts": "2026-12-15T00:00:31.286541+06:00",
   "matches": [
     {
-      "id": "66ef04ef-3de0-45ac-b952-ea3adf2a1296",
-      "name": "Melbourne Renegades vs Sydney Sixers, T20",
-      "team_a": "Melbourne Renegades",
-      "team_b": "Sydney Sixers",
-      "venue": "Sydney Cricket Ground, Sydney",
+      "id": "326c2a50-1e06-4aa2-9f59-aff7271fb9c4",
+      "name": "Bangladesh Women vs New Zealand Women, T20",
+      "team_a": "Bangladesh Women",
+      "team_b": "New Zealand Women",
+      "venue": "Venue Pending",
+      "series": "Bangladesh Women tour of New Zealand 2026",
+      "match_type": "T20",
+      "is_womens": true,
+      "toss_offset_min": 45,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-23",
+      "start_bdt": "2026-12-23T08:00:00+06:00",
+      "toss_bdt": "2026-12-23T07:15:00+06:00",
+      "pre_toss_bdt": "2026-12-23T06:55:00+06:00"
+    },
+    {
+      "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08",
+      "name": "Adelaide Strikers vs Sydney Thunder, T20",
+      "team_a": "Adelaide Strikers",
+      "team_b": "Sydney Thunder",
+      "venue": "Venue Pending",
       "series": "Big Bash League 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1643,170 +1672,20 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-22T13:20:25.221753+06:00"
-        },
-        "toss": {
-          "count": 1,
-          "last": "2026-12-22T13:45:25.097665+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-22T15:00:35.197252+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-22T16:00:34.812306+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-22T17:45:23.614524+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": true,
-        "wx_txt": "Local 07:15 PM (Night) • Rain 0% • Hum 73% • Dew 19.3°C (High)",
-        "wx_ok": true,
-        "actual_pp1_runs": 123
-      },
-      "sniper_picks": [
-        {
-          "label": "Melbourne Renegades WIN",
-          "conf": 85,
-          "type": "winner",
-          "team": "Melbourne Renegades",
-          "odds": null
-        }
-      ],
-      "match_date_bdt": "2026-12-22",
-      "start_bdt": "2026-12-22T14:15:00+06:00",
-      "toss_bdt": "2026-12-22T13:45:00+06:00",
-      "pre_toss_bdt": "2026-12-22T13:25:00+06:00"
-    },
-    {
-      "id": "5fc6291a-72fd-4022-84cc-7e2c9410cc34",
-      "name": "India Women vs South Africa Women, T20",
-      "team_a": "India Women",
-      "team_b": "South Africa Women",
-      "venue": "Mangaung Oval, Bloemfontein",
-      "series": "India Women tour of South Africa, 2026",
-      "match_type": "T20",
-      "is_womens": true,
-      "toss_offset_min": 45,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-22T16:50:41.175720+06:00"
-        },
-        "toss": {
-          "count": 3,
-          "last": "2026-12-22T17:50:29.380104+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-22T18:45:39.362865+06:00"
-        },
-        "break": {
-          "count": 1,
-          "last": "2026-12-22T19:25:24.181603+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-22T21:25:24.340880+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 02:00 PM (Day) • Rain 0% • Hum 13% • Dew 1.5°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 54
-      },
+      "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2026-12-22",
-      "start_bdt": "2026-12-22T18:00:00+06:00",
-      "toss_bdt": "2026-12-22T17:15:00+06:00",
-      "pre_toss_bdt": "2026-12-22T16:55:00+06:00"
-    },
-    {
-      "id": "5c4e90b8-1b4a-40b4-bf1d-6e524b5cd3bc",
-      "name": "India vs Sri Lanka, T20",
-      "team_a": "India",
-      "team_b": "Sri Lanka",
-      "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
-      "series": "Sri Lanka tour of India, 2026",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-22T18:35:23.724726+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-12-22T19:20:27.507433+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-22T20:15:48.729085+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-22T21:10:26.984647+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-22T22:55:25.725256+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 07:00 PM (Night) • Rain 0% • Hum 52% • Dew 11.4°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 94
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-12-22",
-      "start_bdt": "2026-12-22T19:30:00+06:00",
-      "toss_bdt": "2026-12-22T19:00:00+06:00",
-      "pre_toss_bdt": "2026-12-22T18:40:00+06:00"
+      "match_date_bdt": "2026-12-23",
+      "start_bdt": "2026-12-23T14:15:00+06:00",
+      "toss_bdt": "2026-12-23T13:45:00+06:00",
+      "pre_toss_bdt": "2026-12-23T13:25:00+06:00"
     }
   ],
   "paper_record": {
