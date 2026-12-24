@@ -1,10 +1,10 @@
 {
   "engine_version": "v22",
-  "schedule_date": "2026-12-24",
-  "credits_used_today": 17,
-  "api_hits": 15,
+  "schedule_date": "2026-12-25",
+  "credits_used_today": 2,
+  "api_hits": 17,
   "api_limit": 100,
-  "last_discovery_ts": "2026-12-24T00:00:38.653165+06:00",
+  "last_discovery_ts": "2026-12-25T00:00:33.419347+06:00",
   "morning_sync_done": false,
   "odds_cache": [
     {
@@ -1628,122 +1628,7 @@
     }
   ],
   "odds_cache_ts": "2026-12-15T00:00:31.286541+06:00",
-  "matches": [
-    {
-      "id": "037e2987-ba66-4727-a989-fe39744ba201",
-      "name": "Hobart Hurricanes vs Melbourne Renegades, T20",
-      "team_a": "Hobart Hurricanes",
-      "team_b": "Melbourne Renegades",
-      "venue": "Junction Oval, Melbourne",
-      "series": "Big Bash League 2026-27",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-24T13:20:27.026476+06:00"
-        },
-        "toss": {
-          "count": 1,
-          "last": "2026-12-24T13:45:23.745297+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-12-24T14:45:26.150950+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-24T16:00:38.061871+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-24T17:40:26.120056+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Weather N/A (Venue Pending)",
-        "wx_ok": false,
-        "actual_pp1_runs": 56
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-12-24",
-      "start_bdt": "2026-12-24T14:15:00+06:00",
-      "toss_bdt": "2026-12-24T13:45:00+06:00",
-      "pre_toss_bdt": "2026-12-24T13:25:00+06:00"
-    },
-    {
-      "id": "4378018d-3ba6-4874-b018-1f089118577c",
-      "name": "India vs Sri Lanka, T20",
-      "team_a": "India",
-      "team_b": "Sri Lanka",
-      "venue": "Barabati Stadium, Cuttack",
-      "series": "Sri Lanka tour of India, 2026",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-24T18:35:23.728686+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-12-24T19:20:23.353150+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-24T20:15:41.704665+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-24T21:10:27.486783+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-24T22:55:23.540136+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": false,
-        "post_match": false
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": true,
-        "wx_txt": "Local 07:00 PM (Night) • Rain 0% • Hum 80% • Dew 16.7°C (High)",
-        "wx_ok": true,
-        "actual_pp1_runs": 72
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-12-24",
-      "start_bdt": "2026-12-24T19:30:00+06:00",
-      "toss_bdt": "2026-12-24T19:00:00+06:00",
-      "pre_toss_bdt": "2026-12-24T18:40:00+06:00"
-    }
-  ],
+  "matches": [],
   "paper_record": {
     "wins": 3,
     "losses": 0,
