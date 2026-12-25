@@ -1,11 +1,11 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-25",
-  "credits_used_today": 2,
-  "api_hits": 17,
+  "credits_used_today": 4,
+  "api_hits": 2,
   "api_limit": 100,
-  "last_discovery_ts": "2026-12-25T00:00:33.419347+06:00",
-  "morning_sync_done": false,
+  "last_discovery_ts": "2026-12-25T09:00:35.596095+06:00",
+  "morning_sync_done": true,
   "odds_cache": [
     {
       "id": "354f7c285b74d670261dc358d9591222",
