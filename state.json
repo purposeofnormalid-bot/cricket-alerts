@@ -1,10 +1,10 @@
 {
   "engine_version": "v22",
-  "schedule_date": "2026-12-26",
-  "credits_used_today": 37,
-  "api_hits": 35,
+  "schedule_date": "2026-12-27",
+  "credits_used_today": 2,
+  "api_hits": 37,
   "api_limit": 100,
-  "last_discovery_ts": "2026-12-26T00:00:33.255394+06:00",
+  "last_discovery_ts": "2026-12-27T00:00:49.084910+06:00",
   "morning_sync_done": false,
   "odds_cache": [
     {
@@ -1630,12 +1630,12 @@
   "odds_cache_ts": "2026-12-15T00:00:31.286541+06:00",
   "matches": [
     {
-      "id": "367da571-b359-46b1-a429-a22d10786eb4",
-      "name": "Brisbane Heat vs Sydney Sixers, T20",
-      "team_a": "Brisbane Heat",
-      "team_b": "Sydney Sixers",
-      "venue": "Sydney Cricket Ground, Sydney",
-      "series": "Big Bash League 2026-27",
+      "id": "41260e95-98f3-452f-9758-805adba1dc2e",
+      "name": "Central Stags vs Wellington, T20",
+      "team_a": "Central Stags",
+      "team_b": "Wellington",
+      "venue": "Venue Pending",
+      "series": "Super Smash 2026-27",
       "match_type": "T20",
       "is_womens": false,
       "toss_offset_min": 30,
@@ -1643,214 +1643,136 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-26T12:05:37.714260+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-12-26T12:50:23.606996+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-26T13:50:23.337911+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-26T14:45:26.099742+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-26T16:30:25.694646+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": true,
-        "wx_txt": "Local 06:00 PM (Night) • Rain 22% • Hum 76% • Dew 17.4°C (High)",
-        "wx_ok": true,
-        "actual_pp1_runs": 67
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-12-26",
-      "start_bdt": "2026-12-26T13:00:00+06:00",
-      "toss_bdt": "2026-12-26T12:30:00+06:00",
-      "pre_toss_bdt": "2026-12-26T12:10:00+06:00"
-    },
-    {
-      "id": "549686c8-e049-479d-8832-a253a3438830",
-      "name": "England vs South Africa, T20",
-      "team_a": "England",
-      "team_b": "South Africa",
-      "venue": "SuperSport Park, Centurion",
-      "series": "England tour of South Africa, 2026-27",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-26T13:05:21.706344+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-12-26T13:50:23.337911+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-26T14:50:24.907623+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-26T15:40:27.068500+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-26T17:30:28.861419+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": false,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 10:00 AM (Day) • Rain 0% • Hum 54% • Dew 13.4°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 32
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-12-26",
-      "start_bdt": "2026-12-26T14:00:00+06:00",
-      "toss_bdt": "2026-12-26T13:30:00+06:00",
-      "pre_toss_bdt": "2026-12-26T13:10:00+06:00"
-    },
-    {
-      "id": "7938840e-ef01-4724-acbb-271c992160e9",
-      "name": "Melbourne Stars vs Perth Scorchers, T20",
-      "team_a": "Melbourne Stars",
-      "team_b": "Perth Scorchers",
-      "venue": "Perth Stadium, Perth",
-      "series": "Big Bash League 2026-27",
-      "match_type": "T20",
-      "is_womens": false,
-      "toss_offset_min": 30,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-26T15:20:24.664673+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-12-26T16:00:34.933000+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-26T17:00:32.948446+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-26T18:00:33.097819+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-26T19:45:21.965100+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": false,
-        "post_match": true
-      },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 06:15 PM (Night) • Rain 0% • Hum 56% • Dew 13.3°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 52
-      },
-      "sniper_picks": [],
-      "match_date_bdt": "2026-12-26",
-      "start_bdt": "2026-12-26T16:15:00+06:00",
-      "toss_bdt": "2026-12-26T15:45:00+06:00",
-      "pre_toss_bdt": "2026-12-26T15:25:00+06:00"
-    },
-    {
-      "id": "14ffd1f6-8ad7-4ff1-b3d5-5b56040e13f2",
-      "name": "India Women vs South Africa Women, T20",
-      "team_a": "India Women",
-      "team_b": "South Africa Women",
-      "venue": "Willowmoore Park, Benoni",
-      "series": "India Women tour of South Africa, 2026",
-      "match_type": "T20",
-      "is_womens": true,
-      "toss_offset_min": 45,
-      "time_priority": 1,
-      "odds_sport_key": "",
-      "delay_shift_min": 0,
-      "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-26T20:50:22.954009+06:00"
-        },
-        "toss": {
-          "count": 3,
-          "last": "2026-12-26T21:50:23.188423+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2026-12-26T22:50:25.495304+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-26T23:40:23.855189+06:00"
-        }
-      },
-      "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
+        "pre_toss": false,
+        "toss_sessions": false,
         "pp_review": false,
-        "innings_break": true,
+        "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 158.5,
-        "par_std": 13.2,
-        "dew_high": false,
-        "wx_txt": "Local 06:00 PM (Night) • Rain 8% • Hum 42% • Dew 11.5°C (Low)",
-        "wx_ok": true
-      },
+      "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2026-12-26",
-      "start_bdt": "2026-12-26T22:00:00+06:00",
-      "toss_bdt": "2026-12-26T21:15:00+06:00",
-      "pre_toss_bdt": "2026-12-26T20:55:00+06:00"
+      "match_date_bdt": "2026-12-27",
+      "start_bdt": "2026-12-27T08:45:00+06:00",
+      "toss_bdt": "2026-12-27T08:15:00+06:00",
+      "pre_toss_bdt": "2026-12-27T07:55:00+06:00"
+    },
+    {
+      "id": "5866ff23-f3f8-4523-bd8e-c1655638f039",
+      "name": "Auckland vs Northern Districts, T20",
+      "team_a": "Auckland",
+      "team_b": "Northern Districts",
+      "venue": "Venue Pending",
+      "series": "Super Smash 2026-27",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-27",
+      "start_bdt": "2026-12-27T09:15:00+06:00",
+      "toss_bdt": "2026-12-27T08:45:00+06:00",
+      "pre_toss_bdt": "2026-12-27T08:25:00+06:00"
+    },
+    {
+      "id": "0205fa44-d38c-419f-bc43-4405ad252a0e",
+      "name": "Canterbury vs Otago, T20",
+      "team_a": "Canterbury",
+      "team_b": "Otago",
+      "venue": "Venue Pending",
+      "series": "Super Smash 2026-27",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-27",
+      "start_bdt": "2026-12-27T09:20:00+06:00",
+      "toss_bdt": "2026-12-27T08:50:00+06:00",
+      "pre_toss_bdt": "2026-12-27T08:30:00+06:00"
+    },
+    {
+      "id": "80718e75-246e-4bc0-a974-f7f27564031d",
+      "name": "Melbourne Renegades vs Sydney Thunder, T20",
+      "team_a": "Melbourne Renegades",
+      "team_b": "Sydney Thunder",
+      "venue": "Venue Pending",
+      "series": "Big Bash League 2026-27",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-27",
+      "start_bdt": "2026-12-27T14:15:00+06:00",
+      "toss_bdt": "2026-12-27T13:45:00+06:00",
+      "pre_toss_bdt": "2026-12-27T13:25:00+06:00"
+    },
+    {
+      "id": "f39855ec-4746-4f00-9de8-f6623a4ee5e6",
+      "name": "India vs Sri Lanka, T20",
+      "team_a": "India",
+      "team_b": "Sri Lanka",
+      "venue": "Venue Pending",
+      "series": "Sri Lanka tour of India, 2026",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-27",
+      "start_bdt": "2026-12-27T19:30:00+06:00",
+      "toss_bdt": "2026-12-27T19:00:00+06:00",
+      "pre_toss_bdt": "2026-12-27T18:40:00+06:00"
     }
   ],
   "paper_record": {
