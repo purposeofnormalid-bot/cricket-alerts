@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-27",
-  "credits_used_today": 20,
-  "api_hits": 18,
+  "credits_used_today": 22,
+  "api_hits": 20,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-27T00:00:49.084910+06:00",
   "morning_sync_done": false,
@@ -1718,15 +1718,15 @@
           "last": "2026-12-27T10:00:35.602311+06:00"
         },
         "break": {
-          "count": 1,
-          "last": "2026-12-27T10:40:34.162358+06:00"
+          "count": 2,
+          "last": "2026-12-27T11:00:34.760358+06:00"
         }
       },
       "sent": {
         "pre_toss": true,
         "toss_sessions": true,
         "pp_review": true,
-        "innings_break": false,
+        "innings_break": true,
         "post_match": false
       },
       "cached_pre_toss": {
@@ -1737,7 +1737,15 @@
         "wx_ok": true,
         "actual_pp1_runs": 89
       },
-      "sniper_picks": [],
+      "sniper_picks": [
+        {
+          "label": "Northern Districts WIN",
+          "conf": 86,
+          "type": "winner",
+          "team": "Northern Districts",
+          "odds": null
+        }
+      ],
       "match_date_bdt": "2026-12-27",
       "start_bdt": "2026-12-27T09:15:00+06:00",
       "toss_bdt": "2026-12-27T08:45:00+06:00",
@@ -1771,15 +1779,15 @@
           "last": "2026-12-27T09:50:24.169535+06:00"
         },
         "break": {
-          "count": 1,
-          "last": "2026-12-27T10:45:24.328528+06:00"
+          "count": 2,
+          "last": "2026-12-27T11:00:34.760358+06:00"
         }
       },
       "sent": {
         "pre_toss": true,
         "toss_sessions": true,
         "pp_review": true,
-        "innings_break": false,
+        "innings_break": true,
         "post_match": false
       },
       "cached_pre_toss": {
