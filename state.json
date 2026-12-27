@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-27",
-  "credits_used_today": 27,
-  "api_hits": 25,
+  "credits_used_today": 28,
+  "api_hits": 26,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-27T00:00:49.084910+06:00",
   "morning_sync_done": false,
@@ -1821,7 +1821,7 @@
       "name": "Melbourne Renegades vs Sydney Thunder, T20",
       "team_a": "Melbourne Renegades",
       "team_b": "Sydney Thunder",
-      "venue": "Venue Pending",
+      "venue": "Sydney Showground Stadium, Sydney",
       "series": "Big Bash League 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1830,15 +1830,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-27T13:20:35.283944+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": true,
+        "wx_txt": "Local 07:15 PM (Night) • Rain 23% • Hum 76% • Dew 19.9°C (High)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-27",
       "start_bdt": "2026-12-27T14:15:00+06:00",
