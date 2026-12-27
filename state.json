@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-27",
-  "credits_used_today": 4,
-  "api_hits": 2,
+  "credits_used_today": 5,
+  "api_hits": 3,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-27T00:00:49.084910+06:00",
   "morning_sync_done": false,
@@ -1678,7 +1678,7 @@
       "name": "Auckland vs Northern Districts, T20",
       "team_a": "Auckland",
       "team_b": "Northern Districts",
-      "venue": "Venue Pending",
+      "venue": "Eden Park Outer Oval, Auckland",
       "series": "Super Smash 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1687,15 +1687,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-27T08:20:27.190801+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 04:15 PM (Day) • Rain 22% • Hum 76% • Dew 16.7°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-27",
       "start_bdt": "2026-12-27T09:15:00+06:00",
