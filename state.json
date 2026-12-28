@@ -1,10 +1,10 @@
 {
   "engine_version": "v22",
-  "schedule_date": "2026-12-28",
-  "credits_used_today": 10,
-  "api_hits": 8,
+  "schedule_date": "2026-12-29",
+  "credits_used_today": 2,
+  "api_hits": 10,
   "api_limit": 100,
-  "last_discovery_ts": "2026-12-28T00:00:30.647779+06:00",
+  "last_discovery_ts": "2026-12-29T00:00:34.639033+06:00",
   "morning_sync_done": false,
   "odds_cache": [
     {
@@ -1630,11 +1630,11 @@
   "odds_cache_ts": "2026-12-15T00:00:31.286541+06:00",
   "matches": [
     {
-      "id": "2d49471a-aa74-4ab0-b901-11c80f044013",
-      "name": "Adelaide Strikers vs Brisbane Heat, T20",
-      "team_a": "Adelaide Strikers",
-      "team_b": "Brisbane Heat",
-      "venue": "The Gabba, Brisbane",
+      "id": "dbaf472f-8b80-442d-b9c4-7f88260c609b",
+      "name": "Hobart Hurricanes vs Melbourne Stars, T20",
+      "team_a": "Hobart Hurricanes",
+      "team_b": "Melbourne Stars",
+      "venue": "Venue Pending",
       "series": "Big Bash League 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1643,48 +1643,49 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2026-12-28T13:20:28.047536+06:00"
-        },
-        "toss": {
-          "count": 2,
-          "last": "2026-12-28T14:00:33.211378+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2026-12-28T14:45:23.271656+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2026-12-28T15:55:38.526150+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2026-12-28T17:45:35.433323+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
         "innings_break": false,
-        "post_match": true
+        "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": true,
-        "wx_txt": "Local 06:15 PM (Night) • Rain 7% • Hum 84% • Dew 23.7°C (High)",
-        "wx_ok": true,
-        "actual_pp1_runs": 57
-      },
+      "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2026-12-28",
-      "start_bdt": "2026-12-28T14:15:00+06:00",
-      "toss_bdt": "2026-12-28T13:45:00+06:00",
-      "pre_toss_bdt": "2026-12-28T13:25:00+06:00"
+      "match_date_bdt": "2026-12-29",
+      "start_bdt": "2026-12-29T14:15:00+06:00",
+      "toss_bdt": "2026-12-29T13:45:00+06:00",
+      "pre_toss_bdt": "2026-12-29T13:25:00+06:00"
+    },
+    {
+      "id": "a95c896c-a958-4171-bb90-104cf24e9d8a",
+      "name": "India Women vs South Africa Women, T20",
+      "team_a": "India Women",
+      "team_b": "South Africa Women",
+      "venue": "Venue Pending",
+      "series": "India Women tour of South Africa, 2026",
+      "match_type": "T20",
+      "is_womens": true,
+      "toss_offset_min": 45,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2026-12-29",
+      "start_bdt": "2026-12-29T22:00:00+06:00",
+      "toss_bdt": "2026-12-29T21:15:00+06:00",
+      "pre_toss_bdt": "2026-12-29T20:55:00+06:00"
     }
   ],
   "paper_record": {
