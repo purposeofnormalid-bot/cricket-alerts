@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-30",
-  "credits_used_today": 39,
-  "api_hits": 37,
+  "credits_used_today": 40,
+  "api_hits": 38,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-30T00:00:31.723511+06:00",
   "morning_sync_done": false,
@@ -1893,15 +1893,15 @@
           "last": "2026-12-30T22:30:44.080146+06:00"
         },
         "break": {
-          "count": 1,
-          "last": "2026-12-30T23:25:42.414085+06:00"
+          "count": 2,
+          "last": "2026-12-30T23:45:24.412748+06:00"
         }
       },
       "sent": {
         "pre_toss": true,
         "toss_sessions": true,
         "pp_review": true,
-        "innings_break": false,
+        "innings_break": true,
         "post_match": false
       },
       "cached_pre_toss": {
@@ -1912,7 +1912,15 @@
         "wx_ok": false,
         "actual_pp1_runs": 44
       },
-      "sniper_picks": [],
+      "sniper_picks": [
+        {
+          "label": "South Africa Women WIN",
+          "conf": 74,
+          "type": "winner",
+          "team": "South Africa Women",
+          "odds": null
+        }
+      ],
       "match_date_bdt": "2026-12-30",
       "start_bdt": "2026-12-30T22:00:00+06:00",
       "toss_bdt": "2026-12-30T21:15:00+06:00",
