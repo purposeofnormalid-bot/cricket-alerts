@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-30",
-  "credits_used_today": 34,
-  "api_hits": 32,
+  "credits_used_today": 35,
+  "api_hits": 33,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-30T00:00:31.723511+06:00",
   "morning_sync_done": false,
@@ -1870,7 +1870,7 @@
       "name": "India Women vs South Africa Women, T20",
       "team_a": "India Women",
       "team_b": "South Africa Women",
-      "venue": "Venue Pending",
+      "venue": "Senwes Park, Potchefstroom",
       "series": "India Women tour of South Africa, 2026",
       "match_type": "T20",
       "is_womens": true,
@@ -1883,6 +1883,10 @@
         "pre_toss": {
           "count": 1,
           "last": "2026-12-30T20:50:28.025152+06:00"
+        },
+        "toss": {
+          "count": 1,
+          "last": "2026-12-30T21:15:28.580951+06:00"
         }
       },
       "sent": {
