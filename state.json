@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2026-12-30",
-  "credits_used_today": 4,
-  "api_hits": 2,
+  "credits_used_today": 5,
+  "api_hits": 3,
   "api_limit": 100,
   "last_discovery_ts": "2026-12-30T00:00:31.723511+06:00",
   "morning_sync_done": false,
@@ -1678,7 +1678,7 @@
       "name": "Otago vs Wellington, T20",
       "team_a": "Otago",
       "team_b": "Wellington",
-      "venue": "Venue Pending",
+      "venue": "Molyneux Park, Alexandra",
       "series": "Super Smash 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1687,15 +1687,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2026-12-30T08:25:24.283588+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 05:20 AM (Day) • Rain 0% • Hum 86% • Dew 16.3°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2026-12-30",
       "start_bdt": "2026-12-30T09:20:00+06:00",
