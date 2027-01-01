@@ -1,310 +1,12 @@
 {
   "engine_version": "v22",
-  "schedule_date": "2027-01-01",
-  "credits_used_today": 17,
-  "api_hits": 15,
+  "schedule_date": "2027-01-02",
+  "credits_used_today": 2,
+  "api_hits": 17,
   "api_limit": 100,
-  "last_discovery_ts": "2027-01-01T00:00:30.816007+06:00",
+  "last_discovery_ts": "2027-01-02T00:00:27.830989+06:00",
   "morning_sync_done": false,
   "odds_cache": [
-    {
-      "id": "9dfb5b69ecad99c290f8333f483273f7",
-      "sport_key": "cricket_big_bash",
-      "sport_title": "Big Bash",
-      "commence_time": "2027-01-01T08:15:00Z",
-      "home_team": "Brisbane Heat",
-      "away_team": "Hobart Hurricanes",
-      "bookmakers": [
-        {
-          "key": "sportsbet",
-          "title": "SportsBet",
-          "last_update": "2027-01-01T09:39:51Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2027-01-01T09:39:51Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.35
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "williamhill",
-          "title": "William Hill",
-          "last_update": "2027-01-01T09:39:32Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2027-01-01T09:39:32Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.36
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "smarkets",
-          "title": "Smarkets",
-          "last_update": "2027-01-01T09:40:12Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2027-01-01T09:40:12Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.35
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.5
-                }
-              ]
-            },
-            {
-              "key": "h2h_lay",
-              "last_update": "2027-01-01T09:40:12Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.4
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.85
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pointsbetau",
-          "title": "PointsBet (AU)",
-          "last_update": "2027-01-01T09:40:20Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2027-01-01T09:40:20Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.33
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.25
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "tab",
-          "title": "TAB",
-          "last_update": "2027-01-01T09:37:44Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2027-01-01T09:37:44Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.35
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "livescorebet",
-          "title": "LiveScore Bet",
-          "last_update": "2027-01-01T09:39:39Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2027-01-01T09:39:39Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.32
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.35
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "virginbet",
-          "title": "Virgin Bet",
-          "last_update": "2027-01-01T09:40:06Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2027-01-01T09:40:06Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.32
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.35
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "paddypower",
-          "title": "Paddy Power",
-          "last_update": "2027-01-01T09:40:00Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2027-01-01T09:40:00Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.36
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betfair_ex_au",
-          "title": "Betfair",
-          "last_update": "2027-01-01T09:40:09Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2027-01-01T09:40:09Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.37
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.65
-                }
-              ]
-            },
-            {
-              "key": "h2h_lay",
-              "last_update": "2027-01-01T09:40:09Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.38
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.7
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betfair_ex_uk",
-          "title": "Betfair",
-          "last_update": "2027-01-01T09:40:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2027-01-01T09:40:13Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.37
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.6
-                }
-              ]
-            },
-            {
-              "key": "h2h_lay",
-              "last_update": "2027-01-01T09:40:13Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.38
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.7
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "matchbook",
-          "title": "Matchbook",
-          "last_update": "2027-01-01T09:40:18Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2027-01-01T09:40:18Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.37
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.55
-                }
-              ]
-            },
-            {
-              "key": "h2h_lay",
-              "last_update": "2027-01-01T09:40:18Z",
-              "outcomes": [
-                {
-                  "name": "Brisbane Heat",
-                  "price": 1.39
-                },
-                {
-                  "name": "Hobart Hurricanes",
-                  "price": 3.65
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "_sport_key": "cricket_big_bash"
-    },
     {
       "id": "0a0f0e13710dc653d49cbd660694b29e",
       "sport_key": "cricket_big_bash",
@@ -316,11 +18,11 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2027-01-01T09:39:51Z",
+          "last_update": "2027-01-01T17:59:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:51Z",
+              "last_update": "2027-01-01T17:59:49Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
@@ -337,11 +39,11 @@
         {
           "key": "betr_au",
           "title": "Betr",
-          "last_update": "2027-01-01T09:39:43Z",
+          "last_update": "2027-01-01T17:59:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:43Z",
+              "last_update": "2027-01-01T17:59:49Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
@@ -358,33 +60,33 @@
         {
           "key": "smarkets",
           "title": "Smarkets",
-          "last_update": "2027-01-01T09:40:12Z",
+          "last_update": "2027-01-01T18:00:08Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:12Z",
+              "last_update": "2027-01-01T18:00:08Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.69
+                  "price": 1.7
                 },
                 {
                   "name": "Sydney Thunder",
-                  "price": 2.2
+                  "price": 2.28
                 }
               ]
             },
             {
               "key": "h2h_lay",
-              "last_update": "2027-01-01T09:40:12Z",
+              "last_update": "2027-01-01T18:00:08Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.81
+                  "price": 1.74
                 },
                 {
                   "name": "Sydney Thunder",
-                  "price": 2.56
+                  "price": 2.36
                 }
               ]
             }
@@ -393,11 +95,11 @@
         {
           "key": "betright",
           "title": "Bet Right",
-          "last_update": "2027-01-01T09:40:14Z",
+          "last_update": "2027-01-01T17:59:31Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:14Z",
+              "last_update": "2027-01-01T17:59:31Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
@@ -414,11 +116,11 @@
         {
           "key": "williamhill",
           "title": "William Hill",
-          "last_update": "2027-01-01T09:39:32Z",
+          "last_update": "2027-01-01T18:00:17Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:32Z",
+              "last_update": "2027-01-01T18:00:17Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
@@ -435,11 +137,11 @@
         {
           "key": "pointsbetau",
           "title": "PointsBet (AU)",
-          "last_update": "2027-01-01T09:40:20Z",
+          "last_update": "2027-01-01T17:59:22Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:20Z",
+              "last_update": "2027-01-01T17:59:22Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
@@ -456,33 +158,33 @@
         {
           "key": "betfair_ex_uk",
           "title": "Betfair",
-          "last_update": "2027-01-01T09:40:13Z",
+          "last_update": "2027-01-01T18:00:17Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:13Z",
+              "last_update": "2027-01-01T18:00:17Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.78
+                  "price": 1.73
                 },
                 {
                   "name": "Sydney Thunder",
-                  "price": 2.24
+                  "price": 2.34
                 }
               ]
             },
             {
               "key": "h2h_lay",
-              "last_update": "2027-01-01T09:40:13Z",
+              "last_update": "2027-01-01T18:00:17Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.81
+                  "price": 1.74
                 },
                 {
                   "name": "Sydney Thunder",
-                  "price": 2.3
+                  "price": 2.36
                 }
               ]
             }
@@ -491,33 +193,33 @@
         {
           "key": "betfair_ex_au",
           "title": "Betfair",
-          "last_update": "2027-01-01T09:40:09Z",
+          "last_update": "2027-01-01T18:00:18Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:09Z",
+              "last_update": "2027-01-01T18:00:18Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.62
+                  "price": 1.73
                 },
                 {
                   "name": "Sydney Thunder",
-                  "price": 2.24
+                  "price": 2.34
                 }
               ]
             },
             {
               "key": "h2h_lay",
-              "last_update": "2027-01-01T09:40:09Z",
+              "last_update": "2027-01-01T18:00:18Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.81
+                  "price": 1.74
                 },
                 {
                   "name": "Sydney Thunder",
-                  "price": 2.62
+                  "price": 2.36
                 }
               ]
             }
@@ -526,11 +228,11 @@
         {
           "key": "tab",
           "title": "TAB",
-          "last_update": "2027-01-01T09:37:44Z",
+          "last_update": "2027-01-01T17:59:37Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:37:44Z",
+              "last_update": "2027-01-01T17:59:37Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
@@ -547,19 +249,19 @@
         {
           "key": "playup",
           "title": "PlayUp",
-          "last_update": "2027-01-01T09:40:10Z",
+          "last_update": "2027-01-01T17:59:30Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:10Z",
+              "last_update": "2027-01-01T17:59:30Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.6
+                  "price": 1.65
                 },
                 {
                   "name": "Sydney Thunder",
-                  "price": 2.35
+                  "price": 2.25
                 }
               ]
             }
@@ -568,11 +270,11 @@
         {
           "key": "livescorebet",
           "title": "LiveScore Bet",
-          "last_update": "2027-01-01T09:39:39Z",
+          "last_update": "2027-01-01T18:00:07Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:39Z",
+              "last_update": "2027-01-01T18:00:07Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
@@ -589,11 +291,11 @@
         {
           "key": "virginbet",
           "title": "Virgin Bet",
-          "last_update": "2027-01-01T09:40:06Z",
+          "last_update": "2027-01-01T17:59:56Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:06Z",
+              "last_update": "2027-01-01T17:59:56Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
@@ -610,19 +312,19 @@
         {
           "key": "neds",
           "title": "Neds",
-          "last_update": "2027-01-01T09:39:39Z",
+          "last_update": "2027-01-01T17:59:36Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:39Z",
+              "last_update": "2027-01-01T17:59:36Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.6
+                  "price": 1.65
                 },
                 {
                   "name": "Sydney Thunder",
-                  "price": 2.35
+                  "price": 2.25
                 }
               ]
             }
@@ -631,19 +333,19 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2027-01-01T09:40:00Z",
+          "last_update": "2027-01-01T18:00:04Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:00Z",
+              "last_update": "2027-01-01T18:00:04Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.6
+                  "price": 1.65
                 },
                 {
                   "name": "Sydney Thunder",
-                  "price": 2.35
+                  "price": 2.25
                 }
               ]
             }
@@ -652,19 +354,19 @@
         {
           "key": "paddypower",
           "title": "Paddy Power",
-          "last_update": "2027-01-01T09:40:00Z",
+          "last_update": "2027-01-01T17:59:56Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:00Z",
+              "last_update": "2027-01-01T17:59:56Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.57
+                  "price": 1.62
                 },
                 {
                   "name": "Sydney Thunder",
-                  "price": 2.38
+                  "price": 2.25
                 }
               ]
             }
@@ -673,33 +375,33 @@
         {
           "key": "matchbook",
           "title": "Matchbook",
-          "last_update": "2027-01-01T09:40:18Z",
+          "last_update": "2027-01-01T18:00:26Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:18Z",
+              "last_update": "2027-01-01T18:00:26Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.77
+                  "price": 1.73
                 },
                 {
                   "name": "Sydney Thunder",
-                  "price": 2.24
+                  "price": 2.34
                 }
               ]
             },
             {
               "key": "h2h_lay",
-              "last_update": "2027-01-01T09:40:18Z",
+              "last_update": "2027-01-01T18:00:26Z",
               "outcomes": [
                 {
                   "name": "Perth Scorchers",
-                  "price": 1.81
+                  "price": 1.75
                 },
                 {
                   "name": "Sydney Thunder",
-                  "price": 2.3
+                  "price": 2.36
                 }
               ]
             }
@@ -719,11 +421,11 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2027-01-01T09:39:52Z",
+          "last_update": "2027-01-01T17:59:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:51Z",
+              "last_update": "2027-01-01T17:59:49Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -740,33 +442,33 @@
         {
           "key": "smarkets",
           "title": "Smarkets",
-          "last_update": "2027-01-01T09:40:12Z",
+          "last_update": "2027-01-01T18:00:08Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:12Z",
+              "last_update": "2027-01-01T18:00:08Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
-                  "price": 2.08
+                  "price": 2.1
                 },
                 {
                   "name": "Sydney Sixers",
-                  "price": 1.66
+                  "price": 1.7
                 }
               ]
             },
             {
               "key": "h2h_lay",
-              "last_update": "2027-01-01T09:40:12Z",
+              "last_update": "2027-01-01T18:00:08Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
-                  "price": 2.5
+                  "price": 2.44
                 },
                 {
                   "name": "Sydney Sixers",
-                  "price": 1.93
+                  "price": 1.91
                 }
               ]
             }
@@ -775,11 +477,11 @@
         {
           "key": "pointsbetau",
           "title": "PointsBet (AU)",
-          "last_update": "2027-01-01T09:40:20Z",
+          "last_update": "2027-01-01T17:59:22Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:20Z",
+              "last_update": "2027-01-01T17:59:22Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -796,11 +498,11 @@
         {
           "key": "betr_au",
           "title": "Betr",
-          "last_update": "2027-01-01T09:39:43Z",
+          "last_update": "2027-01-01T17:59:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:43Z",
+              "last_update": "2027-01-01T17:59:49Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -817,11 +519,11 @@
         {
           "key": "betright",
           "title": "Bet Right",
-          "last_update": "2027-01-01T09:40:14Z",
+          "last_update": "2027-01-01T17:59:31Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:14Z",
+              "last_update": "2027-01-01T17:59:31Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -838,11 +540,11 @@
         {
           "key": "williamhill",
           "title": "William Hill",
-          "last_update": "2027-01-01T09:39:32Z",
+          "last_update": "2027-01-01T18:00:17Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:32Z",
+              "last_update": "2027-01-01T18:00:17Z",
               "outcomes": [
                 {
                   "name": "Adelaide Strikers",
@@ -851,6 +553,367 @@
                 {
                   "name": "Sydney Sixers",
                   "price": 1.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "paddypower",
+          "title": "Paddy Power",
+          "last_update": "2027-01-01T17:59:56Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T17:59:56Z",
+              "outcomes": [
+                {
+                  "name": "Adelaide Strikers",
+                  "price": 2.1
+                },
+                {
+                  "name": "Sydney Sixers",
+                  "price": 1.73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tab",
+          "title": "TAB",
+          "last_update": "2027-01-01T17:59:37Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T17:59:37Z",
+              "outcomes": [
+                {
+                  "name": "Adelaide Strikers",
+                  "price": 2.1
+                },
+                {
+                  "name": "Sydney Sixers",
+                  "price": 1.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "playup",
+          "title": "PlayUp",
+          "last_update": "2027-01-01T17:59:30Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T17:59:30Z",
+              "outcomes": [
+                {
+                  "name": "Adelaide Strikers",
+                  "price": 2.12
+                },
+                {
+                  "name": "Sydney Sixers",
+                  "price": 1.72
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "virginbet",
+          "title": "Virgin Bet",
+          "last_update": "2027-01-01T17:59:56Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T17:59:56Z",
+              "outcomes": [
+                {
+                  "name": "Adelaide Strikers",
+                  "price": 2.1
+                },
+                {
+                  "name": "Sydney Sixers",
+                  "price": 1.73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "livescorebet",
+          "title": "LiveScore Bet",
+          "last_update": "2027-01-01T18:00:07Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T18:00:07Z",
+              "outcomes": [
+                {
+                  "name": "Adelaide Strikers",
+                  "price": 2.1
+                },
+                {
+                  "name": "Sydney Sixers",
+                  "price": 1.73
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "_sport_key": "cricket_big_bash"
+    },
+    {
+      "id": "f39c229ecb5272d427d4afa12948ef35",
+      "sport_key": "cricket_big_bash",
+      "sport_title": "Big Bash",
+      "commence_time": "2027-01-04T07:05:00Z",
+      "home_team": "Melbourne Stars",
+      "away_team": "Melbourne Renegades",
+      "bookmakers": [
+        {
+          "key": "sportsbet",
+          "title": "SportsBet",
+          "last_update": "2027-01-01T17:59:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T17:59:49Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne Renegades",
+                  "price": 2.0
+                },
+                {
+                  "name": "Melbourne Stars",
+                  "price": 1.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betr_au",
+          "title": "Betr",
+          "last_update": "2027-01-01T17:59:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T17:59:49Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne Renegades",
+                  "price": 2.1
+                },
+                {
+                  "name": "Melbourne Stars",
+                  "price": 1.72
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betright",
+          "title": "Bet Right",
+          "last_update": "2027-01-01T17:59:31Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T17:59:31Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne Renegades",
+                  "price": 2.1
+                },
+                {
+                  "name": "Melbourne Stars",
+                  "price": 1.74
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pointsbetau",
+          "title": "PointsBet (AU)",
+          "last_update": "2027-01-01T17:59:22Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T17:59:22Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne Renegades",
+                  "price": 2.1
+                },
+                {
+                  "name": "Melbourne Stars",
+                  "price": 1.73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2027-01-01T18:00:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T18:00:17Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne Renegades",
+                  "price": 2.1
+                },
+                {
+                  "name": "Melbourne Stars",
+                  "price": 1.73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tab",
+          "title": "TAB",
+          "last_update": "2027-01-01T17:59:37Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T17:59:37Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne Renegades",
+                  "price": 2.05
+                },
+                {
+                  "name": "Melbourne Stars",
+                  "price": 1.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "playup",
+          "title": "PlayUp",
+          "last_update": "2027-01-01T17:59:30Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T17:59:30Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne Renegades",
+                  "price": 2.05
+                },
+                {
+                  "name": "Melbourne Stars",
+                  "price": 1.77
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "smarkets",
+          "title": "Smarkets",
+          "last_update": "2027-01-01T18:00:08Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T18:00:08Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne Renegades",
+                  "price": 2.0
+                },
+                {
+                  "name": "Melbourne Stars",
+                  "price": 1.75
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2027-01-01T18:00:08Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne Renegades",
+                  "price": 2.34
+                },
+                {
+                  "name": "Melbourne Stars",
+                  "price": 2.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "paddypower",
+          "title": "Paddy Power",
+          "last_update": "2027-01-01T17:59:56Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T17:59:56Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne Renegades",
+                  "price": 2.1
+                },
+                {
+                  "name": "Melbourne Stars",
+                  "price": 1.73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "virginbet",
+          "title": "Virgin Bet",
+          "last_update": "2027-01-01T17:59:56Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T17:59:56Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne Renegades",
+                  "price": 2.0
+                },
+                {
+                  "name": "Melbourne Stars",
+                  "price": 1.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "livescorebet",
+          "title": "LiveScore Bet",
+          "last_update": "2027-01-01T18:00:07Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T18:00:07Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne Renegades",
+                  "price": 2.0
+                },
+                {
+                  "name": "Melbourne Stars",
+                  "price": 1.8
                 }
               ]
             }
@@ -870,11 +933,11 @@
         {
           "key": "sportsbet",
           "title": "SportsBet",
-          "last_update": "2027-01-01T09:40:09Z",
+          "last_update": "2027-01-01T17:59:31Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:09Z",
+              "last_update": "2027-01-01T17:59:31Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -891,11 +954,11 @@
         {
           "key": "neds",
           "title": "Neds",
-          "last_update": "2027-01-01T09:40:10Z",
+          "last_update": "2027-01-01T18:00:10Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:10Z",
+              "last_update": "2027-01-01T18:00:10Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -912,11 +975,11 @@
         {
           "key": "ladbrokes_au",
           "title": "Ladbrokes",
-          "last_update": "2027-01-01T09:40:10Z",
+          "last_update": "2027-01-01T17:59:30Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:10Z",
+              "last_update": "2027-01-01T17:59:30Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -933,11 +996,11 @@
         {
           "key": "skybet",
           "title": "Sky Bet",
-          "last_update": "2027-01-01T09:40:13Z",
+          "last_update": "2027-01-01T17:59:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:13Z",
+              "last_update": "2027-01-01T17:59:49Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -954,25 +1017,11 @@
         {
           "key": "betfair_ex_uk",
           "title": "Betfair",
-          "last_update": "2027-01-01T09:40:14Z",
+          "last_update": "2027-01-01T18:00:20Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:14Z",
-              "outcomes": [
-                {
-                  "name": "India",
-                  "price": 1.06
-                },
-                {
-                  "name": "Zimbabwe",
-                  "price": 15.5
-                }
-              ]
-            },
-            {
-              "key": "h2h_lay",
-              "last_update": "2027-01-01T09:40:14Z",
+              "last_update": "2027-01-01T18:00:20Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -980,7 +1029,21 @@
                 },
                 {
                   "name": "Zimbabwe",
-                  "price": 17.0
+                  "price": 13.5
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2027-01-01T18:00:20Z",
+              "outcomes": [
+                {
+                  "name": "India",
+                  "price": 1.08
+                },
+                {
+                  "name": "Zimbabwe",
+                  "price": 15.5
                 }
               ]
             }
@@ -989,25 +1052,11 @@
         {
           "key": "betfair_ex_au",
           "title": "Betfair",
-          "last_update": "2027-01-01T09:40:21Z",
+          "last_update": "2027-01-01T18:00:10Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:21Z",
-              "outcomes": [
-                {
-                  "name": "India",
-                  "price": 1.06
-                },
-                {
-                  "name": "Zimbabwe",
-                  "price": 15.5
-                }
-              ]
-            },
-            {
-              "key": "h2h_lay",
-              "last_update": "2027-01-01T09:40:21Z",
+              "last_update": "2027-01-01T18:00:10Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1015,7 +1064,21 @@
                 },
                 {
                   "name": "Zimbabwe",
-                  "price": 17.0
+                  "price": 13.5
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2027-01-01T18:00:10Z",
+              "outcomes": [
+                {
+                  "name": "India",
+                  "price": 1.08
+                },
+                {
+                  "name": "Zimbabwe",
+                  "price": 15.5
                 }
               ]
             }
@@ -1024,11 +1087,11 @@
         {
           "key": "betr_au",
           "title": "Betr",
-          "last_update": "2027-01-01T09:39:40Z",
+          "last_update": "2027-01-01T17:59:51Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:40Z",
+              "last_update": "2027-01-01T17:59:51Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1045,11 +1108,11 @@
         {
           "key": "paddypower",
           "title": "Paddy Power",
-          "last_update": "2027-01-01T09:38:22Z",
+          "last_update": "2027-01-01T17:59:14Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:38:22Z",
+              "last_update": "2027-01-01T17:59:14Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1066,11 +1129,11 @@
         {
           "key": "pointsbetau",
           "title": "PointsBet (AU)",
-          "last_update": "2027-01-01T09:39:48Z",
+          "last_update": "2027-01-01T18:00:22Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:48Z",
+              "last_update": "2027-01-01T18:00:22Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1087,11 +1150,11 @@
         {
           "key": "casumo",
           "title": "Casumo",
-          "last_update": "2027-01-01T09:39:40Z",
+          "last_update": "2027-01-01T17:59:56Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:40Z",
+              "last_update": "2027-01-01T17:59:56Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1108,11 +1171,11 @@
         {
           "key": "betright",
           "title": "Bet Right",
-          "last_update": "2027-01-01T09:39:53Z",
+          "last_update": "2027-01-01T17:59:30Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:53Z",
+              "last_update": "2027-01-01T17:59:30Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1129,11 +1192,11 @@
         {
           "key": "coral",
           "title": "Coral",
-          "last_update": "2027-01-01T09:39:54Z",
+          "last_update": "2027-01-01T17:59:36Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:54Z",
+              "last_update": "2027-01-01T17:59:36Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1150,11 +1213,11 @@
         {
           "key": "ladbrokes_uk",
           "title": "Ladbrokes",
-          "last_update": "2027-01-01T09:39:20Z",
+          "last_update": "2027-01-01T17:59:23Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:20Z",
+              "last_update": "2027-01-01T17:59:23Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1171,11 +1234,11 @@
         {
           "key": "betano_uk",
           "title": "Betano (UK)",
-          "last_update": "2027-01-01T09:38:40Z",
+          "last_update": "2027-01-01T18:00:10Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:38:40Z",
+              "last_update": "2027-01-01T18:00:10Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1192,11 +1255,11 @@
         {
           "key": "boylesports",
           "title": "BoyleSports",
-          "last_update": "2027-01-01T09:39:52Z",
+          "last_update": "2027-01-01T17:59:23Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:52Z",
+              "last_update": "2027-01-01T17:59:23Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1213,11 +1276,11 @@
         {
           "key": "williamhill",
           "title": "William Hill",
-          "last_update": "2027-01-01T09:39:27Z",
+          "last_update": "2027-01-01T18:00:21Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:27Z",
+              "last_update": "2027-01-01T18:00:21Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1234,11 +1297,11 @@
         {
           "key": "livescorebet",
           "title": "LiveScore Bet",
-          "last_update": "2027-01-01T09:39:40Z",
+          "last_update": "2027-01-01T17:59:58Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:40Z",
+              "last_update": "2027-01-01T17:59:58Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1255,11 +1318,11 @@
         {
           "key": "tabtouch",
           "title": "TABtouch",
-          "last_update": "2027-01-01T09:40:16Z",
+          "last_update": "2027-01-01T17:59:37Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:16Z",
+              "last_update": "2027-01-01T17:59:37Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1276,11 +1339,11 @@
         {
           "key": "virginbet",
           "title": "Virgin Bet",
-          "last_update": "2027-01-01T09:39:21Z",
+          "last_update": "2027-01-01T17:59:37Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:21Z",
+              "last_update": "2027-01-01T17:59:37Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1297,11 +1360,11 @@
         {
           "key": "grosvenor",
           "title": "Grosvenor",
-          "last_update": "2027-01-01T09:39:22Z",
+          "last_update": "2027-01-01T17:59:30Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:22Z",
+              "last_update": "2027-01-01T17:59:30Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1318,11 +1381,11 @@
         {
           "key": "unibet",
           "title": "Unibet",
-          "last_update": "2027-01-01T09:40:16Z",
+          "last_update": "2027-01-01T18:00:06Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:40:16Z",
+              "last_update": "2027-01-01T18:00:06Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1339,11 +1402,11 @@
         {
           "key": "tab",
           "title": "TAB",
-          "last_update": "2027-01-01T09:37:16Z",
+          "last_update": "2027-01-01T17:59:30Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:37:16Z",
+              "last_update": "2027-01-01T17:59:30Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1360,11 +1423,11 @@
         {
           "key": "playup",
           "title": "PlayUp",
-          "last_update": "2027-01-01T09:39:27Z",
+          "last_update": "2027-01-01T18:00:04Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2027-01-01T09:39:27Z",
+              "last_update": "2027-01-01T18:00:04Z",
               "outcomes": [
                 {
                   "name": "India",
@@ -1382,121 +1445,123 @@
       "_sport_key": "cricket_odi"
     }
   ],
-  "odds_cache_ts": "2027-01-01T15:40:21.639248+06:00",
+  "odds_cache_ts": "2027-01-02T00:00:28.458178+06:00",
   "matches": [
     {
-      "id": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c",
-      "name": "Melbourne Renegades vs Sydney Sixers, T20",
-      "team_a": "Melbourne Renegades",
-      "team_b": "Sydney Sixers",
-      "venue": "Melbourne Cricket Ground, Melbourne",
-      "series": "Big Bash League 2026-27",
+      "id": "3da63874-b9fd-483d-8117-57c628567677",
+      "name": "Auckland vs Northern Districts, T20",
+      "team_a": "Auckland",
+      "team_b": "Northern Districts",
+      "venue": "Venue Pending",
+      "series": "Super Smash 2026-27",
       "match_type": "T20",
       "is_womens": false,
       "toss_offset_min": 30,
       "time_priority": 1,
-      "odds_sport_key": "cricket_big_bash",
+      "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2027-01-01T10:05:17.174653+06:00"
-        },
-        "toss": {
-          "count": 1,
-          "last": "2027-01-01T10:30:23.260872+06:00"
-        },
-        "pp": {
-          "count": 1,
-          "last": "2027-01-01T11:30:35.203293+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2027-01-01T12:45:43.421036+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2027-01-01T14:30:25.689297+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": false,
-        "wx_txt": "Local 04:00 PM (Day) • Rain 7% • Hum 51% • Dew 8.9°C (Low)",
-        "wx_ok": true,
-        "actual_pp1_runs": 36
-      },
+      "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2027-01-01",
-      "start_bdt": "2027-01-01T11:00:00+06:00",
-      "toss_bdt": "2027-01-01T10:30:00+06:00",
-      "pre_toss_bdt": "2027-01-01T10:10:00+06:00"
+      "match_date_bdt": "2027-01-02",
+      "start_bdt": "2027-01-02T08:45:00+06:00",
+      "toss_bdt": "2027-01-02T08:15:00+06:00",
+      "pre_toss_bdt": "2027-01-02T07:55:00+06:00"
     },
     {
-      "id": "3372d83a-023e-4723-8b46-6978778cbe5d",
-      "name": "Brisbane Heat vs Hobart Hurricanes, T20",
-      "team_a": "Brisbane Heat",
-      "team_b": "Hobart Hurricanes",
-      "venue": "The Gabba, Brisbane",
-      "series": "Big Bash League 2026-27",
+      "id": "d988c2ac-a42e-4b25-a233-574df44d5caa",
+      "name": "Canterbury vs Central Stags, T20",
+      "team_a": "Canterbury",
+      "team_b": "Central Stags",
+      "venue": "Venue Pending",
+      "series": "Super Smash 2026-27",
       "match_type": "T20",
       "is_womens": false,
       "toss_offset_min": 30,
       "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2027-01-02",
+      "start_bdt": "2027-01-02T08:45:00+06:00",
+      "toss_bdt": "2027-01-02T08:15:00+06:00",
+      "pre_toss_bdt": "2027-01-02T07:55:00+06:00"
+    },
+    {
+      "id": "b6d90933-5795-43de-a431-4f7be96ac05b",
+      "name": "Otago vs Wellington, T20",
+      "team_a": "Otago",
+      "team_b": "Wellington",
+      "venue": "Venue Pending",
+      "series": "Super Smash 2026-27",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 1,
+      "odds_sport_key": "",
+      "delay_shift_min": 0,
+      "last_delay_sig": "",
+      "stage_polls": {},
+      "sent": {
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
+      },
+      "cached_pre_toss": {},
+      "sniper_picks": [],
+      "match_date_bdt": "2027-01-02",
+      "start_bdt": "2027-01-02T09:15:00+06:00",
+      "toss_bdt": "2027-01-02T08:45:00+06:00",
+      "pre_toss_bdt": "2027-01-02T08:25:00+06:00"
+    },
+    {
+      "id": "17657884-8b49-4ea8-8f2e-5753451451ff",
+      "name": "Perth Scorchers vs Sydney Thunder, T20",
+      "team_a": "Perth Scorchers",
+      "team_b": "Sydney Thunder",
+      "venue": "Venue Pending",
+      "series": "Big Bash League 2026-27",
+      "match_type": "T20",
+      "is_womens": false,
+      "toss_offset_min": 30,
+      "time_priority": 3,
       "odds_sport_key": "cricket_big_bash",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {
-        "pre_toss": {
-          "count": 1,
-          "last": "2027-01-01T13:20:21.251462+06:00"
-        },
-        "toss": {
-          "count": 1,
-          "last": "2027-01-01T13:45:20.181149+06:00"
-        },
-        "pp": {
-          "count": 2,
-          "last": "2027-01-01T15:00:32.409108+06:00"
-        },
-        "break": {
-          "count": 2,
-          "last": "2027-01-01T16:00:42.407855+06:00"
-        },
-        "post": {
-          "count": 2,
-          "last": "2027-01-01T17:40:31.340054+06:00"
-        }
-      },
+      "stage_polls": {},
       "sent": {
-        "pre_toss": true,
-        "toss_sessions": true,
-        "pp_review": true,
-        "innings_break": true,
-        "post_match": true
+        "pre_toss": false,
+        "toss_sessions": false,
+        "pp_review": false,
+        "innings_break": false,
+        "post_match": false
       },
-      "cached_pre_toss": {
-        "par_mean": 164.0,
-        "par_std": 14.5,
-        "dew_high": true,
-        "wx_txt": "Local 06:15 PM (Night) • Rain 5% • Hum 70% • Dew 19.2°C (High)",
-        "wx_ok": true,
-        "actual_pp1_runs": 43
-      },
+      "cached_pre_toss": {},
       "sniper_picks": [],
-      "match_date_bdt": "2027-01-01",
-      "start_bdt": "2027-01-01T14:15:00+06:00",
-      "toss_bdt": "2027-01-01T13:45:00+06:00",
-      "pre_toss_bdt": "2027-01-01T13:25:00+06:00"
+      "match_date_bdt": "2027-01-02",
+      "start_bdt": "2027-01-02T14:15:00+06:00",
+      "toss_bdt": "2027-01-02T13:45:00+06:00",
+      "pre_toss_bdt": "2027-01-02T13:25:00+06:00"
     }
   ],
   "paper_record": {
