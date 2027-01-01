@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2027-01-01",
-  "credits_used_today": 7,
-  "api_hits": 5,
+  "credits_used_today": 8,
+  "api_hits": 6,
   "api_limit": 100,
   "last_discovery_ts": "2027-01-01T00:00:30.816007+06:00",
   "morning_sync_done": false,
@@ -1638,7 +1638,7 @@
       "name": "Brisbane Heat vs Hobart Hurricanes, T20",
       "team_a": "Brisbane Heat",
       "team_b": "Hobart Hurricanes",
-      "venue": "Venue Pending",
+      "venue": "The Gabba, Brisbane",
       "series": "Big Bash League 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1647,15 +1647,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2027-01-01T13:20:21.251462+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": true,
+        "wx_txt": "Local 06:15 PM (Night) • Rain 5% • Hum 70% • Dew 19.2°C (High)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2027-01-01",
       "start_bdt": "2027-01-01T14:15:00+06:00",
