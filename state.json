@@ -1,8 +1,8 @@
 {
   "engine_version": "v22",
   "schedule_date": "2027-01-02",
-  "credits_used_today": 2,
-  "api_hits": 17,
+  "credits_used_today": 4,
+  "api_hits": 2,
   "api_limit": 100,
   "last_discovery_ts": "2027-01-02T00:00:27.830989+06:00",
   "morning_sync_done": false,
@@ -1452,7 +1452,7 @@
       "name": "Auckland vs Northern Districts, T20",
       "team_a": "Auckland",
       "team_b": "Northern Districts",
-      "venue": "Venue Pending",
+      "venue": "Seddon Park, Hamilton",
       "series": "Super Smash 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1461,15 +1461,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2027-01-02T07:50:20.351541+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": true,
+        "wx_txt": "Local 09:45 PM (Night) • Rain 30% • Hum 100% • Dew 1.4°C (High)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2027-01-02",
       "start_bdt": "2027-01-02T08:45:00+06:00",
@@ -1481,7 +1492,7 @@
       "name": "Canterbury vs Central Stags, T20",
       "team_a": "Canterbury",
       "team_b": "Central Stags",
-      "venue": "Venue Pending",
+      "venue": "Pukekura Park, New Plymouth",
       "series": "Super Smash 2026-27",
       "match_type": "T20",
       "is_womens": false,
@@ -1490,15 +1501,26 @@
       "odds_sport_key": "",
       "delay_shift_min": 0,
       "last_delay_sig": "",
-      "stage_polls": {},
+      "stage_polls": {
+        "pre_toss": {
+          "count": 1,
+          "last": "2027-01-02T07:50:20.351541+06:00"
+        }
+      },
       "sent": {
-        "pre_toss": false,
+        "pre_toss": true,
         "toss_sessions": false,
         "pp_review": false,
         "innings_break": false,
         "post_match": false
       },
-      "cached_pre_toss": {},
+      "cached_pre_toss": {
+        "par_mean": 164.0,
+        "par_std": 14.5,
+        "dew_high": false,
+        "wx_txt": "Local 03:45 PM (Day) • Rain 100% • Hum 94% • Dew 19.6°C (Low)",
+        "wx_ok": true
+      },
       "sniper_picks": [],
       "match_date_bdt": "2027-01-02",
       "start_bdt": "2027-01-02T08:45:00+06:00",
